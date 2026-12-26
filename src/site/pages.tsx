@@ -205,7 +205,7 @@ export function BusinessDetail() {
           ? <p><span className="badge-verified"><Icon.shield /> RealAIID Verified</span></p>
           : <p><span className="badge-pending"><Icon.shield /> RealAIID — Not yet verified</span></p>}
         <p>Integrity Index <strong>—</strong> · Scores publish as verification and review data attach to a listing — never before.</p>
-        <p className="claim-note">Is this your business? <Link to="/advertise">Claim this listing</Link> to complete
+        <p className="claim-note">Is this your business? <Link to="/kinos-intake?type=claim">Claim this listing</Link> to complete
           the profile — phone, hours, photos and services appear as the owner supplies them.</p>
       </div>
       {peers.length > 0 && (
@@ -246,7 +246,7 @@ export function KinIndex() {
       <div className="intake-band">
         <h2>KinOS Intake</h2>
         <p>Need a service? Describe it once — KinOS carries the request to the listed businesses that can answer it.</p>
-        <Link to="/advertise" className="btn-gold">Start a request</Link>
+        <Link to="/kinos-intake" className="btn-gold">Start a request</Link>
       </div>
     </main>
   );
@@ -328,9 +328,97 @@ export function Advertise() {
       </div>
       <p className="claim-note">
         Checkout opens with the directory's payment launch — listings and claims are being taken now,
-        in order. <strong>Add or claim a business:</strong> write to the directory through the
-        Kin Index intake, and your place in line is held.
+        in order. <strong>Add or claim a business:</strong> start with the{" "}
+        <Link to="/kinos-intake">KinOS Intake</Link>, and your place in line is held.
       </p>
+    </main>
+  );
+}
+
+/* ============================= KINOS INTAKE ============================= */
+const INTAKE_TYPES: Record<string, { title: string; note: string }> = {
+  claim: {
+    title: "Claim a listing",
+    note: "You arrived from a listing's claim link. Claiming is how a listing's profile gets completed — phone, hours, photos and services appear as the owner supplies them.",
+  },
+  advertiser: {
+    title: "Advertise with Kin Yellow",
+    note: "You arrived from the Advertise page. Paid placements put your business in front of the directory's searchers — and every paid tier includes the path to RealAIID verification.",
+  },
+  "legacy-2.0": {
+    title: "Legacy 2.0 transfer",
+    note: "You arrived through the legacy portal. The last print edition's advertisers are being loaded into this directory and welcomed back — see the Tri-State Legacy page for where the revival stands.",
+  },
+  registry: {
+    title: "Add a business to the registry",
+    note: "You arrived from a business profile. A basic listing is free, forever — directory listing with category and location, eligible for RealAIID verification.",
+  },
+};
+export function KinOSIntake() {
+  const [params] = useSearchParams();
+  const kind = INTAKE_TYPES[params.get("type") || ""];
+  return (
+    <main className="section page">
+      <p className="band-kicker">KinOS Intake · The Kin Index</p>
+      <h1 className="page-title">Tell the directory what you need</h1>
+      <p className="page-lede">
+        KinOS Intake is where requests enter the Kin network: tell the directory what you need,
+        and KinOS routes the request to listed businesses for quotes. It is also where businesses
+        are added and listings are claimed.
+      </p>
+      {kind && (
+        <div className="intake-band">
+          <h2>{kind.title}</h2>
+          <p>{kind.note}</p>
+        </div>
+      )}
+      <div className="cards">
+        <article className="card">
+          <div className="card-top"><span className="brand-ic"><Icon.quote /></span></div>
+          <h3 className="card-name">Request a service</h3>
+          <p className="brand-desc">
+            Need a service? Describe it once — KinOS carries the request to the listed businesses
+            that can answer it. Until intake opens, the working route is the directory itself:
+            search by category, city, state or country and open the listing you need.
+          </p>
+          <p><Link to="/directory" className="head-link">Browse the directory →</Link></p>
+        </article>
+        <article className="card">
+          <div className="card-top"><span className="brand-ic"><Icon.shield /></span></div>
+          <h3 className="card-name">Add or claim a business</h3>
+          <p className="brand-desc">
+            A basic listing is free, forever. Claim your listing and complete the profile —
+            phone, hours, photos and services appear as the owner supplies them — and every
+            listing is eligible for RealAIID verification. Listings show
+            “RealAIID — Not yet verified” and an Integrity Index of — until verification
+            completes; scores publish only when the data supports them, never before.
+          </p>
+          <p><Link to="/advertise" className="head-link">See listing options →</Link></p>
+        </article>
+        <article className="card">
+          <div className="card-top"><span className="brand-ic"><Icon.star /></span></div>
+          <h3 className="card-name">Advertise</h3>
+          <p className="brand-desc">
+            Paid placements put your business in front of the directory's searchers — Featured
+            placement in your category and city, or front-page presence and KinOS Intake routing
+            priority with Kin Command.
+          </p>
+          <p><Link to="/advertise" className="head-link">See the tiers →</Link></p>
+        </article>
+      </div>
+      <div className="trust-panel">
+        <p>
+          <strong>Where intake stands:</strong> intake submission opens with the Kin platform
+          launch — the same launch that brings member accounts and the directory's payment
+          checkout. Listings and claims are being taken now, in order, and your place in line
+          is held. In the meantime the directory is fully open: searching and browsing need
+          no account, today.
+        </p>
+        <p>
+          <Link to="/kin-index" className="head-link">Back to the Kin Index →</Link>{" · "}
+          <Link to="/tri-state" className="head-link">Read the Tri-State legacy →</Link>
+        </p>
+      </div>
     </main>
   );
 }

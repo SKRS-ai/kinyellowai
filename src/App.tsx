@@ -1,7 +1,7 @@
 import { Routes, Route, Navigate } from "react-router-dom";
 import "./site/site.css";
 import { Header, TabBar, Footer } from "./site/ui";
-import { Home, Directory, BusinessDetail, KinIndex, TriState, Advertise, Profile } from "./site/pages";
+import { Home, Directory, BusinessDetail, KinIndex, KinOSIntake, TriState, Advertise, Profile } from "./site/pages";
 
 export default function App() {
   return (
@@ -13,6 +13,7 @@ export default function App() {
         <Route path="/results" element={<Directory />} />
         <Route path="/business/:slug" element={<BusinessDetail />} />
         <Route path="/kin-index" element={<KinIndex />} />
+        <Route path="/kinos-intake" element={<KinOSIntake />} />
         <Route path="/tri-state" element={<TriState />} />
         <Route path="/advertise" element={<Advertise />} />
         <Route path="/profile" element={<Profile />} />

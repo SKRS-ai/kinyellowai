@@ -5,4 +5,6 @@
   <url><loc>https://kinyellow.com/kin-index</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://kinyellow.com/tri-state</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://kinyellow.com/advertise</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kinyellow.com/kinos-intake</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kinyellow.com/profile</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
