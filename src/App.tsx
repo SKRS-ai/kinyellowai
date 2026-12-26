@@ -7,7 +7,7 @@ import TacticalMap from './components/TacticalMap'; // NEW IMPORT
 import Footer from './components/Footer';
 import Exa from "exa-js";
 
-const exa = new Exa("79297709-2dae-4103-8635-2b8069afe3d1");
+const exa = new Exa(import.meta.env.VITE_EXA_API_KEY as string);
 
 const App: React.FC = () => {
   const [results, setResults] = useState<any[]>([]);
@@ -55,7 +55,7 @@ const App: React.FC = () => {
 
       // GOOGLE / DIRECTORY STREAM
       if (mode === 'DIRECTORY' || mode === 'ALL') {
-        const response = await fetch(`https://www.googleapis.com/customsearch/v1?key=AIzaSyAT0-NXFmnCJjD8wV-F43X7ktS8hbAsptQ&cx=d30d65e3b6f1a4707&q=${searchQuery}`);
+        const response = await fetch(`https://www.googleapis.com/customsearch/v1?key=${import.meta.env.VITE_GOOGLE_CSE_KEY}&cx=d30d65e3b6f1a4707&q=${searchQuery}`);
         const data = await response.json();
         const formatted = (data.items || []).map((r: any) => ({
           title: r.title,

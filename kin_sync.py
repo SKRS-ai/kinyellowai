@@ -1,10 +1,11 @@
+import os
 import requests
 import time
 from supabase import create_client, Client
 
 # 1. CREDENTIALS
 URL = "https://saejdlduvebyepjlofsd.supabase.co"
-KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNhZWpkbGR1dmVieWVwamxvZnNkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NTEwNzkzNCwiZXhwIjoyMDkwNjgzOTM0fQ.QCrxgfn9IBwy_rEBY8oaja8DRBgFxuH27EzrDHtOFiY"
+KEY = os.environ["SUPABASE_SERVICE_ROLE_KEY"]  # set in environment — never commit (rotated after Dec 25, 2026 exposure)
 supabase: Client = create_client(URL, KEY)
 
 def usa_tech_super_grab():

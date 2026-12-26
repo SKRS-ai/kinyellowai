@@ -17,7 +17,7 @@ def upload_sovereign_allocation(csv_file, location_type, iso_code):
 
     # Using verified KinYellow credentials
     URL = "https://saejdlduvebyepjlofsd.supabase.co"
-    KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNhZWpkbGR1dmVieWVwamxvZnNkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NTEwNzkzNCwiZXhwIjoyMDkwNjgzOTM0fQ.QCrxgfn9IBwy_rEBY8oaja8DRBgFxuH27EzrDHtOFiY" 
+    KEY = os.environ["SUPABASE_SERVICE_ROLE_KEY"]  # environment only — never commit
     supabase: Client = create_client(URL, KEY)
 
     # UPDATED: Added encoding='latin1' to handle European accents (UnicodeDecodeError fix)

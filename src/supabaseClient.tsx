@@ -1,6 +1,6 @@
-import { createClient } from '@supabase/supabase-js'; // Fixed the name here
-
-const supabaseUrl = 'https://sacjdlduvebyepjlofsd.supabase.co'; // Use the URL from your screenshot
-const supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...'; // Paste your full anon key here
-
-export const supabase = createClient(supabaseUrl, supabaseAnonKey);
+// DEPRECATED — do not add credentials here.
+// The live Supabase client is the env-based one in src/lib/supabaseClient.ts.
+// This shim exists only so legacy imports keep resolving to that client.
+// (Dec 25, 2026: the previous file held a wrong-project URL and a truncated
+// key in plaintext; removed in the credential scrub.)
+export { supabase } from './lib/supabaseClient';
