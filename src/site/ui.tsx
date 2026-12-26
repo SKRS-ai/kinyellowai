@@ -127,6 +127,31 @@ export function HeritageSeal({ size = 92, className = "" }: { size?: number; cla
   );
 }
 
+/* ---------- Founder Medallion: Bess Ball, in the Heritage Seal language ---------- */
+export function FounderMedallion({ size = 320, className = "" }: { size?: number; className?: string }) {
+  const raw = useId().replace(/[^a-zA-Z0-9]/g, "");
+  const pid = `fm-ring-${raw}`;
+  return (
+    <div className={`founder-medallion ${className}`} style={{ maxWidth: size }} role="img"
+      aria-label="Founder medallion — Bessie Woodbury “Bess” Ball, founder of the Tri-State Minority Yellow Pages, since 1992">
+      <img className="fm-photo" src="/bess-ball-founder.webp"
+        alt="Bessie Woodbury “Bess” Ball, founder, president and publisher of the Tri-State Minority Yellow Pages" />
+      <svg viewBox="0 0 200 200" className="fm-ring" aria-hidden="true">
+        <defs>
+          <path id={pid} d="M100 12a88 88 0 1 1 0 176 88 88 0 1 1 0-176" fill="none" />
+        </defs>
+        <circle cx="100" cy="100" r="98" fill="none" stroke="var(--gold-dim)" strokeWidth="2" />
+        <circle cx="100" cy="100" r="78.5" fill="none" stroke="var(--gold-dim)" strokeWidth="1.2" />
+        <text className="fm-ring-text">
+          <textPath href={`#${pid}`} textLength="550" lengthAdjust="spacingAndGlyphs">
+            BESS BALL · FOUNDER · SINCE 1992 ·
+          </textPath>
+        </text>
+      </svg>
+    </div>
+  );
+}
+
 /* ---------- The Ball Standard: the directory's earned-badge standard ---------- */
 export function BallStandardBadge() {
   return (

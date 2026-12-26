@@ -4,7 +4,7 @@ import {
   LISTINGS, CATEGORIES, COUNTRIES, US_STATES,
   searchListings, byCategory, bySlug, monogram,
 } from "./data";
-import { ListingCard, Icon, categoryIcon, BallStandardBadge } from "./ui";
+import { ListingCard, Icon, categoryIcon, BallStandardBadge, FounderMedallion } from "./ui";
 
 /* ============================ THE PULSE (feed) ============================ */
 /* Every figure below is computed from src/data/listings.json — nothing invented. */
@@ -153,12 +153,12 @@ function LegacyWeek() {
       </div>
       <div className="legacy-grid">
         <div>
-          <p className="band-kicker">This week's seat · The Publisher</p>
+          <p className="band-kicker">This week's seat · The Founder</p>
           <h3 className="spot-name">Bessie Woodbury “Bess” Ball — Tri-State Minority Yellow Pages</h3>
           <p>
-            The spotlight opens where the directory itself begins: with its publisher. As
-            president and publisher of Tri-state Minority Yellow Pages, Inc., Bess Ball put ten
-            print editions of the region's minority business directory into the hands of
+            Every directory has a first page. Ours is hers. In 1992, in Philadelphia, Bess Ball
+            founded the Tri-State Minority Yellow Pages — and as its president and publisher she
+            put ten print editions of the region's minority business directory into the hands of
             Delaware, New Jersey and Pennsylvania. She retired as publisher in 2007 — but the
             corporation was never dissolved, and the Free Library of Philadelphia still catalogs
             the print directory today.
@@ -171,8 +171,8 @@ function LegacyWeek() {
           <Link to="/tri-state" className="head-link">Read the full legacy →</Link>
         </div>
         <aside className="legacy-card">
-          <img src="/bessballkinyellow.png" alt="Bessie Woodbury “Bess” Ball, founder and publisher of the Tri-State Minority Yellow Pages" />
-          <p className="legacy-cap">Bessie Woodbury “Bess” Ball — Founder, President &amp; Publisher, Tri-State Minority Yellow Pages</p>
+          <FounderMedallion />
+          <p className="legacy-cap">Bessie Woodbury “Bess” Ball — Founder, President &amp; Publisher, Tri-State Minority Yellow Pages · Est. 1992</p>
         </aside>
       </div>
     </section>
@@ -501,18 +501,34 @@ export function KinIndex() {
 export function TriState() {
   return (
     <main className="section page">
-      <p className="band-kicker">Tri-State 2.0</p>
-      <h1 className="page-title">The Tri-State Minority Yellow Pages, continued</h1>
+      <p className="band-kicker">Tri-State 2.0 · The Founder's Page</p>
+      <h1 className="page-title">Built by Bess Ball. Carried forward in her name.</h1>
       <div className="legacy-grid">
         <div>
-          <h2 className="sub-title">The legacy</h2>
+          <h2 className="sub-title">The founder</h2>
           <p>
-            Tri-state Minority Yellow Pages, Inc. — a Pennsylvania corporation founded in Philadelphia —
-            published the region's minority business directory under its president and publisher,
-            <strong> Bessie Woodbury “Bess” Ball</strong> (1930–2023). Ten print editions served the
-            tri-state of Delaware, New Jersey and Pennsylvania, and the Free Library of Philadelphia
-            still catalogs the print directory today. Bess retired as publisher in 2007 — but the
-            corporation was never dissolved. It stands, and its story continues here.
+            In 1992, in Philadelphia, <strong>Bessie Woodbury “Bess” Ball</strong> (1930–2023) built
+            the book this directory stands on. As founder, president and publisher of Tri-State
+            Minority Yellow Pages, Inc., she put the region's minority businesses into print — and
+            into the hands of customers across Delaware, New Jersey and Pennsylvania. Ten print
+            editions, 1992 to 2007, carried businesses the mainstream directories overlooked, and
+            the Free Library of Philadelphia still catalogs her directory today. This is not a
+            memorial to something finished. It is the foundation of something standing.
+          </p>
+          <h2 className="sub-title">The standard she set</h2>
+          <p>
+            Bess Ball's name stands for more than the masthead. The <strong>Ball Standard</strong> —
+            this directory's mark of a listing proven real — carries her name because she set the
+            bar first: a business in her pages was a business that stood behind its name. The
+            standard is earned, never bought — in her editions, and in this one. Every verified
+            badge Kin Yellow awards is measured against the standard she set in print.
+          </p>
+          <h2 className="sub-title">The eleventh edition</h2>
+          <p>
+            Bess retired as publisher in 2007, but the company she founded was never dissolved —
+            the corporation stands today. <strong>Kin Yellow is its eleventh edition and its first
+            digital one:</strong> the same house, the same mission, rebuilt for the web. What she
+            founded in print, her family now carries forward — with pride, and in her name.
           </p>
           <h2 className="sub-title">Where the development is going</h2>
           <ol className="roadmap">
@@ -524,8 +540,8 @@ export function TriState() {
           </ol>
         </div>
         <aside className="legacy-card">
-          <img src="/bessballkinyellow.png" alt="Bessie Woodbury “Bess” Ball, founder and publisher of the Tri-State Minority Yellow Pages" />
-          <p className="legacy-cap">Bessie Woodbury “Bess” Ball — Founder, President &amp; Publisher, Tri-State Minority Yellow Pages</p>
+          <FounderMedallion />
+          <p className="legacy-cap">Bessie Woodbury “Bess” Ball — Founder, President &amp; Publisher, Tri-State Minority Yellow Pages · Est. 1992</p>
         </aside>
       </div>
     </main>

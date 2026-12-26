@@ -158,6 +158,12 @@ h1,h2,h3{font-family:Sora,Inter,sans-serif;margin:0}
 .seal-ring-text{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:1px;fill:var(--gold)}
 .seal-tri-text{font-family:"JetBrains Mono",monospace;font-size:9.5px;letter-spacing:2.5px;fill:var(--muted)}
 .header-seal{margin-left:auto}
+
+/* founder medallion — Bess Ball portrait in a gold-ring seal */
+.founder-medallion{position:relative;width:100%;aspect-ratio:1/1;margin:0 auto}
+.founder-medallion .fm-photo{position:absolute;inset:11.5%;width:77%;height:77%;border-radius:50%;object-fit:cover;object-position:50% 28%;display:block}
+.founder-medallion .fm-ring{position:absolute;inset:0;width:100%;height:100%}
+.fm-ring-text{font-family:"JetBrains Mono",monospace;font-size:12.5px;letter-spacing:1px;fill:var(--gold-text)}
 .footer-brand{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .ball-standard{color:#111;background:var(--gold);border-radius:999px;padding:4px 12px;font-size:.85rem;font-weight:700;display:inline-flex;gap:6px;align-items:center;font-family:Sora,sans-serif}
 .ball-standard .ic{color:#111;width:1.25em;height:1.25em}
