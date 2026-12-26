@@ -1,9 +1,1 @@
-{
-  "rewrites": [
-    { "source": "/((?!robots.txt|sitemap.xml|assets/|bessballkinyellow.png|favicon.ico).*)", "destination": "/index.html" }
-  ],
-  "headers": [
-    { "source": "/robots.txt", "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }] },
-    { "source": "/sitemap.xml", "headers": [{ "key": "Content-Type", "value": "application/xml; charset=utf-8" }] }
-  ]
-}
+{"headers":[{"headers":[{"key":"Content-Type","value":"text/plain; charset=utf-8"}],"source":"/robots.txt"},{"headers":[{"key":"Content-Type","value":"application/xml; charset=utf-8"}],"source":"/sitemap.xml"}],"rewrites":[{"destination":"/index.html","source":"/((?!robots.txt|sitemap.xml|assets/|bessballkinyellow.png|favicon.ico|favicon.svg|apple-touch-icon.png).*)"}]}

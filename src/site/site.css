@@ -117,6 +117,67 @@ h1,h2,h3{font-family:Sora,Inter,sans-serif;margin:0}
 .feat{list-style:none;margin:6px 0 0;padding:0;color:var(--muted);line-height:1.5;display:flex;flex-direction:column;gap:8px}
 .featured-tier{border-color:var(--gold-dim)}
 
+/* heritage seal + ball standard */
+.gold{color:var(--gold)}
+.seal{color:var(--gold);flex:none}
+.seal-ring-text{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:1px;fill:var(--gold)}
+.seal-tri-text{font-family:"JetBrains Mono",monospace;font-size:9.5px;letter-spacing:2.5px;fill:var(--muted)}
+.header-seal{margin-left:auto}
+.footer-brand{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.ball-standard{color:#111;background:var(--gold);border-radius:999px;padding:4px 12px;font-size:.85rem;font-weight:700;display:inline-flex;gap:6px;align-items:center;font-family:Sora,sans-serif}
+.ball-standard .ic{color:#111;width:1.25em;height:1.25em}
+
+/* the pulse */
+.pulse{display:flex;align-items:stretch;background:#050505;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.pulse-label{display:flex;align-items:center;padding:10px 16px;color:#111;background:var(--gold);font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.75rem;letter-spacing:2px;text-transform:uppercase;flex:none;z-index:2}
+.pulse-viewport{overflow:hidden;flex:1;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.pulse-track{display:flex;width:max-content;animation:pulse-scroll 55s linear infinite}
+.pulse:hover .pulse-track{animation-play-state:paused}
+.pulse-row{display:flex;align-items:center}
+.pulse-item{display:inline-flex;gap:8px;align-items:center;padding:11px 22px;white-space:nowrap;color:var(--muted);font-size:.88rem}
+.pulse-item .ic{color:var(--gold)}
+@keyframes pulse-scroll{to{transform:translateX(-50%)}}
+
+/* faces of the directory */
+.faces{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:16px}
+.face-card{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.face-card img{width:100%;height:230px;object-fit:cover;display:block}
+.face-card figcaption{padding:14px 16px 16px}
+.face-trade{font-family:Sora,sans-serif;font-weight:700;color:var(--gold);font-size:1.02rem}
+.face-line{color:var(--muted);line-height:1.55;margin:6px 0 0}
+.faces-note{color:var(--muted);font-size:.85rem;line-height:1.55;margin-top:12px}
+
+/* just verified */
+.jv-panel{background:linear-gradient(135deg,#191919,#0A0A0A);border:1px solid var(--gold-dim);border-radius:var(--radius);padding:30px}
+.jv-panel h2{font-size:1.7rem;margin-bottom:10px}
+.jv-lede{color:var(--muted);line-height:1.6;max-width:46em}
+.jv-pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin:20px 0 6px}
+.jv-pillar h3{font-size:1.02rem;display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.jv-pillar h3 .ic{width:1.3em;height:1.3em}
+.jv-pillar p{color:var(--muted);line-height:1.6;margin:0}
+.jv-status{border-top:1px solid var(--line);padding-top:16px;margin-top:14px;color:var(--muted);line-height:1.65}
+.jv-status strong{color:var(--text)}
+.jv-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;align-items:center}
+.btn-ghost{display:inline-block;border:1px solid var(--gold-dim);color:var(--gold);border-radius:var(--radius);padding:13px 22px;font-weight:600}
+.btn-ghost:hover{border-color:var(--gold);text-decoration:none}
+
+/* legacy spotlight + contracts */
+.head-note{color:var(--muted);font-size:.88rem;white-space:nowrap}
+.spot-name{font-size:1.3rem;margin:4px 0 12px}
+.contracts-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin-top:16px}
+.contract-card{scroll-snap-align:start;flex:0 0 min(320px,84vw);background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:8px}
+.contract-card:hover{border-color:var(--gold-dim)}
+.contract-ref{font-family:"JetBrains Mono",monospace;color:var(--gold);font-size:.74rem;letter-spacing:1.2px}
+.contract-title{font-size:1.05rem;line-height:1.35}
+.contract-agency{color:var(--muted);font-size:.9rem;margin:0;line-height:1.45}
+.contract-closes{margin:auto 0 0;color:var(--text);font-size:.88rem;display:flex;gap:6px;align-items:center;border-top:1px solid var(--line);padding-top:10px}
+.source-note{color:var(--muted);font-size:.78rem;line-height:1.55;margin-top:6px;max-width:60em}
+
+@media (prefers-reduced-motion: reduce){
+  .pulse-track{animation:none}
+  .pulse-viewport{overflow-x:auto}
+}
+
 /* footer + tabbar */
 .site-footer{border-top:1px solid var(--line);margin-top:40px;background:#050505}
 .footer-inner{max-width:1180px;margin:0 auto;padding:30px 20px 90px;color:var(--muted);line-height:1.65}
@@ -128,7 +189,12 @@ h1,h2,h3{font-family:Sora,Inter,sans-serif;margin:0}
 /* mobile staging */
 @media (max-width:760px){
   .legacy-line{display:none}
+  .header-seal{display:none}
   .main-nav{display:none}
+  .pulse-label{padding:9px 10px;font-size:.66rem}
+  .pulse-item{padding:10px 16px;font-size:.84rem}
+  .jv-panel{padding:22px 18px}
+  .face-card img{height:210px}
   .header-inner{padding:10px 16px}
   .wordmark{width:min(250px,72vw)}
   .hero{padding:34px 16px 20px}

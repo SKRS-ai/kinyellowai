@@ -4,7 +4,226 @@ import {
   LISTINGS, CATEGORIES, COUNTRIES, US_STATES,
   searchListings, byCategory, bySlug, monogram,
 } from "./data";
-import { ListingCard, Icon, categoryIcon } from "./ui";
+import { ListingCard, Icon, categoryIcon, BallStandardBadge } from "./ui";
+
+/* ============================ THE PULSE (feed) ============================ */
+/* Every figure below is computed from src/data/listings.json — nothing invented. */
+function Pulse() {
+  const newest = useMemo(
+    () => [...LISTINGS].sort((a, b) => b.id.localeCompare(a.id)).slice(0, 8),
+    []
+  );
+  const items = [
+    `${LISTINGS.length} businesses in the directory`,
+    `${CATEGORIES.length} categories`,
+    `${COUNTRIES.length} countries — and counting`,
+    `${CATEGORIES[0].name} leads with ${CATEGORIES[0].count} listings`,
+    ...newest.map(
+      (l) => `Just added · ${l.name} — ${l.category}, ${[l.city, l.state, l.country].filter(Boolean).join(", ")}`
+    ),
+  ];
+  const row = (dup: boolean) => (
+    <div className="pulse-row" aria-hidden={dup || undefined}>
+      {items.map((t, i) => (
+        <span className="pulse-item" key={i}><Icon.star />{t}</span>
+      ))}
+    </div>
+  );
+  return (
+    <section className="pulse" aria-label="The Pulse — live directory figures">
+      <span className="pulse-label">The Pulse</span>
+      <div className="pulse-viewport">
+        <div className="pulse-track">{row(false)}{row(true)}</div>
+      </div>
+    </section>
+  );
+}
+
+/* ====================== FACES OF THE DIRECTORY ====================== */
+const FACES = [
+  {
+    img: "/assets/faces/bakery-owner.webp",
+    alt: "A bakery owner standing in her shop at dawn, shelves of fresh bread behind her",
+    trade: "The Baker",
+    line: "First in before dawn — the ovens, the shelves, the whole neighborhood, all before the street wakes.",
+  },
+  {
+    img: "/assets/faces/contractor.webp",
+    alt: "A general contractor on a construction site at golden hour, blueprints under his arm",
+    trade: "The Builder",
+    line: "Blueprints under one arm and a skyline rising behind him — legacy measured in structures.",
+  },
+  {
+    img: "/assets/faces/barber-owner.webp",
+    alt: "A barbershop owner in his shop, clippers in hand, leather chairs behind him",
+    trade: "The Barber",
+    line: "The chair is a landmark. Generations have sat in it — and told it everything.",
+  },
+];
+function Faces() {
+  return (
+    <section className="section">
+      <div className="section-head">
+        <h2>Faces of the Directory</h2>
+        <Link to="/kinos-intake?type=claim" className="head-link">Claim your spotlight →</Link>
+      </div>
+      <p className="page-lede">
+        Every listing in this directory is a person first — an owner who signs the lease, works the
+        counter and carries the name. Faces of the Directory is the spotlight series for those
+        owners. Seats rotate to listed businesses as owners claim their listings, starting with
+        the first cohort.
+      </p>
+      <div className="faces">
+        {FACES.map((f) => (
+          <figure className="face-card" key={f.trade}>
+            <img src={f.img} alt={f.alt} loading="lazy" />
+            <figcaption>
+              <span className="face-trade">{f.trade}</span>
+              <p className="face-line">{f.line}</p>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <p className="faces-note">
+        Series portraits are illustrative. Spotlights feature real listed businesses as they
+        claim their pages — <Link to="/advertise">see how listing and claiming work</Link>.
+      </p>
+    </section>
+  );
+}
+
+/* ========================= JUST VERIFIED (feed) ========================= */
+function JustVerified() {
+  const verifiedCount = LISTINGS.filter((l) => l.verified).length;
+  return (
+    <section className="section">
+      <div className="jv-panel">
+        <p className="band-kicker">Just Verified · The Trust Layer</p>
+        <h2>Listed is easy. <span className="gold">Verified is Kin.</span></h2>
+        <p className="jv-lede">
+          Any directory can list a name. Kin Yellow is the directory where a listing is proven
+          real — checked against real records before it ever carries a badge.
+        </p>
+        <div className="jv-pillars">
+          <div className="jv-pillar">
+            <h3><Icon.shield /> RealAIID Verified</h3>
+            <p>The business's identity is verified against real records. Until that check
+              completes, the listing says so — plainly: “Not yet verified.”</p>
+          </div>
+          <div className="jv-pillar">
+            <h3><Icon.star /> Integrity Index</h3>
+            <p>The directory's trust score, earned from verification and record. A score
+              publishes only when the data supports it — never before, never invented.</p>
+          </div>
+          <div className="jv-pillar">
+            <h3><BallStandardBadge /></h3>
+            <p>Named for founder Bess Ball, the Ball Standard is the bar every badge is
+              measured against: earned, never bought, never assumed. It is presented as the
+              directory's standard — a listing carries it only through completed verification.</p>
+          </div>
+        </div>
+        <div className="jv-status" role="status">
+          {verifiedCount === 0 ? (
+            <p><strong>Where it stands today:</strong> verification is rolling out now, and no
+              listing carries the badge yet — the first cohort is in records review. A business
+              appears here the moment its verification completes. That pause is the point: the
+              badge has to mean something.</p>
+          ) : (
+            <p><strong>Where it stands today:</strong> {verifiedCount}{" "}
+              {verifiedCount === 1 ? "listing has" : "listings have"} completed RealAIID
+              verification and carry the badge — each one checked against real records.</p>
+          )}
+        </div>
+        <div className="jv-ctas">
+          <Link to="/kinos-intake?type=claim" className="btn-gold">Claim your listing — join the first cohort</Link>
+          <Link to="/directory?v=1" className="btn-ghost">See verified listings</Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* =================== LEGACY BUSINESS OF THE WEEK (feed) =================== */
+function LegacyWeek() {
+  return (
+    <section className="section">
+      <div className="section-head">
+        <h2>Legacy Business of the Week</h2>
+        <span className="head-note">The returning-legacies spotlight</span>
+      </div>
+      <div className="legacy-grid">
+        <div>
+          <p className="band-kicker">This week's seat · The Publisher</p>
+          <h3 className="spot-name">Bessie Woodbury “Bess” Ball — Tri-State Minority Yellow Pages</h3>
+          <p>
+            The spotlight opens where the directory itself begins: with its publisher. As
+            president and publisher of Tri-state Minority Yellow Pages, Inc., Bess Ball put ten
+            print editions of the region's minority business directory into the hands of
+            Delaware, New Jersey and Pennsylvania. She retired as publisher in 2007 — but the
+            corporation was never dissolved, and the Free Library of Philadelphia still catalogs
+            the print directory today.
+          </p>
+          <p>
+            This seat belongs to the directory's returning legacy businesses. As the last
+            edition's advertisers are loaded in and welcomed home, they take this spotlight in
+            turn — the first revenue of the revival, and its first faces.
+          </p>
+          <Link to="/tri-state" className="head-link">Read the full legacy →</Link>
+        </div>
+        <aside className="legacy-card">
+          <img src="/bessballkinyellow.png" alt="Bessie Woodbury “Bess” Ball, founder and publisher of the Tri-State Minority Yellow Pages" />
+          <p className="legacy-cap">Bessie Woodbury “Bess” Ball — Founder, President &amp; Publisher, Tri-State Minority Yellow Pages</p>
+        </aside>
+      </div>
+    </section>
+  );
+}
+
+/* ====================== CONTRACTS NEAR YOU (feed) ====================== */
+/* Verified public solicitations — title, agency, reference and close date ONLY,
+   drawn from the public-solicitation records in
+   ~/workspace/goals/bid-deal-research-and-dashboard/files/ (per-deal analyses:
+   bid-deal-nps-compact-tractor-140pp027q0059, bid-deal-fws-union-slough-tiller-140ff027q0114,
+   cowlitz-tribe-ev-charging-installation-ridgefield-vancouver-679,
+   philaport-26-160-1-masonry-concrete, dhs-sbir-271-human-digital-twins-dhs271-001).
+   No internal bench, pricing or strategy data appears here. */
+const CONTRACTS = [
+  { title: "Compact Tractor (Ventrac 4520N) — Gateway Arch National Park", agency: "National Park Service", ref: "140PP027Q0059", closes: "Dec 30, 2026" },
+  { title: "Rotary Tiller — Union Slough National Wildlife Refuge", agency: "U.S. Fish & Wildlife Service", ref: "140FF027Q0114", closes: "Jan 6, 2027" },
+  { title: "EV Charging Installation — Ridgefield & Vancouver", agency: "Cowlitz Indian Tribe", ref: "RFP #679", closes: "Jan 6, 2027" },
+  { title: "On-Call Masonry & Concrete Investigation and Repair Services", agency: "PhilaPort — Philadelphia Regional Port Authority", ref: "IFB 26-160-1", closes: "Jan 12, 2027" },
+  { title: "SBIR 27.1 — Human Digital Twins Verification (Topic DHS271-001)", agency: "U.S. Department of Homeland Security, Science & Technology", ref: "DHSSBIRFY27", closes: "Jan 20, 2027" },
+];
+function Contracts() {
+  return (
+    <section className="section">
+      <div className="section-head">
+        <h2>Contracts Near You</h2>
+        <span className="head-note">Opportunities for businesses like yours</span>
+      </div>
+      <p className="page-lede">
+        Real public opportunities, open now — equipment, installation, construction and
+        innovation work of the kind the businesses listed here win. A directory that brings
+        you work, not just calls.
+      </p>
+      <div className="contracts-rail">
+        {CONTRACTS.map((c) => (
+          <article className="contract-card" key={c.ref}>
+            <span className="contract-ref">{c.ref}</span>
+            <h3 className="contract-title">{c.title}</h3>
+            <p className="contract-agency">{c.agency}</p>
+            <p className="contract-closes"><Icon.pin /> Closes {c.closes}</p>
+          </article>
+        ))}
+      </div>
+      <p className="source-note">
+        Opportunities drawn from public solicitations tracked in Solomon Kin LLC's bid
+        research, December 2026. Always confirm the full details on the issuing agency's
+        official portal before responding.
+      </p>
+    </section>
+  );
+}
 
 /* ================================ HOME ================================ */
 export function Home() {
@@ -42,6 +261,8 @@ export function Home() {
         </p>
       </section>
 
+      <Pulse />
+
       <section className="section">
         <div className="section-head">
           <h2>Browse by category</h2>
@@ -68,6 +289,14 @@ export function Home() {
         </div>
       </section>
 
+      <Faces />
+
+      <JustVerified />
+
+      <LegacyWeek />
+
+      <Contracts />
+
       <section className="kinband">
         <div className="kinband-inner">
           <p className="band-kicker">The Kin Index</p>
@@ -84,7 +313,7 @@ export function Home() {
         <p className="band-kicker">Tri-State 2.0</p>
         <h2>Built on a legacy that never actually ended</h2>
         <p>
-          The Tri-State Minority Yellow Pages published eleven editions across Delaware, New Jersey
+          The Tri-State Minority Yellow Pages published ten print editions across Delaware, New Jersey
           and Pennsylvania under Bessie “Bess” Ball. The corporation behind it still stands — and
           Kin Yellow is its eleventh edition and first digital one, being rebuilt in the open: possession papers drawn,
           the Kin Yellow name being registered to the company, and the last edition's advertisers

@@ -1,3 +1,4 @@
+import { useId } from "react";
 import { Link, NavLink } from "react-router-dom";
 import type { Listing } from "./data";
 import { monogram } from "./data";
@@ -41,18 +42,103 @@ export const Icon = {
   layers: () => <P d="m12 3 9 5-9 5-9-5 9-5zm-9 10 9 5 9-5M3 18l9 5 9-5" />,
   quote: () => <P d="M4 6h16M4 12h16M4 18h10" />,
   globe: () => <P d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zm-9-9h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z" />,
+  chart: () => <P d="M3 20h18M6 20v-6m4.5 6V6M15 20v-9m4.5 9V9" />,
+  cpu: () => <P d="M7 7h10v10H7zM10 2v3m4-3v3M10 19v3m4-3v3M2 10h3m-3 4h3M19 10h3m-3 4h3" />,
+  cart: () => <P d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h9.9a1.5 1.5 0 0 0 1.5-1.2L21.5 7H6M9.5 20.5a1.4 1.4 0 1 0 0-.01M17.5 20.5a1.4 1.4 0 1 0 0-.01" />,
+  truck: () => <P d="M2 6h12v10H2zM14 10h3.8L21 13.2V16h-7M6 19.2a1.9 1.9 0 1 0 0-.01M17.4 19.2a1.9 1.9 0 1 0 0-.01M2 16h2.1m3.8 0h7.6" />,
+  factory: () => <P d="M3 21V11l5 3v-3l5 3V7h8v14H3zm3.5-4.5h.01M11 17.5h.01M15.5 17.5h.01M15.5 11h.01" />,
+  plane: () => <P d="M21 3 10.2 13.8M21 3l-6.8 18-3.2-7.8L3.2 10 21 3z" />,
+  tower: () => <P d="M12 13.5a1.6 1.6 0 1 0 0-.01M8.4 9.9a5 5 0 0 0 0 7.2m7.2-7.2a5 5 0 0 1 0 7.2M5.8 7.3a9.2 9.2 0 0 0 0 12.4m12.4-12.4a9.2 9.2 0 0 1 0 12.4M12 15v6.5" />,
+  cup: () => <P d="M5 4h11v5.5A5.5 5.5 0 0 1 10.5 15h-.8A4.7 4.7 0 0 1 5 10.3V4zm11 2h1.6a3.4 3.4 0 0 1 0 6.8H16M4 20.5h13" />,
+  shirt: () => <P d="M8.5 4 3.5 6.8 5.5 11l2-1v10h9V10l2 1 2-4.2L15.5 4a3.5 3.5 0 0 1-7 0z" />,
+  gem: () => <P d="M6.5 3.5h11L21 9l-9 11.5L3 9l3.5-5.5zM3 9h18M9.3 9 12 20.5 14.7 9M9.3 9 12 3.5 14.7 9" />,
+  film: () => <P d="M4 3.5h16V20.5H4zM4 8.5h16M4 15.5h16M9 3.5v17M15 3.5v17" />,
+  flask: () => <P d="M10 3h4M10.5 3v5.2L5.6 17a2.3 2.3 0 0 0 2 3.5h8.8a2.3 2.3 0 0 0 2-3.5L13.5 8.2V3M7.8 15h8.4" />,
+  bed: () => <P d="M2.5 19.5v-8m0 5.5h19v2.5m-19-1.5h19M6 11.5V8.8A2.3 2.3 0 0 1 8.3 6.5h6.2A5 5 0 0 1 19.5 11.5V13M5.3 11.5a1.7 1.7 0 1 0 0-.01" />,
+  mountain: () => <P d="M3 20 9.5 8l4 6.5L16.5 10 21 20H3zm9.5-9.5 1.5 2.5" />,
+  gear: () => <P d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zm7.3-3.2a7.4 7.4 0 0 0-.1-1.2l2-1.5-2-3.4-2.4 1a7.6 7.6 0 0 0-2-1.2L14.4 3h-4.8l-.4 2.7a7.6 7.6 0 0 0-2 1.2l-2.4-1-2 3.4 2 1.5a7.4 7.4 0 0 0 0 2.4l-2 1.5 2 3.4 2.4-1a7.6 7.6 0 0 0 2 1.2l.4 2.7h4.8l.4-2.7a7.6 7.6 0 0 0 2-1.2l2.4 1 2-3.4-2-1.5c.06-.4.1-.8.1-1.2z" />,
+  drop: () => <P d="M12 3.2s6.2 6.8 6.2 10.8a6.2 6.2 0 0 1-12.4 0C5.8 10 12 3.2 12 3.2z" />,
+  book: () => <P d="M12 6.2C10 4.6 7.4 4 4 4v14c3.4 0 6 .6 8 2.2 2-1.6 4.6-2.2 8-2.2V4c-3.4 0-6 .6-8 2.2zm0 0v14.2" />,
+  helmet: () => <P d="M4.5 16.5a7.5 7.5 0 0 1 5.5-7.2V6h4v3.3a7.5 7.5 0 0 1 5.5 7.2M2.5 16.5h19V20h-19z" />,
+  sprout: () => <P d="M12 21.5v-8.5m0 0a5 5 0 0 0-5-5H2.8A5 5 0 0 0 7.8 13H12zm0 0a5 5 0 0 1 5-5h4.2A5 5 0 0 1 16.2 13H12z" />,
+  activity: () => <P d="M3 12h4l2.5-6.5 4 13L16 12h5" />,
+  shieldcheck: () => <P d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3zm-2.6 9.2 2 2 3.6-4" />,
+  box: () => <P d="M3 7.8 12 3l9 4.8v8.4L12 21l-9-4.8V7.8zm0 0 9 4.7 9-4.7M12 12.5V21" />,
+  wrench: () => <P d="M14.8 6.2a4.6 4.6 0 0 0-6.1 5.7L3 17.6V21h3.4l5.7-5.7a4.6 4.6 0 0 0 5.7-6.1l-3 3-2.4-.6-.6-2.4 3-3z" />,
+  building: () => <P d="M4.5 21V6.2L10.5 3v18m0 0h9.5V10l-6-1.8M7.2 8.2h.01M7.2 12h.01M7.2 16h.01M16.8 13h.01M16.8 17h.01" />,
 };
 
 export function categoryIcon(cat: string) {
   const c = cat.toLowerCase();
-  if (c.includes("financ")) return <Icon.finance />;
-  if (c.includes("tech") || c.includes("e-commerce")) return <Icon.tech />;
-  if (c.includes("energ") || c.includes("utilit")) return <Icon.energy />;
-  if (c.includes("health")) return <Icon.health />;
+  if (c.includes("fintech")) return <Icon.chart />;
+  if (c.includes("financ") || c.includes("insurance")) return c.includes("insurance") ? <Icon.shieldcheck /> : <Icon.finance />;
+  if (c.includes("technology")) return <Icon.cpu />;
+  if (c.includes("tech")) return <Icon.tech />;
+  if (c.includes("e-commerce")) return <Icon.cart />;
   if (c.includes("retail")) return <Icon.retail />;
-  if (c.includes("auto") || c.includes("aero")) return <Icon.auto />;
+  if (c.includes("consumer") || c.includes("packaging")) return <Icon.box />;
+  if (c.includes("logistic")) return <Icon.truck />;
+  if (c.includes("manufactur")) return <Icon.factory />;
+  if (c.includes("industrial") || c.includes("automation")) return <Icon.gear />;
+  if (c.includes("aero") || c.includes("aviation")) return <Icon.plane />;
+  if (c.includes("telecom")) return <Icon.tower />;
+  if (c.includes("energ")) return <Icon.energy />;
+  if (c.includes("utilit")) return <Icon.wrench />;
+  if (c.includes("oil") || c.includes("gas")) return <Icon.drop />;
+  if (c.includes("health")) return <Icon.health />;
+  if (c.includes("biotech") || c.includes("pharma") || c.includes("chemical")) return <Icon.flask />;
+  if (c.includes("food & beverage") || c === "beverage") return <Icon.cup />;
   if (c.includes("restaurant") || c.includes("food")) return <Icon.food />;
+  if (c.includes("apparel")) return <Icon.shirt />;
+  if (c.includes("luxury")) return <Icon.gem />;
+  if (c.includes("entertainment")) return <Icon.film />;
+  if (c.includes("hospitality")) return <Icon.bed />;
+  if (c.includes("mining")) return <Icon.mountain />;
+  if (c.includes("edtech") || c.includes("education")) return <Icon.book />;
+  if (c.includes("construction")) return <Icon.helmet />;
+  if (c.includes("agricultur")) return <Icon.sprout />;
+  if (c.includes("fitness")) return <Icon.activity />;
+  if (c.includes("auto")) return <Icon.auto />;
+  if (c.includes("conglomerate")) return <Icon.building />;
   return <Icon.grid />;
+}
+
+/* ---------- Heritage Seal: Since 1992 · Tri-State Minority Yellow Pages ---------- */
+export function HeritageSeal({ size = 92, className = "" }: { size?: number; className?: string }) {
+  const raw = useId().replace(/[^a-zA-Z0-9]/g, "");
+  const pid = `seal-ring-${raw}`;
+  return (
+    <svg viewBox="0 0 120 120" width={size} height={size} className={`seal ${className}`} role="img"
+      aria-label="Heritage seal — Since 1992, Tri-State Minority Yellow Pages">
+      <defs>
+        <path id={pid} d="M60 13a47 47 0 1 1 0 94 47 47 0 1 1 0-94" fill="none" />
+      </defs>
+      <circle cx="60" cy="60" r="57.5" fill="none" stroke="currentColor" strokeWidth="1.6" />
+      <circle cx="60" cy="60" r="36" fill="none" stroke="currentColor" strokeWidth="1.1" />
+      <text className="seal-ring-text">
+        <textPath href={`#${pid}`} textLength="293" lengthAdjust="spacingAndGlyphs">
+          SINCE 1992 · TRI-STATE MINORITY YELLOW PAGES ·
+        </textPath>
+      </text>
+      <path d="M60 41l3.4 7 7.6 1.1-5.5 5.3 1.3 7.6L60 58.4l-6.8 3.6 1.3-7.6L49 49.1 56.6 48 60 41z" fill="currentColor" />
+      <path d="M45 72h30M45 78.5h30" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+      <text x="60" y="93" textAnchor="middle" className="seal-tri-text">DE · NJ · PA</text>
+    </svg>
+  );
+}
+
+/* ---------- The Ball Standard: the directory's earned-badge standard ---------- */
+export function BallStandardBadge() {
+  return (
+    <span className="ball-standard">
+      <svg viewBox="0 0 24 24" className="ic" aria-hidden="true">
+        <circle cx="12" cy="10" r="6.2" fill="none" stroke="currentColor" strokeWidth="1.6" />
+        <path d="M9.1 9.9l2.1 2.1 3.7-4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M8.8 15.2 7.2 21l4.8-2.5L16.8 21l-1.6-5.8" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+      The Ball Standard
+    </span>
+  );
 }
 
 /* ---------- Listing card: honest by construction (no invented ratings/phones) ---------- */
@@ -91,6 +177,7 @@ export function Header() {
           <Wordmark />
         </Link>
         <p className="legacy-line">The digital continuation of the Tri-State Minority Yellow Pages — Est. Philadelphia</p>
+        <HeritageSeal size={56} className="header-seal" />
         <nav className="main-nav" aria-label="Main">
           <NavLink to="/directory">Directory</NavLink>
           <NavLink to="/kin-index">Kin Index</NavLink>
@@ -121,7 +208,10 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-inner">
-        <Wordmark compact />
+        <div className="footer-brand">
+          <Wordmark compact />
+          <HeritageSeal size={88} />
+        </div>
         <p>
           Kin Yellow is the digital continuation of the <strong>Tri-State Minority Yellow Pages</strong>,
           founded in Philadelphia by Bessie Woodbury “Bess” Ball — ten print editions serving
