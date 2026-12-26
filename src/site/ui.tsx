@@ -124,8 +124,8 @@ export function Footer() {
         <Wordmark compact />
         <p>
           Kin Yellow is the digital continuation of the <strong>Tri-State Minority Yellow Pages</strong>,
-          founded in Philadelphia by Bessie Woodbury “Bess” Ball — eleven print editions serving
-          Delaware, New Jersey, and Pennsylvania. The directory is being rebuilt in the open.
+          founded in Philadelphia by Bessie Woodbury “Bess” Ball — ten print editions serving
+          Delaware, New Jersey, and Pennsylvania. Kin Yellow is its eleventh edition — the first digital one. The directory is being rebuilt in the open.
         </p>
         <nav className="footer-nav" aria-label="Footer">
           <Link to="/directory">Directory</Link>

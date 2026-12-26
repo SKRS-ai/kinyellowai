@@ -86,7 +86,7 @@ export function Home() {
         <p>
           The Tri-State Minority Yellow Pages published eleven editions across Delaware, New Jersey
           and Pennsylvania under Bessie “Bess” Ball. The corporation behind it still stands — and
-          Kin Yellow is its digital continuation, being rebuilt in the open: possession papers drawn,
+          Kin Yellow is its eleventh edition and first digital one, being rebuilt in the open: possession papers drawn,
           the Kin Yellow name being registered to the company, and the last edition's advertisers
           being brought home to the directory.
         </p>
@@ -264,7 +264,7 @@ export function TriState() {
           <p>
             Tri-state Minority Yellow Pages, Inc. — a Pennsylvania corporation founded in Philadelphia —
             published the region's minority business directory under its president and publisher,
-            <strong> Bessie Woodbury “Bess” Ball</strong> (1930–2023). Eleven editions served the
+            <strong> Bessie Woodbury “Bess” Ball</strong> (1930–2023). Ten print editions served the
             tri-state of Delaware, New Jersey and Pennsylvania, and the Free Library of Philadelphia
             still catalogs the print directory today. Bess retired as publisher in 2007 — but the
             corporation was never dissolved. It stands, and its story continues here.
