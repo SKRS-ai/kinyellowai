@@ -185,6 +185,7 @@ export function Header() {
           <NavLink to="/advertise">Advertise</NavLink>
           <NavLink to="/profile">My Profile</NavLink>
         </nav>
+        <Link to="/advertise" className="btn-listbiz">List Your Business</Link>
       </div>
     </header>
   );
@@ -217,6 +218,7 @@ export function Footer() {
           founded in Philadelphia by Bessie Woodbury “Bess” Ball — ten print editions serving
           Delaware, New Jersey, and Pennsylvania. Kin Yellow is its eleventh edition — the first digital one. The directory is being rebuilt in the open.
         </p>
+        <p className="footer-heritage">The digital revival of the print minority Yellow Pages.</p>
         <nav className="footer-nav" aria-label="Footer">
           <Link to="/directory">Directory</Link>
           <Link to="/kin-index">Kin Index</Link>

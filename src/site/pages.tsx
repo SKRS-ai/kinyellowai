@@ -237,28 +237,44 @@ export function Home() {
   };
   return (
     <main>
-      <section className="hero">
-        <h1 className="hero-title">Find the businesses that built the community.</h1>
-        <p className="hero-sub">
-          Kin Yellow carries the Tri-State Minority Yellow Pages into the digital age —
-          one verified directory for legacy businesses and the people who keep them.
-        </p>
-        <form className="hero-search" onSubmit={go} role="search">
-          <label className="hs-field">
-            <Icon.search />
-            <input value={q} onChange={(e) => setQ(e.target.value)}
-              placeholder="Search Legacies or the Web…" aria-label="Search businesses or categories" />
-          </label>
-          <label className="hs-field">
-            <Icon.pin />
-            <input value={w} onChange={(e) => setW(e.target.value)}
-              placeholder="City, State, or Zip" aria-label="City, state, or zip" />
-          </label>
-          <button type="submit" className="btn-gold">Search</button>
-        </form>
-        <p className="hero-stats">
-          {LISTINGS.length} listings · {CATEGORIES.length} categories · {COUNTRIES.length} countries · growing daily
-        </p>
+      <section className="hero-band">
+        <div className="hero">
+          <div className="hero-grid">
+            <div className="hero-main">
+              <h1 className="hero-title">Find the businesses that <span className="gold-phrase">built the community.</span></h1>
+              <p className="hero-sub">
+                Kin Yellow carries the Tri-State Minority Yellow Pages into the digital age —
+                one verified directory for legacy businesses and the people who keep them.
+              </p>
+              <form className="hero-search" onSubmit={go} role="search">
+                <label className="hs-field">
+                  <Icon.search />
+                  <input value={q} onChange={(e) => setQ(e.target.value)}
+                    placeholder="Search Legacies or the Web…" aria-label="Search businesses or categories" />
+                </label>
+                <label className="hs-field">
+                  <Icon.pin />
+                  <input value={w} onChange={(e) => setW(e.target.value)}
+                    placeholder="City, State, or Zip" aria-label="City, state, or zip" />
+                </label>
+                <button type="submit" className="btn-gold">Find</button>
+              </form>
+              <div className="hero-chips">
+                <span className="chips-label">Popular</span>
+                {CATEGORIES.slice(0, 5).map((c) => (
+                  <Link key={c.name} to={`/directory?cat=${encodeURIComponent(c.name)}`} className="pop-chip">{c.name}</Link>
+                ))}
+              </div>
+              <p className="hero-stats">
+                {LISTINGS.length} listings · {CATEGORIES.length} categories · {COUNTRIES.length} countries · Since 1992
+              </p>
+            </div>
+            <figure className="hero-portrait">
+              <img src={FACES[0].img} alt={FACES[0].alt} />
+              <figcaption>Faces of the Directory — the owners behind the listings.</figcaption>
+            </figure>
+          </div>
+        </div>
       </section>
 
       <Pulse />
@@ -271,7 +287,7 @@ export function Home() {
         <div className="tiles">
           {CATEGORIES.slice(0, 8).map((c) => (
             <Link key={c.name} to={`/directory?cat=${encodeURIComponent(c.name)}`} className="tile">
-              {categoryIcon(c.name)}
+              <span className="tile-chip">{categoryIcon(c.name)}</span>
               <span className="tile-name">{c.name}</span>
               <span className="tile-count">{c.count} listings</span>
             </Link>
@@ -537,6 +553,7 @@ export function Advertise() {
           </ul>
         </article>
         <article className="card featured-tier">
+          <span className="tier-ribbon">Featured</span>
           <h3 className="card-name">Featured</h3>
           <p className="price">$49<span>/mo</span></p>
           <ul className="feat">
