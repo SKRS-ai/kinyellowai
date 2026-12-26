@@ -2,6 +2,7 @@ import { useId } from "react";
 import { Link, NavLink } from "react-router-dom";
 import type { Listing } from "./data";
 import { monogram } from "./data";
+import { BESS_FOUNDER_IMG } from "./bessFounder";
 
 /* ---------- Fluid SVG wordmark: scales to its container, can never clip ---------- */
 export function Wordmark({ compact = false }: { compact?: boolean }) {
@@ -134,7 +135,7 @@ export function FounderMedallion({ size = 320, className = "" }: { size?: number
   return (
     <div className={`founder-medallion ${className}`} style={{ maxWidth: size }} role="img"
       aria-label="Founder medallion — Bessie Woodbury “Bess” Ball, founder of the Tri-State Minority Yellow Pages, since 1992">
-      <img className="fm-photo" src="/bess-ball-founder.webp"
+      <img className="fm-photo" src={BESS_FOUNDER_IMG}
         alt="Bessie Woodbury “Bess” Ball, founder, president and publisher of the Tri-State Minority Yellow Pages" />
       <svg viewBox="0 0 200 200" className="fm-ring" aria-hidden="true">
         <defs>
