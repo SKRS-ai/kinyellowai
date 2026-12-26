@@ -1,0 +1,1692 @@
+[
+ {
+  "name": "Globant",
+  "category": "Tech",
+  "city": "Buenos Aires",
+  "state": "BA",
+  "country": "Argentina",
+  "id": "KY-00001",
+  "slug": "globant-buenos-aires-ba",
+  "verified": false
+ },
+ {
+  "name": "Mercado Libre",
+  "category": "E-commerce",
+  "city": "Buenos Aires",
+  "state": "BA",
+  "country": "Argentina",
+  "id": "KY-00002",
+  "slug": "mercado-libre-buenos-aires-ba",
+  "verified": false
+ },
+ {
+  "name": "YPF",
+  "category": "Energy",
+  "city": "Buenos Aires",
+  "state": "BA",
+  "country": "Argentina",
+  "id": "KY-00003",
+  "slug": "ypf-buenos-aires-ba",
+  "verified": false
+ },
+ {
+  "name": "Petrobras",
+  "category": "Energy",
+  "city": "Rio de Janeiro",
+  "state": "RJ",
+  "country": "Brazil",
+  "id": "KY-00004",
+  "slug": "petrobras-rio-de-janeiro-rj",
+  "verified": false
+ },
+ {
+  "name": "Vale",
+  "category": "Mining",
+  "city": "Rio de Janeiro",
+  "state": "RJ",
+  "country": "Brazil",
+  "id": "KY-00005",
+  "slug": "vale-rio-de-janeiro-rj",
+  "verified": false
+ },
+ {
+  "name": "Nubank",
+  "category": "Finance",
+  "city": "Sao Paulo",
+  "state": "SP",
+  "country": "Brazil",
+  "id": "KY-00006",
+  "slug": "nubank-sao-paulo-sp",
+  "verified": false
+ },
+ {
+  "name": "Meituan",
+  "category": "Technology",
+  "city": "Beijing",
+  "state": "Beijing",
+  "country": "China",
+  "id": "KY-00007",
+  "slug": "meituan-beijing-beijing",
+  "verified": false
+ },
+ {
+  "name": "Xiaomi",
+  "category": "Technology",
+  "city": "Beijing",
+  "state": "Beijing",
+  "country": "China",
+  "id": "KY-00008",
+  "slug": "xiaomi-beijing-beijing",
+  "verified": false
+ },
+ {
+  "name": "BYD",
+  "category": "Automotive",
+  "city": "Shenzhen",
+  "state": "Guangdong",
+  "country": "China",
+  "id": "KY-00009",
+  "slug": "byd-shenzhen-guangdong",
+  "verified": false
+ },
+ {
+  "name": "Tencent",
+  "category": "Technology",
+  "city": "Shenzhen",
+  "state": "Guangdong",
+  "country": "China",
+  "id": "KY-00010",
+  "slug": "tencent-shenzhen-guangdong",
+  "verified": false
+ },
+ {
+  "name": "Alibaba",
+  "category": "E-commerce",
+  "city": "Hangzhou",
+  "state": "Zhejiang",
+  "country": "China",
+  "id": "KY-00011",
+  "slug": "alibaba-hangzhou-zhejiang",
+  "verified": false
+ },
+ {
+  "name": "Airbus",
+  "category": "Aerospace",
+  "city": "Toulouse",
+  "state": "Occitanie",
+  "country": "France",
+  "id": "KY-00012",
+  "slug": "airbus-toulouse-occitanie",
+  "verified": false
+ },
+ {
+  "name": "Renault Group",
+  "category": "Automotive",
+  "city": "Boulogne-Billancourt",
+  "state": "\ufffdle-de-France",
+  "country": "France",
+  "id": "KY-00013",
+  "slug": "renault-group-boulogne-billancourt-le-de-france",
+  "verified": false
+ },
+ {
+  "name": "TotalEnergies",
+  "category": "Energy",
+  "city": "Courbevoie",
+  "state": "\ufffdle-de-France",
+  "country": "France",
+  "id": "KY-00014",
+  "slug": "totalenergies-courbevoie-le-de-france",
+  "verified": false
+ },
+ {
+  "name": "BNP Paribas",
+  "category": "Finance",
+  "city": "Paris",
+  "state": "\ufffdle-de-France",
+  "country": "France",
+  "id": "KY-00015",
+  "slug": "bnp-paribas-paris-le-de-france",
+  "verified": false
+ },
+ {
+  "name": "LVMH",
+  "category": "Luxury Goods",
+  "city": "Paris",
+  "state": "\ufffdle-de-France",
+  "country": "France",
+  "id": "KY-00016",
+  "slug": "lvmh-paris-le-de-france",
+  "verified": false
+ },
+ {
+  "name": "Mistral AI",
+  "category": "Technology",
+  "city": "Paris",
+  "state": "\ufffdle-de-France",
+  "country": "France",
+  "id": "KY-00017",
+  "slug": "mistral-ai-paris-le-de-france",
+  "verified": false
+ },
+ {
+  "name": "SAP SE",
+  "category": "Technology",
+  "city": "Walldorf",
+  "state": "Baden-W\ufffdrttemberg",
+  "country": "Germany",
+  "id": "KY-00018",
+  "slug": "sap-se-walldorf-baden-w-rttemberg",
+  "verified": false
+ },
+ {
+  "name": "Siemens",
+  "category": "Industrial",
+  "city": "Munich",
+  "state": "Bavaria",
+  "country": "Germany",
+  "id": "KY-00019",
+  "slug": "siemens-munich-bavaria",
+  "verified": false
+ },
+ {
+  "name": "Delivery Hero",
+  "category": "Technology",
+  "city": "Berlin",
+  "state": "Berlin",
+  "country": "Germany",
+  "id": "KY-00020",
+  "slug": "delivery-hero-berlin-berlin",
+  "verified": false
+ },
+ {
+  "name": "Deutsche Bank",
+  "category": "Finance",
+  "city": "Frankfurt",
+  "state": "Hesse",
+  "country": "Germany",
+  "id": "KY-00021",
+  "slug": "deutsche-bank-frankfurt-hesse",
+  "verified": false
+ },
+ {
+  "name": "Volkswagen",
+  "category": "Automotive",
+  "city": "Wolfsburg",
+  "state": "Lower Saxony",
+  "country": "Germany",
+  "id": "KY-00022",
+  "slug": "volkswagen-wolfsburg-lower-saxony",
+  "verified": false
+ },
+ {
+  "name": "BioNTech",
+  "category": "Healthcare",
+  "city": "Mainz",
+  "state": "Rhineland-Palatinate",
+  "country": "Germany",
+  "id": "KY-00023",
+  "slug": "biontech-mainz-rhineland-palatinate",
+  "verified": false
+ },
+ {
+  "name": "Zomato",
+  "category": "Technology",
+  "city": "Gurugram",
+  "state": "Haryana",
+  "country": "India",
+  "id": "KY-00024",
+  "slug": "zomato-gurugram-haryana",
+  "verified": false
+ },
+ {
+  "name": "Infosys",
+  "category": "Technology",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "country": "India",
+  "id": "KY-00025",
+  "slug": "infosys-bengaluru-karnataka",
+  "verified": false
+ },
+ {
+  "name": "HDFC Bank",
+  "category": "Finance",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "country": "India",
+  "id": "KY-00026",
+  "slug": "hdfc-bank-mumbai-maharashtra",
+  "verified": false
+ },
+ {
+  "name": "Reliance Industries",
+  "category": "Energy",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "country": "India",
+  "id": "KY-00027",
+  "slug": "reliance-industries-mumbai-maharashtra",
+  "verified": false
+ },
+ {
+  "name": "Tata Consultancy Services",
+  "category": "Technology",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "country": "India",
+  "id": "KY-00028",
+  "slug": "tata-consultancy-services-mumbai-maharashtra",
+  "verified": false
+ },
+ {
+  "name": "Ferrari",
+  "category": "Automotive",
+  "city": "Maranello",
+  "state": "Emilia-Romagna",
+  "country": "Italy",
+  "id": "KY-00029",
+  "slug": "ferrari-maranello-emilia-romagna",
+  "verified": false
+ },
+ {
+  "name": "Enel Group",
+  "category": "Energy",
+  "city": "Rome",
+  "state": "Lazio",
+  "country": "Italy",
+  "id": "KY-00030",
+  "slug": "enel-group-rome-lazio",
+  "verified": false
+ },
+ {
+  "name": "Eni S.p.A.",
+  "category": "Energy",
+  "city": "Rome",
+  "state": "Lazio",
+  "country": "Italy",
+  "id": "KY-00031",
+  "slug": "eni-s-p-a-rome-lazio",
+  "verified": false
+ },
+ {
+  "name": "Leonardo S.p.A.",
+  "category": "Aerospace",
+  "city": "Rome",
+  "state": "Lazio",
+  "country": "Italy",
+  "id": "KY-00032",
+  "slug": "leonardo-s-p-a-rome-lazio",
+  "verified": false
+ },
+ {
+  "name": "Bending Spoons",
+  "category": "Technology",
+  "city": "Milan",
+  "state": "Lombardy",
+  "country": "Italy",
+  "id": "KY-00033",
+  "slug": "bending-spoons-milan-lombardy",
+  "verified": false
+ },
+ {
+  "name": "Prada Group",
+  "category": "Luxury Goods",
+  "city": "Milan",
+  "state": "Lombardy",
+  "country": "Italy",
+  "id": "KY-00034",
+  "slug": "prada-group-milan-lombardy",
+  "verified": false
+ },
+ {
+  "name": "Toyota",
+  "category": "Automotive",
+  "city": "Toyota City",
+  "state": "Aichi",
+  "country": "Japan",
+  "id": "KY-00035",
+  "slug": "toyota-toyota-city-aichi",
+  "verified": false
+ },
+ {
+  "name": "Nintendo",
+  "category": "Entertainment",
+  "city": "Kyoto",
+  "state": "Kyoto",
+  "country": "Japan",
+  "id": "KY-00036",
+  "slug": "nintendo-kyoto-kyoto",
+  "verified": false
+ },
+ {
+  "name": "Keyence",
+  "category": "Automation",
+  "city": "Osaka",
+  "state": "Osaka",
+  "country": "Japan",
+  "id": "KY-00037",
+  "slug": "keyence-osaka-osaka",
+  "verified": false
+ },
+ {
+  "name": "SoftBank",
+  "category": "Finance",
+  "city": "Minato City",
+  "state": "Tokyo",
+  "country": "Japan",
+  "id": "KY-00038",
+  "slug": "softbank-minato-city-tokyo",
+  "verified": false
+ },
+ {
+  "name": "Sony",
+  "category": "Technology",
+  "city": "Minato City",
+  "state": "Tokyo",
+  "country": "Japan",
+  "id": "KY-00039",
+  "slug": "sony-minato-city-tokyo",
+  "verified": false
+ },
+ {
+  "name": "NNPC Limited",
+  "category": "Oil & Gas",
+  "city": "Abuja",
+  "state": "FCT",
+  "country": "Nigeria",
+  "id": "KY-00040",
+  "slug": "nnpc-limited-abuja-fct",
+  "verified": false
+ },
+ {
+  "name": "Jumia Nigeria",
+  "category": "E-commerce",
+  "city": "Ikeja",
+  "state": "Lagos",
+  "country": "Nigeria",
+  "id": "KY-00041",
+  "slug": "jumia-nigeria-ikeja-lagos",
+  "verified": false
+ },
+ {
+  "name": "54Gene",
+  "category": "Healthcare",
+  "city": "Lagos",
+  "state": "Lagos",
+  "country": "Nigeria",
+  "id": "KY-00042",
+  "slug": "54gene-lagos-lagos",
+  "verified": false
+ },
+ {
+  "name": "Airtel Nigeria",
+  "category": "Telecommunications",
+  "city": "Lagos",
+  "state": "Lagos",
+  "country": "Nigeria",
+  "id": "KY-00043",
+  "slug": "airtel-nigeria-lagos-lagos",
+  "verified": false
+ },
+ {
+  "name": "Arnergy Solar",
+  "category": "Energy",
+  "city": "Lagos",
+  "state": "Lagos",
+  "country": "Nigeria",
+  "id": "KY-00044",
+  "slug": "arnergy-solar-lagos-lagos",
+  "verified": false
+ },
+ {
+  "name": "Dangote Cement",
+  "category": "Manufacturing",
+  "city": "Lagos",
+  "state": "Lagos",
+  "country": "Nigeria",
+  "id": "KY-00045",
+  "slug": "dangote-cement-lagos-lagos",
+  "verified": false
+ },
+ {
+  "name": "Guaranty Trust Holding",
+  "category": "Finance",
+  "city": "Lagos",
+  "state": "Lagos",
+  "country": "Nigeria",
+  "id": "KY-00046",
+  "slug": "guaranty-trust-holding-lagos-lagos",
+  "verified": false
+ },
+ {
+  "name": "Lagos Hub",
+  "category": "Tech",
+  "city": "Lagos",
+  "state": "Lagos",
+  "country": "Nigeria",
+  "id": "KY-00047",
+  "slug": "lagos-hub-lagos-lagos",
+  "verified": false
+ },
+ {
+  "name": "MTN Nigeria",
+  "category": "Telecommunications",
+  "city": "Lagos",
+  "state": "Lagos",
+  "country": "Nigeria",
+  "id": "KY-00048",
+  "slug": "mtn-nigeria-lagos-lagos",
+  "verified": false
+ },
+ {
+  "name": "Terminal Africa",
+  "category": "Logistics",
+  "city": "Lagos",
+  "state": "Lagos",
+  "country": "Nigeria",
+  "id": "KY-00049",
+  "slug": "terminal-africa-lagos-lagos",
+  "verified": false
+ },
+ {
+  "name": "Zenith Bank",
+  "category": "Finance",
+  "city": "Victoria Island",
+  "state": "Lagos",
+  "country": "Nigeria",
+  "id": "KY-00050",
+  "slug": "zenith-bank-victoria-island-lagos",
+  "verified": false
+ },
+ {
+  "name": "AstraZeneca",
+  "category": "Pharmaceuticals",
+  "city": "London",
+  "state": "Greater London",
+  "country": "UK",
+  "id": "KY-00051",
+  "slug": "astrazeneca-london-greater-london",
+  "verified": false
+ },
+ {
+  "name": "BP PLC",
+  "category": "Energy",
+  "city": "London",
+  "state": "Greater London",
+  "country": "UK",
+  "id": "KY-00052",
+  "slug": "bp-plc-london-greater-london",
+  "verified": false
+ },
+ {
+  "name": "BridgeU",
+  "category": "EdTech",
+  "city": "London",
+  "state": "Greater London",
+  "country": "UK",
+  "id": "KY-00053",
+  "slug": "bridgeu-london-greater-london",
+  "verified": false
+ },
+ {
+  "name": "Deliveroo",
+  "category": "Technology",
+  "city": "London",
+  "state": "Greater London",
+  "country": "UK",
+  "id": "KY-00054",
+  "slug": "deliveroo-london-greater-london",
+  "verified": false
+ },
+ {
+  "name": "Grafana Labs",
+  "category": "Technology",
+  "city": "London",
+  "state": "Greater London",
+  "country": "UK",
+  "id": "KY-00055",
+  "slug": "grafana-labs-london-greater-london",
+  "verified": false
+ },
+ {
+  "name": "HSBC Holdings",
+  "category": "Finance",
+  "city": "London",
+  "state": "Greater London",
+  "country": "UK",
+  "id": "KY-00056",
+  "slug": "hsbc-holdings-london-greater-london",
+  "verified": false
+ },
+ {
+  "name": "Shell PLC",
+  "category": "Energy",
+  "city": "London",
+  "state": "Greater London",
+  "country": "UK",
+  "id": "KY-00057",
+  "slug": "shell-plc-london-greater-london",
+  "verified": false
+ },
+ {
+  "name": "Unilever",
+  "category": "Consumer Goods",
+  "city": "London",
+  "state": "Greater London",
+  "country": "UK",
+  "id": "KY-00058",
+  "slug": "unilever-london-greater-london",
+  "verified": false
+ },
+ {
+  "name": "Wise",
+  "category": "Fintech",
+  "city": "London",
+  "state": "Greater London",
+  "country": "UK",
+  "id": "KY-00059",
+  "slug": "wise-london-greater-london",
+  "verified": false
+ },
+ {
+  "name": "Tesco PLC",
+  "category": "Retail",
+  "city": "Welwyn Garden City",
+  "state": "Hertfordshire",
+  "country": "UK",
+  "id": "KY-00060",
+  "slug": "tesco-plc-welwyn-garden-city-hertfordshire",
+  "verified": false
+ },
+ {
+  "name": "GCI",
+  "category": "Telecom",
+  "city": "Anchorage",
+  "state": "AK",
+  "country": "USA",
+  "id": "KY-00061",
+  "slug": "gci-anchorage-ak",
+  "verified": false
+ },
+ {
+  "name": "Alaska Air Group",
+  "category": "Aviation",
+  "city": "SeaTac",
+  "state": "AK",
+  "country": "USA",
+  "id": "KY-00062",
+  "slug": "alaska-air-group-seatac-ak",
+  "verified": false
+ },
+ {
+  "name": "Regions Financial",
+  "category": "Finance",
+  "city": "Birmingham",
+  "state": "AL",
+  "country": "USA",
+  "id": "KY-00063",
+  "slug": "regions-financial-birmingham-al",
+  "verified": false
+ },
+ {
+  "name": "Vulcan Materials",
+  "category": "Construction",
+  "city": "Birmingham",
+  "state": "AL",
+  "country": "USA",
+  "id": "KY-00064",
+  "slug": "vulcan-materials-birmingham-al",
+  "verified": false
+ },
+ {
+  "name": "Walmart",
+  "category": "Retail",
+  "city": "Bentonville",
+  "state": "AR",
+  "country": "USA",
+  "id": "KY-00065",
+  "slug": "walmart-bentonville-ar",
+  "verified": false
+ },
+ {
+  "name": "Tyson Foods",
+  "category": "Food",
+  "city": "Springdale",
+  "state": "AR",
+  "country": "USA",
+  "id": "KY-00066",
+  "slug": "tyson-foods-springdale-ar",
+  "verified": false
+ },
+ {
+  "name": "Avnet",
+  "category": "Tech",
+  "city": "Phoenix",
+  "state": "AZ",
+  "country": "USA",
+  "id": "KY-00067",
+  "slug": "avnet-phoenix-az",
+  "verified": false
+ },
+ {
+  "name": "First Solar",
+  "category": "Energy",
+  "city": "Tempe",
+  "state": "AZ",
+  "country": "USA",
+  "id": "KY-00068",
+  "slug": "first-solar-tempe-az",
+  "verified": false
+ },
+ {
+  "name": "Apple",
+  "category": "Technology",
+  "city": "Cupertino",
+  "state": "CA",
+  "country": "USA",
+  "id": "KY-00069",
+  "slug": "apple-cupertino-ca",
+  "verified": false
+ },
+ {
+  "name": "Google",
+  "category": "Technology",
+  "city": "Mountain View",
+  "state": "CA",
+  "country": "USA",
+  "id": "KY-00070",
+  "slug": "google-mountain-view-ca",
+  "verified": false
+ },
+ {
+  "name": "Nvidia",
+  "category": "Technology",
+  "city": "Santa Clara",
+  "state": "CA",
+  "country": "USA",
+  "id": "KY-00071",
+  "slug": "nvidia-santa-clara-ca",
+  "verified": false
+ },
+ {
+  "name": "Palantir",
+  "category": "Tech",
+  "city": "Denver",
+  "state": "CO",
+  "country": "USA",
+  "id": "KY-00072",
+  "slug": "palantir-denver-co",
+  "verified": false
+ },
+ {
+  "name": "Vf Corp",
+  "category": "Apparel",
+  "city": "Denver",
+  "state": "CO",
+  "country": "USA",
+  "id": "KY-00073",
+  "slug": "vf-corp-denver-co",
+  "verified": false
+ },
+ {
+  "name": "Cigna",
+  "category": "Healthcare",
+  "city": "Bloomfield",
+  "state": "CT",
+  "country": "USA",
+  "id": "KY-00074",
+  "slug": "cigna-bloomfield-ct",
+  "verified": false
+ },
+ {
+  "name": "Charter Communications",
+  "category": "Telecom",
+  "city": "Stamford",
+  "state": "CT",
+  "country": "USA",
+  "id": "KY-00075",
+  "slug": "charter-communications-stamford-ct",
+  "verified": false
+ },
+ {
+  "name": "Sallie Mae",
+  "category": "Finance",
+  "city": "Newark",
+  "state": "DE",
+  "country": "USA",
+  "id": "KY-00076",
+  "slug": "sallie-mae-newark-de",
+  "verified": false
+ },
+ {
+  "name": "DuPont",
+  "category": "Chemicals",
+  "city": "Wilmington",
+  "state": "DE",
+  "country": "USA",
+  "id": "KY-00077",
+  "slug": "dupont-wilmington-de",
+  "verified": false
+ },
+ {
+  "name": "NextEra Energy",
+  "category": "Energy",
+  "city": "Juno Beach",
+  "state": "FL",
+  "country": "USA",
+  "id": "KY-00078",
+  "slug": "nextera-energy-juno-beach-fl",
+  "verified": false
+ },
+ {
+  "name": "Publix",
+  "category": "Retail",
+  "city": "Lakeland",
+  "state": "FL",
+  "country": "USA",
+  "id": "KY-00079",
+  "slug": "publix-lakeland-fl",
+  "verified": false
+ },
+ {
+  "name": "Chewy",
+  "category": "E-commerce",
+  "city": "Plantation",
+  "state": "FL",
+  "country": "USA",
+  "id": "KY-00080",
+  "slug": "chewy-plantation-fl",
+  "verified": false
+ },
+ {
+  "name": "Coca-Cola",
+  "category": "Beverage",
+  "city": "Atlanta",
+  "state": "GA",
+  "country": "USA",
+  "id": "KY-00081",
+  "slug": "coca-cola-atlanta-ga",
+  "verified": false
+ },
+ {
+  "name": "Home Depot",
+  "category": "Retail",
+  "city": "Atlanta",
+  "state": "GA",
+  "country": "USA",
+  "id": "KY-00082",
+  "slug": "home-depot-atlanta-ga",
+  "verified": false
+ },
+ {
+  "name": "Bank of Hawaii",
+  "category": "Finance",
+  "city": "Honolulu",
+  "state": "HI",
+  "country": "USA",
+  "id": "KY-00083",
+  "slug": "bank-of-hawaii-honolulu-hi",
+  "verified": false
+ },
+ {
+  "name": "Hawaiian Electric",
+  "category": "Utility",
+  "city": "Honolulu",
+  "state": "HI",
+  "country": "USA",
+  "id": "KY-00084",
+  "slug": "hawaiian-electric-honolulu-hi",
+  "verified": false
+ },
+ {
+  "name": "Casey's General Stores",
+  "category": "Retail",
+  "city": "Ankeny",
+  "state": "IA",
+  "country": "USA",
+  "id": "KY-00085",
+  "slug": "casey-s-general-stores-ankeny-ia",
+  "verified": false
+ },
+ {
+  "name": "Principal Financial",
+  "category": "Finance",
+  "city": "Des Moines",
+  "state": "IA",
+  "country": "USA",
+  "id": "KY-00086",
+  "slug": "principal-financial-des-moines-ia",
+  "verified": false
+ },
+ {
+  "name": "Albertsons",
+  "category": "Retail",
+  "city": "Boise",
+  "state": "ID",
+  "country": "USA",
+  "id": "KY-00087",
+  "slug": "albertsons-boise-id",
+  "verified": false
+ },
+ {
+  "name": "Micron Technology",
+  "category": "Tech",
+  "city": "Boise",
+  "state": "ID",
+  "country": "USA",
+  "id": "KY-00088",
+  "slug": "micron-technology-boise-id",
+  "verified": false
+ },
+ {
+  "name": "Boeing",
+  "category": "Aerospace",
+  "city": "Chicago",
+  "state": "IL",
+  "country": "USA",
+  "id": "KY-00089",
+  "slug": "boeing-chicago-il",
+  "verified": false
+ },
+ {
+  "name": "McDonald's",
+  "category": "Food & Beverage",
+  "city": "Chicago",
+  "state": "IL",
+  "country": "USA",
+  "id": "KY-00090",
+  "slug": "mcdonald-s-chicago-il",
+  "verified": false
+ },
+ {
+  "name": "Abbott Laboratories",
+  "category": "Healthcare",
+  "city": "North Chicago",
+  "state": "IL",
+  "country": "USA",
+  "id": "KY-00091",
+  "slug": "abbott-laboratories-north-chicago-il",
+  "verified": false
+ },
+ {
+  "name": "Cummins",
+  "category": "Manufacturing",
+  "city": "Columbus",
+  "state": "IN",
+  "country": "USA",
+  "id": "KY-00092",
+  "slug": "cummins-columbus-in",
+  "verified": false
+ },
+ {
+  "name": "Eli Lilly",
+  "category": "Healthcare",
+  "city": "Indianapolis",
+  "state": "IN",
+  "country": "USA",
+  "id": "KY-00093",
+  "slug": "eli-lilly-indianapolis-in",
+  "verified": false
+ },
+ {
+  "name": "Garmin",
+  "category": "Tech",
+  "city": "Olathe",
+  "state": "KS",
+  "country": "USA",
+  "id": "KY-00094",
+  "slug": "garmin-olathe-ks",
+  "verified": false
+ },
+ {
+  "name": "YRC Worldwide",
+  "category": "Logistics",
+  "city": "Overland Park",
+  "state": "KS",
+  "country": "USA",
+  "id": "KY-00095",
+  "slug": "yrc-worldwide-overland-park-ks",
+  "verified": false
+ },
+ {
+  "name": "Humana",
+  "category": "Healthcare",
+  "city": "Louisville",
+  "state": "KY",
+  "country": "USA",
+  "id": "KY-00096",
+  "slug": "humana-louisville-ky",
+  "verified": false
+ },
+ {
+  "name": "Yum Brands",
+  "category": "Food",
+  "city": "Louisville",
+  "state": "KY",
+  "country": "USA",
+  "id": "KY-00097",
+  "slug": "yum-brands-louisville-ky",
+  "verified": false
+ },
+ {
+  "name": "CenturyLink",
+  "category": "Telecom",
+  "city": "Monroe",
+  "state": "LA",
+  "country": "USA",
+  "id": "KY-00098",
+  "slug": "centurylink-monroe-la",
+  "verified": false
+ },
+ {
+  "name": "Entergy",
+  "category": "Utility",
+  "city": "New Orleans",
+  "state": "LA",
+  "country": "USA",
+  "id": "KY-00099",
+  "slug": "entergy-new-orleans-la",
+  "verified": false
+ },
+ {
+  "name": "DraftKings",
+  "category": "Entertainment",
+  "city": "Boston",
+  "state": "MA",
+  "country": "USA",
+  "id": "KY-00100",
+  "slug": "draftkings-boston-ma",
+  "verified": false
+ },
+ {
+  "name": "General Electric",
+  "category": "Conglomerate",
+  "city": "Boston",
+  "state": "MA",
+  "country": "USA",
+  "id": "KY-00101",
+  "slug": "general-electric-boston-ma",
+  "verified": false
+ },
+ {
+  "name": "Moderna",
+  "category": "Biotech",
+  "city": "Cambridge",
+  "state": "MA",
+  "country": "USA",
+  "id": "KY-00102",
+  "slug": "moderna-cambridge-ma",
+  "verified": false
+ },
+ {
+  "name": "Under Armour",
+  "category": "Apparel",
+  "city": "Baltimore",
+  "state": "MD",
+  "country": "USA",
+  "id": "KY-00103",
+  "slug": "under-armour-baltimore-md",
+  "verified": false
+ },
+ {
+  "name": "Lockheed Martin",
+  "category": "Aerospace",
+  "city": "Bethesda",
+  "state": "MD",
+  "country": "USA",
+  "id": "KY-00104",
+  "slug": "lockheed-martin-bethesda-md",
+  "verified": false
+ },
+ {
+  "name": "L.L. Bean",
+  "category": "Retail",
+  "city": "Freeport",
+  "state": "ME",
+  "country": "USA",
+  "id": "KY-00105",
+  "slug": "l-l-bean-freeport-me",
+  "verified": false
+ },
+ {
+  "name": "IDEXX Laboratories",
+  "category": "Biotech",
+  "city": "Westbrook",
+  "state": "ME",
+  "country": "USA",
+  "id": "KY-00106",
+  "slug": "idexx-laboratories-westbrook-me",
+  "verified": false
+ },
+ {
+  "name": "Ford",
+  "category": "Automotive",
+  "city": "Dearborn",
+  "state": "MI",
+  "country": "USA",
+  "id": "KY-00107",
+  "slug": "ford-dearborn-mi",
+  "verified": false
+ },
+ {
+  "name": "General Motors",
+  "category": "Automotive",
+  "city": "Detroit",
+  "state": "MI",
+  "country": "USA",
+  "id": "KY-00108",
+  "slug": "general-motors-detroit-mi",
+  "verified": false
+ },
+ {
+  "name": "Target",
+  "category": "Retail",
+  "city": "Minneapolis",
+  "state": "MN",
+  "country": "USA",
+  "id": "KY-00109",
+  "slug": "target-minneapolis-mn",
+  "verified": false
+ },
+ {
+  "name": "UnitedHealth Group",
+  "category": "Healthcare",
+  "city": "Minnetonka",
+  "state": "MN",
+  "country": "USA",
+  "id": "KY-00110",
+  "slug": "unitedhealth-group-minnetonka-mn",
+  "verified": false
+ },
+ {
+  "name": "Centene",
+  "category": "Healthcare",
+  "city": "St. Louis",
+  "state": "MO",
+  "country": "USA",
+  "id": "KY-00111",
+  "slug": "centene-st-louis-mo",
+  "verified": false
+ },
+ {
+  "name": "Emerson Electric",
+  "category": "Manufacturing",
+  "city": "St. Louis",
+  "state": "MO",
+  "country": "USA",
+  "id": "KY-00112",
+  "slug": "emerson-electric-st-louis-mo",
+  "verified": false
+ },
+ {
+  "name": "Cal-Maine Foods",
+  "category": "Food",
+  "city": "Jackson",
+  "state": "MS",
+  "country": "USA",
+  "id": "KY-00113",
+  "slug": "cal-maine-foods-jackson-ms",
+  "verified": false
+ },
+ {
+  "name": "Sanderson Farms",
+  "category": "Food",
+  "city": "Laurel",
+  "state": "MS",
+  "country": "USA",
+  "id": "KY-00114",
+  "slug": "sanderson-farms-laurel-ms",
+  "verified": false
+ },
+ {
+  "name": "NorthWestern Energy",
+  "category": "Utility",
+  "city": "Butte",
+  "state": "MT",
+  "country": "USA",
+  "id": "KY-00115",
+  "slug": "northwestern-energy-butte-mt",
+  "verified": false
+ },
+ {
+  "name": "Glacier Bancorp",
+  "category": "Finance",
+  "city": "Kalispell",
+  "state": "MT",
+  "country": "USA",
+  "id": "KY-00116",
+  "slug": "glacier-bancorp-kalispell-mt",
+  "verified": false
+ },
+ {
+  "name": "Bank of America",
+  "category": "Finance",
+  "city": "Charlotte",
+  "state": "NC",
+  "country": "USA",
+  "id": "KY-00117",
+  "slug": "bank-of-america-charlotte-nc",
+  "verified": false
+ },
+ {
+  "name": "Lowe's",
+  "category": "Retail",
+  "city": "Mooresville",
+  "state": "NC",
+  "country": "USA",
+  "id": "KY-00118",
+  "slug": "lowe-s-mooresville-nc",
+  "verified": false
+ },
+ {
+  "name": "MDU Resources",
+  "category": "Utility",
+  "city": "Bismarck",
+  "state": "ND",
+  "country": "USA",
+  "id": "KY-00119",
+  "slug": "mdu-resources-bismarck-nd",
+  "verified": false
+ },
+ {
+  "name": "Titan Machinery",
+  "category": "Agriculture",
+  "city": "West Fargo",
+  "state": "ND",
+  "country": "USA",
+  "id": "KY-00120",
+  "slug": "titan-machinery-west-fargo-nd",
+  "verified": false
+ },
+ {
+  "name": "Berkshire Hathaway",
+  "category": "Finance",
+  "city": "Omaha",
+  "state": "NE",
+  "country": "USA",
+  "id": "KY-00121",
+  "slug": "berkshire-hathaway-omaha-ne",
+  "verified": false
+ },
+ {
+  "name": "Union Pacific",
+  "category": "Logistics",
+  "city": "Omaha",
+  "state": "NE",
+  "country": "USA",
+  "id": "KY-00122",
+  "slug": "union-pacific-omaha-ne",
+  "verified": false
+ },
+ {
+  "name": "Planet Fitness",
+  "category": "Fitness",
+  "city": "Hampton",
+  "state": "NH",
+  "country": "USA",
+  "id": "KY-00123",
+  "slug": "planet-fitness-hampton-nh",
+  "verified": false
+ },
+ {
+  "name": "PC Connection",
+  "category": "Tech",
+  "city": "Merrimack",
+  "state": "NH",
+  "country": "USA",
+  "id": "KY-00124",
+  "slug": "pc-connection-merrimack-nh",
+  "verified": false
+ },
+ {
+  "name": "Johnson & Johnson",
+  "category": "Healthcare",
+  "city": "New Brunswick",
+  "state": "NJ",
+  "country": "USA",
+  "id": "KY-00125",
+  "slug": "johnson-johnson-new-brunswick-nj",
+  "verified": false
+ },
+ {
+  "name": "Prudential",
+  "category": "Finance",
+  "city": "Newark",
+  "state": "NJ",
+  "country": "USA",
+  "id": "KY-00126",
+  "slug": "prudential-newark-nj",
+  "verified": false
+ },
+ {
+  "name": "PNM Resources",
+  "category": "Utility",
+  "city": "Albuquerque",
+  "state": "NM",
+  "country": "USA",
+  "id": "KY-00127",
+  "slug": "pnm-resources-albuquerque-nm",
+  "verified": false
+ },
+ {
+  "name": "Virgin Galactic",
+  "category": "Aerospace",
+  "city": "Las Cruces",
+  "state": "NM",
+  "country": "USA",
+  "id": "KY-00128",
+  "slug": "virgin-galactic-las-cruces-nm",
+  "verified": false
+ },
+ {
+  "name": "Caesars Entertainment",
+  "category": "Hospitality",
+  "city": "Las Vegas",
+  "state": "NV",
+  "country": "USA",
+  "id": "KY-00129",
+  "slug": "caesars-entertainment-las-vegas-nv",
+  "verified": false
+ },
+ {
+  "name": "MGM Resorts",
+  "category": "Hospitality",
+  "city": "Las Vegas",
+  "state": "NV",
+  "country": "USA",
+  "id": "KY-00130",
+  "slug": "mgm-resorts-las-vegas-nv",
+  "verified": false
+ },
+ {
+  "name": "IBM",
+  "category": "Technology",
+  "city": "Armonk",
+  "state": "NY",
+  "country": "USA",
+  "id": "KY-00131",
+  "slug": "ibm-armonk-ny",
+  "verified": false
+ },
+ {
+  "name": "JPMorgan Chase",
+  "category": "Finance",
+  "city": "New York City",
+  "state": "NY",
+  "country": "USA",
+  "id": "KY-00132",
+  "slug": "jpmorgan-chase-new-york-city-ny",
+  "verified": false
+ },
+ {
+  "name": "Verizon",
+  "category": "Telecom",
+  "city": "New York City",
+  "state": "NY",
+  "country": "USA",
+  "id": "KY-00133",
+  "slug": "verizon-new-york-city-ny",
+  "verified": false
+ },
+ {
+  "name": "Procter & Gamble",
+  "category": "Consumer Goods",
+  "city": "Cincinnati",
+  "state": "OH",
+  "country": "USA",
+  "id": "KY-00134",
+  "slug": "procter-gamble-cincinnati-oh",
+  "verified": false
+ },
+ {
+  "name": "Progressive",
+  "category": "Insurance",
+  "city": "Mayfield Village",
+  "state": "OH",
+  "country": "USA",
+  "id": "KY-00135",
+  "slug": "progressive-mayfield-village-oh",
+  "verified": false
+ },
+ {
+  "name": "Devon Energy",
+  "category": "Energy",
+  "city": "Oklahoma City",
+  "state": "OK",
+  "country": "USA",
+  "id": "KY-00136",
+  "slug": "devon-energy-oklahoma-city-ok",
+  "verified": false
+ },
+ {
+  "name": "ONEOK",
+  "category": "Energy",
+  "city": "Tulsa",
+  "state": "OK",
+  "country": "USA",
+  "id": "KY-00137",
+  "slug": "oneok-tulsa-ok",
+  "verified": false
+ },
+ {
+  "name": "Nike",
+  "category": "Apparel",
+  "city": "Beaverton",
+  "state": "OR",
+  "country": "USA",
+  "id": "KY-00138",
+  "slug": "nike-beaverton-or",
+  "verified": false
+ },
+ {
+  "name": "Intel",
+  "category": "Tech",
+  "city": "Hillsboro",
+  "state": "OR",
+  "country": "USA",
+  "id": "KY-00139",
+  "slug": "intel-hillsboro-or",
+  "verified": false
+ },
+ {
+  "name": "AmerisourceBergen",
+  "category": "Healthcare",
+  "city": "Conshohocken",
+  "state": "PA",
+  "country": "USA",
+  "id": "KY-00140",
+  "slug": "amerisourcebergen-conshohocken-pa",
+  "verified": false
+ },
+ {
+  "name": "Vanguard",
+  "category": "Finance",
+  "city": "Malvern",
+  "state": "PA",
+  "country": "USA",
+  "id": "KY-00141",
+  "slug": "vanguard-malvern-pa",
+  "verified": false
+ },
+ {
+  "name": "Comcast",
+  "category": "Telecom",
+  "city": "Philadelphia",
+  "state": "PA",
+  "country": "USA",
+  "id": "KY-00142",
+  "slug": "comcast-philadelphia-pa",
+  "verified": false
+ },
+ {
+  "name": "Heritage Cafe",
+  "category": "Restaurant",
+  "city": "Philadelphia",
+  "state": "PA",
+  "country": "USA",
+  "id": "KY-00143",
+  "slug": "heritage-cafe-philadelphia-pa",
+  "verified": false
+ },
+ {
+  "name": "Textron",
+  "category": "Aerospace",
+  "city": "Providence",
+  "state": "RI",
+  "country": "USA",
+  "id": "KY-00144",
+  "slug": "textron-providence-ri",
+  "verified": false
+ },
+ {
+  "name": "CVS Health",
+  "category": "Healthcare",
+  "city": "Woonsocket",
+  "state": "RI",
+  "country": "USA",
+  "id": "KY-00145",
+  "slug": "cvs-health-woonsocket-ri",
+  "verified": false
+ },
+ {
+  "name": "Scana",
+  "category": "Utility",
+  "city": "Cayce",
+  "state": "SC",
+  "country": "USA",
+  "id": "KY-00146",
+  "slug": "scana-cayce-sc",
+  "verified": false
+ },
+ {
+  "name": "Sonoco",
+  "category": "Packaging",
+  "city": "Hartsville",
+  "state": "SC",
+  "country": "USA",
+  "id": "KY-00147",
+  "slug": "sonoco-hartsville-sc",
+  "verified": false
+ },
+ {
+  "name": "Daktronics",
+  "category": "Manufacturing",
+  "city": "Brookings",
+  "state": "SD",
+  "country": "USA",
+  "id": "KY-00148",
+  "slug": "daktronics-brookings-sd",
+  "verified": false
+ },
+ {
+  "name": "Black Hills Corp",
+  "category": "Utility",
+  "city": "Rapid City",
+  "state": "SD",
+  "country": "USA",
+  "id": "KY-00149",
+  "slug": "black-hills-corp-rapid-city-sd",
+  "verified": false
+ },
+ {
+  "name": "FedEx",
+  "category": "Logistics",
+  "city": "Memphis",
+  "state": "TN",
+  "country": "USA",
+  "id": "KY-00150",
+  "slug": "fedex-memphis-tn",
+  "verified": false
+ },
+ {
+  "name": "HCA Healthcare",
+  "category": "Healthcare",
+  "city": "Nashville",
+  "state": "TN",
+  "country": "USA",
+  "id": "KY-00151",
+  "slug": "hca-healthcare-nashville-tn",
+  "verified": false
+ },
+ {
+  "name": "Oracle",
+  "category": "Technology",
+  "city": "Austin",
+  "state": "TX",
+  "country": "USA",
+  "id": "KY-00152",
+  "slug": "oracle-austin-tx",
+  "verified": false
+ },
+ {
+  "name": "Tesla",
+  "category": "Automotive",
+  "city": "Austin",
+  "state": "TX",
+  "country": "USA",
+  "id": "KY-00153",
+  "slug": "tesla-austin-tx",
+  "verified": false
+ },
+ {
+  "name": "ExxonMobil",
+  "category": "Energy",
+  "city": "Irving",
+  "state": "TX",
+  "country": "USA",
+  "id": "KY-00154",
+  "slug": "exxonmobil-irving-tx",
+  "verified": false
+ },
+ {
+  "name": "Adobe",
+  "category": "Tech",
+  "city": "Lehi",
+  "state": "UT",
+  "country": "USA",
+  "id": "KY-00155",
+  "slug": "adobe-lehi-ut",
+  "verified": false
+ },
+ {
+  "name": "Zions Bancorp",
+  "category": "Finance",
+  "city": "Salt Lake City",
+  "state": "UT",
+  "country": "USA",
+  "id": "KY-00156",
+  "slug": "zions-bancorp-salt-lake-city-ut",
+  "verified": false
+ },
+ {
+  "name": "Capital One",
+  "category": "Finance",
+  "city": "McLean",
+  "state": "VA",
+  "country": "USA",
+  "id": "KY-00157",
+  "slug": "capital-one-mclean-va",
+  "verified": false
+ },
+ {
+  "name": "General Dynamics",
+  "category": "Aerospace",
+  "city": "Reston",
+  "state": "VA",
+  "country": "USA",
+  "id": "KY-00158",
+  "slug": "general-dynamics-reston-va",
+  "verified": false
+ },
+ {
+  "name": "National Life",
+  "category": "Finance",
+  "city": "Montpelier",
+  "state": "VT",
+  "country": "USA",
+  "id": "KY-00159",
+  "slug": "national-life-montpelier-vt",
+  "verified": false
+ },
+ {
+  "name": "Casella Waste",
+  "category": "Utility",
+  "city": "Rutland",
+  "state": "VT",
+  "country": "USA",
+  "id": "KY-00160",
+  "slug": "casella-waste-rutland-vt",
+  "verified": false
+ },
+ {
+  "name": "Microsoft",
+  "category": "Technology",
+  "city": "Redmond",
+  "state": "WA",
+  "country": "USA",
+  "id": "KY-00161",
+  "slug": "microsoft-redmond-wa",
+  "verified": false
+ },
+ {
+  "name": "Amazon",
+  "category": "E-commerce",
+  "city": "Seattle",
+  "state": "WA",
+  "country": "USA",
+  "id": "KY-00162",
+  "slug": "amazon-seattle-wa",
+  "verified": false
+ },
+ {
+  "name": "Starbucks",
+  "category": "Food & Beverage",
+  "city": "Seattle",
+  "state": "WA",
+  "country": "USA",
+  "id": "KY-00163",
+  "slug": "starbucks-seattle-wa",
+  "verified": false
+ },
+ {
+  "name": "Kohler",
+  "category": "Manufacturing",
+  "city": "Kohler",
+  "state": "WI",
+  "country": "USA",
+  "id": "KY-00164",
+  "slug": "kohler-kohler-wi",
+  "verified": false
+ },
+ {
+  "name": "Northwestern Mutual",
+  "category": "Finance",
+  "city": "Milwaukee",
+  "state": "WI",
+  "country": "USA",
+  "id": "KY-00165",
+  "slug": "northwestern-mutual-milwaukee-wi",
+  "verified": false
+ },
+ {
+  "name": "Viatris",
+  "category": "Healthcare",
+  "city": "Canonsburg",
+  "state": "WV",
+  "country": "USA",
+  "id": "KY-00166",
+  "slug": "viatris-canonsburg-wv",
+  "verified": false
+ },
+ {
+  "name": "WesBanco",
+  "category": "Finance",
+  "city": "Wheeling",
+  "state": "WV",
+  "country": "USA",
+  "id": "KY-00167",
+  "slug": "wesbanco-wheeling-wv",
+  "verified": false
+ },
+ {
+  "name": "First Interstate Bancorp",
+  "category": "Finance",
+  "city": "Billings",
+  "state": "WY",
+  "country": "USA",
+  "id": "KY-00168",
+  "slug": "first-interstate-bancorp-billings-wy",
+  "verified": false
+ },
+ {
+  "name": "Cloud Peak Energy",
+  "category": "Energy",
+  "city": "Gillette",
+  "state": "WY",
+  "country": "USA",
+  "id": "KY-00169",
+  "slug": "cloud-peak-energy-gillette-wy",
+  "verified": false
+ }
+]
