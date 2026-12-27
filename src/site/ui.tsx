@@ -1,4 +1,4 @@
-import { useId } from "react";
+import { useId, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import type { Listing } from "./data";
 import { monogram } from "./data";
@@ -67,6 +67,15 @@ export const Icon = {
   box: () => <P d="M3 7.8 12 3l9 4.8v8.4L12 21l-9-4.8V7.8zm0 0 9 4.7 9-4.7M12 12.5V21" />,
   wrench: () => <P d="M14.8 6.2a4.6 4.6 0 0 0-6.1 5.7L3 17.6V21h3.4l5.7-5.7a4.6 4.6 0 0 0 5.7-6.1l-3 3-2.4-.6-.6-2.4 3-3z" />,
   building: () => <P d="M4.5 21V6.2L10.5 3v18m0 0h9.5V10l-6-1.8M7.2 8.2h.01M7.2 12h.01M7.2 16h.01M16.8 13h.01M16.8 17h.01" />,
+  phone: () => <P d="M5.5 3.5h3.6L11 8.2 9.2 9.9a12.5 12.5 0 0 0 4.9 4.9l1.7-1.8 4.7 1.9v3.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 3.5 5.6a2 2 0 0 1 2-2.1z" />,
+  mail: () => <P d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm.5 1.5L12 13l7.5-5.5" />,
+  clock: () => <P d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zm0-13.5V12l3.5 2" />,
+  help: () => <P d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zm-.1-6.4h.01M9.6 9.3a2.6 2.6 0 1 1 3.3 2.4c-.7.3-1 .8-1 1.6v.4" />,
+  arrow: () => <P d="M4 12h15m-6.5-6.5L19 12l-6.5 6.5" />,
+  award: () => <P d="M12 14.5a5.8 5.8 0 1 0 0-11.6 5.8 5.8 0 0 0 0 11.6zm-3.1.6L7.2 21l4.8-2.6 4.8 2.6-1.7-5.9" />,
+  briefcase: () => <P d="M3.5 8h17v11h-17zM9 8V6.2A1.7 1.7 0 0 1 10.7 4.5h2.6A1.7 1.7 0 0 1 15 6.2V8M3.5 13h17" />,
+  scale: () => <P d="M12 4v13m-4.5 4h9M12 4 6.8 6.2M12 4l5.2 2.2M6.8 6.2 4.6 12a2.9 2.9 0 0 0 4.4 0L6.8 6.2zm10.4 0L15 12a2.9 2.9 0 0 0 4.4 0L17.2 6.2z" />,
+  menu: () => <P d="M4 7h16M4 12h16M4 17h16" />,
 };
 
 export function categoryIcon(cat: string) {
@@ -179,7 +188,11 @@ export function ListingCard({ l }: { l: Listing }) {
         </div>
       </div>
       <h3 className="card-name">
-        <Link to={`/business/${l.slug}`}>{l.name}</Link>
+        {l.source === "db" ? (
+          <Link to={`/directory?q=${encodeURIComponent(l.name)}`}>{l.name}</Link>
+        ) : (
+          <Link to={`/business/${l.slug}`}>{l.name}</Link>
+        )}
       </h3>
       <p className="card-loc"><Icon.pin /> {[l.city, l.state, l.country].filter(Boolean).join(", ")}</p>
       <div className="card-trust">
@@ -196,6 +209,8 @@ export function ListingCard({ l }: { l: Listing }) {
 
 /* ---------- Header: ceremonial on desktop, slim on mobile ---------- */
 export function Header() {
+  const [open, setOpen] = useState(false);
+  const close = () => setOpen(false);
   return (
     <header className="site-header">
       <div className="header-inner">
@@ -213,7 +228,25 @@ export function Header() {
           <NavLink to="/profile">My Profile</NavLink>
         </nav>
         <Link to="/advertise" className="btn-listbiz">List Your Business</Link>
+        <button type="button" className="menu-btn" aria-expanded={open}
+          aria-controls="mobile-menu" aria-label={open ? "Close menu" : "Open menu"}
+          onClick={() => setOpen((v) => !v)}>
+          <Icon.menu />
+        </button>
       </div>
+      {open && (
+        <nav className="mobile-menu" id="mobile-menu" aria-label="Mobile menu">
+          <NavLink to="/directory" onClick={close}>Directory</NavLink>
+          <NavLink to="/categories" onClick={close}>Categories</NavLink>
+          <NavLink to="/contracting" onClick={close}>Contracting</NavLink>
+          <NavLink to="/kin-index" onClick={close}>Kin Index</NavLink>
+          <NavLink to="/tri-state" onClick={close}>Tri-State Legacy</NavLink>
+          <NavLink to="/advertise" onClick={close}>Advertise</NavLink>
+          <NavLink to="/faq" onClick={close}>Questions, Answered</NavLink>
+          <NavLink to="/profile" onClick={close}>My Profile</NavLink>
+          <Link to="/advertise" className="btn-listbiz menu-listbiz" onClick={close}>List Your Business</Link>
+        </nav>
+      )}
     </header>
   );
 }
@@ -225,7 +258,7 @@ export function TabBar() {
     <nav className="tabbar" aria-label="Mobile">
       <NavLink to="/" className={cls} end><Icon.home /><span>Home</span></NavLink>
       <NavLink to="/directory" className={cls}><Icon.search /><span>Search</span></NavLink>
-      <NavLink to="/directory" className={cls}><Icon.grid /><span>Categories</span></NavLink>
+      <NavLink to="/categories" className={cls}><Icon.grid /><span>Categories</span></NavLink>
       <NavLink to="/kin-index" className={cls}><Icon.index /><span>Kin Index</span></NavLink>
       <NavLink to="/profile" className={cls}><Icon.user /><span>My Profile</span></NavLink>
     </nav>
@@ -248,10 +281,12 @@ export function Footer() {
         <p className="footer-heritage">The digital revival of the print minority Yellow Pages.</p>
         <nav className="footer-nav" aria-label="Footer">
           <Link to="/directory">Directory</Link>
+          <Link to="/categories">Categories</Link>
           <Link to="/contracting">Contracting</Link>
           <Link to="/kin-index">Kin Index</Link>
           <Link to="/tri-state">Tri-State Legacy</Link>
           <Link to="/advertise">Advertise</Link>
+          <Link to="/faq">Questions, Answered</Link>
           <Link to="/profile">My Profile</Link>
         </nav>
         <p className="footer-fine">© 2026 Kin Yellow · A Tri-State Minority Yellow Pages continuation · Philadelphia, PA</p>

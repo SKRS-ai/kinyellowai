@@ -225,9 +225,85 @@ h1,h2,h3{font-family:Sora,Inter,sans-serif;margin:0}
 .proposed-note{color:var(--ink-muted);font-size:.85rem;line-height:1.55;border-top:1px solid var(--line-paper);padding-top:10px;margin-top:2px}
 .price-tbd{font-size:1.35rem;line-height:1.3}
 
+/* ============ DESIGN UPGRADE — Dec 27, 2026: THE KIN STANDARD ============
+   The signature system (see ~/workspace/kin-yellow-design-upgrade-2026-12-27.md):
+   1. The Gold Thread — a fine gold rule stitched under every section head
+      and across the top of featured surfaces.
+   2. Kin Depth — a CSS-only elevation ladder: paper-flat body, card lift,
+      featured lift with a slight perspective tilt. No WebGL, no libraries.
+   3. The Stamp — listing monograms embossed like a printer's stamp.
+   All motion is hover-only and dies under prefers-reduced-motion. */
+
+/* gold thread + section-head icon chip */
+.section-head{border-bottom:2px solid transparent;border-image:linear-gradient(90deg,var(--gold) 0,var(--gold-dim) 26%,var(--line-paper) 72%) 1;padding-bottom:10px}
+.head-ic{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--gold-tint);vertical-align:-8px;margin-right:2px}
+.head-ic .ic{width:19px;height:19px;color:var(--gold-dim)}
+
+/* kin depth — cards */
+.cards .card{box-shadow:0 1px 2px rgba(27,24,16,.05),0 10px 24px -14px rgba(27,24,16,.22);transition:transform .35s cubic-bezier(.2,.7,.3,1),box-shadow .35s ease,border-color .35s ease}
+.contract-card{box-shadow:0 1px 2px rgba(27,24,16,.05),0 10px 24px -14px rgba(27,24,16,.22);transition:transform .35s cubic-bezier(.2,.7,.3,1),box-shadow .35s ease,border-color .35s ease}
+.tile{transition:transform .35s cubic-bezier(.2,.7,.3,1),box-shadow .35s ease,border-color .35s ease;box-shadow:0 1px 2px rgba(27,24,16,.04),0 8px 18px -12px rgba(27,24,16,.18)}
+.tiles{perspective:900px}
+.face-card{transition:transform .35s cubic-bezier(.2,.7,.3,1),box-shadow .35s ease;box-shadow:0 1px 2px rgba(27,24,16,.05),0 12px 26px -14px rgba(27,24,16,.25)}
+.face-card img{transition:transform .6s cubic-bezier(.2,.7,.3,1)}
+@media (hover:hover){
+  .cards .card:hover{transform:translateY(-4px);border-color:var(--gold-dim);box-shadow:0 2px 3px rgba(27,24,16,.06),0 22px 38px -16px rgba(27,24,16,.32)}
+  .contract-card:hover{transform:translateY(-4px);box-shadow:0 2px 3px rgba(27,24,16,.06),0 22px 38px -16px rgba(27,24,16,.32)}
+  .tile:hover{transform:rotateX(5deg) rotateY(-5deg) translateY(-3px);box-shadow:0 3px 4px rgba(27,24,16,.06),0 20px 32px -14px rgba(27,24,16,.3)}
+  .face-card:hover{transform:translateY(-4px);box-shadow:0 2px 3px rgba(27,24,16,.06),0 24px 40px -16px rgba(27,24,16,.34)}
+  .face-card:hover img{transform:scale(1.045)}
+}
+
+/* the stamp — embossed monogram */
+.mono{box-shadow:inset 0 1px 0 rgba(255,215,0,.4),inset 0 -8px 14px rgba(0,0,0,.5),0 2px 7px rgba(27,24,16,.28)}
+
+/* print-plate frames — an offset gold plate behind portraits */
+.hero-portrait{position:relative}
+.hero-portrait::before{content:"";position:absolute;inset:16px -14px -14px 16px;border:1px solid var(--gold-dim);border-radius:18px}
+.hero-portrait img{position:relative;z-index:1}
+.hero-portrait figcaption{position:relative;z-index:1}
+.founder-medallion{filter:drop-shadow(0 16px 24px rgba(27,24,16,.3))}
+
+/* featured tier — gold thread across the top + a sheen sweep on hover */
+.tiers .featured-tier{border-top:3px solid var(--gold);overflow:hidden}
+.tiers .featured-tier::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,215,0,.14) 48%,transparent 62%);transform:translateX(-110%);pointer-events:none}
+@media (hover:hover){
+  .tiers .featured-tier:hover::after{transform:translateX(110%);transition:transform .9s ease}
+}
+
+/* scene imagery — the trades, in the site's frame language */
+.scene-figure{margin:26px 0 4px}
+.scene-figure img{width:100%;height:auto;max-height:430px;object-fit:cover;display:block;border-radius:18px;border:1px solid var(--gold-dim);box-shadow:0 18px 38px -18px rgba(27,24,16,.45)}
+.scene-figure figcaption{color:var(--ink-muted);font-size:.8rem;margin-top:8px;line-height:1.5}
+.kinband + .scene-figure figcaption,.section .scene-figure figcaption{font-family:"JetBrains Mono",monospace;font-size:.74rem;letter-spacing:.3px}
+.advertise-intro{display:grid;grid-template-columns:1.35fr .85fr;gap:30px;align-items:start}
+.scene-figure.side{margin:0}
+.scene-figure.side img{max-height:none;aspect-ratio:4/5}
+
+/* categories index + faq */
+.tiles.big{grid-template-columns:repeat(auto-fill,minmax(205px,1fr))}
+.tiles.big .tile{padding:20px}
+.faq-list{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.faq-item{background:var(--card);border:1px solid var(--line-paper);border-radius:var(--radius);padding:20px 22px;box-shadow:0 1px 2px rgba(27,24,16,.05),0 10px 24px -14px rgba(27,24,16,.2)}
+.faq-item h3{font-size:1.08rem;margin-bottom:8px}
+.faq-item p{color:var(--ink-muted);line-height:1.65;margin:0}
+.faq-item strong{color:var(--ink)}
+
+/* mobile hamburger menu */
+.menu-btn{display:none;background:transparent;border:1px solid var(--gold-dim);border-radius:10px;padding:8px 10px;cursor:pointer;margin-left:auto}
+.menu-btn .ic{width:22px;height:22px;color:var(--gold)}
+.mobile-menu{display:flex;flex-direction:column;background:#050505;border-top:1px solid var(--line);padding:10px 20px 16px}
+.mobile-menu a{color:var(--text);font-weight:600;font-size:1rem;padding:11px 2px;border-bottom:1px solid var(--line)}
+.mobile-menu a.active{color:var(--gold)}
+.mobile-menu a:hover{text-decoration:none;color:var(--gold)}
+.menu-listbiz{margin-top:14px;text-align:center;border-bottom:0!important;color:#111!important}
+
+:focus-visible{outline:2px solid var(--gold-dim);outline-offset:2px}
+
 @media (prefers-reduced-motion: reduce){
   .pulse-track{animation:none}
   .pulse-viewport{overflow-x:auto}
+  .cards .card,.contract-card,.tile,.face-card,.face-card img,.tiers .featured-tier::after{transition:none!important;transform:none!important}
 }
 
 /* footer — black bookend — + mobile tab bar */
@@ -247,6 +323,10 @@ h1,h2,h3{font-family:Sora,Inter,sans-serif;margin:0}
   .header-seal{display:none}
   .main-nav{display:none}
   .btn-listbiz{display:none}
+  .menu-btn{display:inline-flex;align-items:center}
+  .mobile-menu .menu-listbiz{display:inline-block}
+  .advertise-intro{grid-template-columns:1fr}
+  .scene-figure.side img{aspect-ratio:16/10}
   .pulse-label{padding:9px 10px;font-size:.66rem}
   .pulse-item{padding:10px 16px;font-size:.84rem}
   .jv-panel{padding:22px 18px}
