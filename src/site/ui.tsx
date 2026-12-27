@@ -206,6 +206,7 @@ export function Header() {
         <HeritageSeal size={56} className="header-seal" />
         <nav className="main-nav" aria-label="Main">
           <NavLink to="/directory">Directory</NavLink>
+          <NavLink to="/contracting">Contracting</NavLink>
           <NavLink to="/kin-index">Kin Index</NavLink>
           <NavLink to="/tri-state">Tri-State Legacy</NavLink>
           <NavLink to="/advertise">Advertise</NavLink>
@@ -247,6 +248,7 @@ export function Footer() {
         <p className="footer-heritage">The digital revival of the print minority Yellow Pages.</p>
         <nav className="footer-nav" aria-label="Footer">
           <Link to="/directory">Directory</Link>
+          <Link to="/contracting">Contracting</Link>
           <Link to="/kin-index">Kin Index</Link>
           <Link to="/tri-state">Tri-State Legacy</Link>
           <Link to="/advertise">Advertise</Link>

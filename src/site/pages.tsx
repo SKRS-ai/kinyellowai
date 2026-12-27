@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom"
 import {
   LISTINGS, CATEGORIES, COUNTRIES, US_STATES,
   searchListings, byCategory, bySlug, monogram,
+  NICHE_GROUPS, NICHE_LISTINGS, NICHE_COUNTRIES, nicheListings, featuredThisWeek,
 } from "./data";
 import { ListingCard, Icon, categoryIcon, BallStandardBadge, FounderMedallion } from "./ui";
 
@@ -225,6 +226,59 @@ function Contracts() {
   );
 }
 
+/* ================= THE FOCUS BAND (homepage) =================
+   Neo's niche decision (Dec 27, 2026): Kin Yellow's sharp focus is heavy
+   machinery + government contracting, alongside local business of every kind.
+   Every figure below is computed from listings.json. */
+function FocusBand() {
+  return (
+    <section className="kinband">
+      <div className="kinband-inner">
+        <p className="band-kicker">The Kin Yellow Focus</p>
+        <h2>Heavy Machinery &amp; Government Contracting — <span className="gold">and every local business that keeps them running</span></h2>
+        <p>
+          This is the directory's sharp edge: equipment dealers, rental houses, contractors and
+          suppliers, gathered in one place where government buyers and prime contractors find
+          capacity — worldwide. Local business of every kind stands right beside it, exactly as
+          it did in Bess Ball's print editions. Ad space runs on both sides of that house:
+          the storefront on Main Street and the contracting partner on the bid.
+        </p>
+        <p className="band-stats">
+          {NICHE_LISTINGS.length} focus listings · {NICHE_GROUPS.length} focus groups · {NICHE_COUNTRIES} countries
+        </p>
+        <div className="band-actions">
+          <Link to="/contracting" className="btn-gold">Enter the focus hub</Link>
+          <Link to="/advertise" className="btn-ghost">Advertise on either side</Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ==================== TRENDING BUSINESS (feed) ====================
+   The directory carries no traffic signal yet, so this rail is labeled for
+   what it is: a weekly rotation — six listings take the spotlight each week,
+   in turn, selected by the calendar and never bought. */
+function Trending() {
+  const picks = useMemo(() => featuredThisWeek(6), []);
+  return (
+    <section className="section">
+      <div className="section-head">
+        <h2>Trending Business</h2>
+        <span className="head-note">Featured this week</span>
+      </div>
+      <p className="page-lede">
+        Six listings take the spotlight each week, in turn — a rotation by the calendar, so
+        every business in the directory gets its week in front of Kin Yellow's readers.
+        The rotation is never bought and never ranked by payment.
+      </p>
+      <div className="cards">
+        {picks.map((l) => <ListingCard key={l.id} l={l} />)}
+      </div>
+    </section>
+  );
+}
+
 /* ================================ HOME ================================ */
 export function Home() {
   const nav = useNavigate();
@@ -279,6 +333,8 @@ export function Home() {
 
       <Pulse />
 
+      <FocusBand />
+
       <section className="section">
         <div className="section-head">
           <h2>Browse by category</h2>
@@ -304,6 +360,8 @@ export function Home() {
           {featured.map((l) => <ListingCard key={l.id} l={l} />)}
         </div>
       </section>
+
+      <Trending />
 
       <Faces />
 
@@ -548,6 +606,85 @@ export function TriState() {
   );
 }
 
+/* ==================== THE FOCUS HUB (/contracting) ====================
+   The directory's sharp focus as its own page: heavy machinery + government
+   contracting. Only real listings from listings.json appear here — grouped
+   under the focus groups defined in data.ts, counts computed. */
+export function Contracting() {
+  return (
+    <main>
+      <section className="section page">
+        <p className="band-kicker">The Kin Yellow Focus</p>
+        <h1 className="page-title">Heavy Machinery &amp; Government Contracting</h1>
+        <p className="page-lede">
+          The place government buyers and prime contractors find capacity. Equipment dealers,
+          rental houses, contractors and suppliers — listed in one directory, worldwide, with
+          every listing's verification status shown plainly. This hub is the directory's sharp
+          focus; the local businesses of the full directory stand behind it, because the
+          companies here run on the same streets Bess Ball's advertisers did.
+        </p>
+        <p className="result-count" role="status">
+          {NICHE_LISTINGS.length} listings in the focus · {NICHE_COUNTRIES} countries ·{" "}
+          {LISTINGS.length} listings across the full directory
+        </p>
+        <div className="band-actions">
+          <Link to="/advertise" className="btn-gold">Take the Contractor Spotlight</Link>
+          <Link to="/directory" className="btn-ghost btn-ghost-paper">Browse the full directory</Link>
+        </div>
+      </section>
+
+      {NICHE_GROUPS.map((g) => {
+        const rows = nicheListings(g);
+        return (
+          <section className="section" key={g.name}>
+            <div className="section-head">
+              <h2>{g.name}</h2>
+              <span className="head-note">{rows.length} {rows.length === 1 ? "listing" : "listings"}</span>
+            </div>
+            <p className="page-lede">{g.blurb}</p>
+            <div className="cards">
+              {rows.map((l) => <ListingCard key={l.id} l={l} />)}
+            </div>
+          </section>
+        );
+      })}
+
+      <Contracts />
+
+      <section className="section">
+        <div className="section-head">
+          <h2>One network, every side of the work</h2>
+        </div>
+        <p className="page-lede">
+          Kin Yellow is one house in the Kin network. The contracting side is anchored by
+          Solomon Kin LLC — heavy machinery, government contracting and the Philadelphia
+          flagship program — and Solomon Kin Construction. Businesses listed here are seen
+          across that network as cross-network placements open.
+        </p>
+        <div className="net-links">
+          <a className="net-link" href="https://solomonkinllc.com" target="_blank" rel="noreferrer">Solomon Kin LLC — corporate parent</a>
+          <a className="net-link" href="https://solomonkinconstruction.com" target="_blank" rel="noreferrer">Solomon Kin Construction</a>
+          <Link className="net-link" to="/tri-state">The Tri-State legacy behind this directory</Link>
+        </div>
+      </section>
+
+      <section className="kinband">
+        <div className="kinband-inner">
+          <p className="band-kicker">For contracting partners &amp; suppliers</p>
+          <h2>Run capacity? Stand where the buyers look.</h2>
+          <p>
+            The Contractor Spotlight puts a contracting business at the front of this hub —
+            in front of the buyers, primes and partners who work this side of the directory.
+          </p>
+          <div className="band-actions">
+            <Link to="/advertise" className="btn-gold">See the Contractor Spotlight</Link>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
 /* =============================== ADVERTISE =============================== */
 export function Advertise() {
   return (
@@ -557,6 +694,9 @@ export function Advertise() {
       <p className="page-lede">
         A basic listing is free, forever. Paid placements put your business in front of the
         directory's searchers — and every paid tier includes the path to RealAIID verification.
+        Ad space runs on both sides of this house: local businesses of every kind, and the
+        contracting partners and suppliers of the directory's heavy machinery &amp; government
+        contracting focus — in the Tri-State and worldwide.
       </p>
       <div className="cards tiers">
         <article className="card">
@@ -586,6 +726,30 @@ export function Advertise() {
             <li><Icon.check /> Front-page presence and category leadership</li>
             <li><Icon.check /> KinOS Intake routing priority</li>
           </ul>
+        </article>
+      </div>
+      <h2 className="sub-title">For contracting partners &amp; suppliers</h2>
+      <p className="page-lede">
+        The contracting side of the house: the firms government buyers and prime contractors
+        come to this directory to find. The Spotlight is the proposed flagship placement of
+        the <Link to="/contracting">Heavy Machinery &amp; Government Contracting hub</Link>.
+      </p>
+      <div className="cards tiers">
+        <article className="card featured-tier">
+          <span className="tier-ribbon">Proposed</span>
+          <h3 className="card-name">Contractor Spotlight</h3>
+          <p className="price price-tbd">Pricing at payment launch</p>
+          <ul className="feat">
+            <li><Icon.check /> Showcase placement in the Heavy Machinery &amp; Government Contracting hub</li>
+            <li><Icon.check /> Rotation at the front of your focus group, in front of buyers and primes</li>
+            <li><Icon.check /> Cross-network presence across the Kin properties as network placements open</li>
+            <li><Icon.check /> Path to RealAIID verification included</li>
+          </ul>
+          <p className="proposed-note">
+            A proposed tier: its final price is set at the directory's payment launch, and
+            checkout opens at launch — straight to payment, the same as every tier above.
+            Until then, places in line are held in order.
+          </p>
         </article>
       </div>
       <p className="claim-note">
