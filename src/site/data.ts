@@ -9,6 +9,10 @@ export interface Listing {
   country: string;
   slug: string;
   verified: boolean;
+  /* "db" = row merged live from the Supabase businesses table (see db.ts);
+     its card links back to a directory search rather than a detail page,
+     because detail pages are built from the bundled registry. */
+  source?: "db";
 }
 
 export const LISTINGS: Listing[] = (raw as Listing[]).slice();

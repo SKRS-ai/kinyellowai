@@ -6,6 +6,14 @@ import {
   NICHE_GROUPS, NICHE_LISTINGS, NICHE_COUNTRIES, nicheListings, featuredThisWeek,
 } from "./data";
 import { ListingCard, Icon, categoryIcon, BallStandardBadge, FounderMedallion } from "./ui";
+import { SCENE_MACHINERY, SCENE_WAREHOUSE, SCENE_CAFE_OWNER } from "./scenes";
+import { useDbListings } from "./db";
+
+/* Section-head icon chip — the Chip & Seal language: a gold-line icon in a
+   pale-gold chip naming the job of the section it heads. */
+export function HeadIc({ children }: { children: React.ReactNode }) {
+  return <span className="head-ic" aria-hidden="true">{children}</span>;
+}
 
 /* ============================ THE PULSE (feed) ============================ */
 /* Every figure below is computed from src/data/listings.json — nothing invented. */
@@ -65,7 +73,7 @@ function Faces() {
   return (
     <section className="section">
       <div className="section-head">
-        <h2>Faces of the Directory</h2>
+        <h2><HeadIc><Icon.user /></HeadIc> Faces of the Directory</h2>
         <Link to="/kinos-intake?type=claim" className="head-link">Claim your spotlight →</Link>
       </div>
       <p className="page-lede">
@@ -199,7 +207,7 @@ function Contracts() {
   return (
     <section className="section">
       <div className="section-head">
-        <h2>Contracts Near You</h2>
+        <h2><HeadIc><Icon.briefcase /></HeadIc> Contracts Near You</h2>
         <span className="head-note">Opportunities for businesses like yours</span>
       </div>
       <p className="page-lede">
@@ -264,7 +272,7 @@ function Trending() {
   return (
     <section className="section">
       <div className="section-head">
-        <h2>Trending Business</h2>
+        <h2><HeadIc><Icon.chart /></HeadIc> Trending Business</h2>
         <span className="head-note">Featured this week</span>
       </div>
       <p className="page-lede">
@@ -337,8 +345,8 @@ export function Home() {
 
       <section className="section">
         <div className="section-head">
-          <h2>Browse by category</h2>
-          <Link to="/directory" className="head-link">All categories →</Link>
+          <h2><HeadIc><Icon.grid /></HeadIc> Browse by category</h2>
+          <Link to="/categories" className="head-link">All categories →</Link>
         </div>
         <div className="tiles">
           {CATEGORIES.slice(0, 8).map((c) => (
@@ -353,7 +361,7 @@ export function Home() {
 
       <section className="section">
         <div className="section-head">
-          <h2>In the directory now</h2>
+          <h2><HeadIc><Icon.index /></HeadIc> In the directory now</h2>
           <Link to="/directory" className="head-link">Browse all {LISTINGS.length} →</Link>
         </div>
         <div className="cards">
@@ -409,12 +417,29 @@ export function Directory() {
   const [qIn, setQIn] = useState(q);
   const [wIn, setWIn] = useState(w);
 
+  /* The live layer: rows from the directory's own database (Supabase
+     `businesses`, via db.ts) merge under the bundled registry the moment
+     the database answers. Until it does, the bundled 169 stand alone. */
+  const dbRows = useDbListings();
+  const pool = useMemo(() => {
+    if (!dbRows || dbRows.length === 0) return LISTINGS;
+    const known = new Set(LISTINGS.map((l) => l.name.toLowerCase()));
+    return [...LISTINGS, ...dbRows.filter((r) => !known.has(r.name.toLowerCase()))];
+  }, [dbRows]);
+
   const results = useMemo(() => {
-    let r = cat ? byCategory(cat) : searchListings(q, w);
-    if (cat && (q || w)) r = r.filter((l) => searchListings(q, w).includes(l));
+    const needle = q.trim().toLowerCase();
+    const place = w.trim().toLowerCase();
+    const matches = (l: (typeof pool)[number]) => {
+      const inQ = !needle || l.name.toLowerCase().includes(needle) || l.category.toLowerCase().includes(needle);
+      const inW = !place || l.city.toLowerCase().includes(place) || l.state.toLowerCase().includes(place) || l.country.toLowerCase().includes(place);
+      return inQ && inW;
+    };
+    let r = cat ? pool.filter((l) => l.category === cat) : pool.filter(matches);
+    if (cat && (q || w)) r = r.filter(matches);
     if (verifiedOnly) r = r.filter((l) => l.verified);
     return r;
-  }, [q, w, cat, verifiedOnly]);
+  }, [pool, q, w, cat, verifiedOnly]);
 
   const set = (patch: Record<string, string>) => {
     const next = new URLSearchParams(params);
@@ -451,6 +476,8 @@ export function Directory() {
 
       <p className="result-count" role="status">
         {results.length} {results.length === 1 ? "listing" : "listings"}
+        {dbRows && dbRows.length > 0 &&
+          ` · ${dbRows.length} from the live database`}
         {verifiedOnly && results.length === 0 &&
           " — verification is rolling out now; listings appear here as their RealAIID verification completes."}
       </p>
@@ -631,14 +658,19 @@ export function Contracting() {
           <Link to="/advertise" className="btn-gold">Take the Contractor Spotlight</Link>
           <Link to="/directory" className="btn-ghost btn-ghost-paper">Browse the full directory</Link>
         </div>
+        <figure className="scene-figure">
+          <img src={SCENE_MACHINERY} alt="A heavy equipment yard at golden hour — a row of yellow forklifts and a compact excavator lined up on gravel under a dusk sky" loading="lazy" />
+          <figcaption>A scene of the trade — the equipment yard at golden hour. Scenes of the trades illustrate this hub; the listings below are the directory's real businesses.</figcaption>
+        </figure>
       </section>
 
       {NICHE_GROUPS.map((g) => {
         const rows = nicheListings(g);
+        const gIcon = g.name.startsWith("Heavy") ? <Icon.gear /> : g.name.startsWith("Energy") ? <Icon.energy /> : <Icon.helmet />;
         return (
           <section className="section" key={g.name}>
             <div className="section-head">
-              <h2>{g.name}</h2>
+              <h2><HeadIc>{gIcon}</HeadIc> {g.name}</h2>
               <span className="head-note">{rows.length} {rows.length === 1 ? "listing" : "listings"}</span>
             </div>
             <p className="page-lede">{g.blurb}</p>
@@ -661,6 +693,10 @@ export function Contracting() {
           flagship program — and Solomon Kin Construction. Businesses listed here are seen
           across that network as cross-network placements open.
         </p>
+        <figure className="scene-figure">
+          <img src={SCENE_WAREHOUSE} alt="Inside a bright warehouse — a forklift operator moving a pallet of boxes while a colleague checks a tablet" loading="lazy" />
+          <figcaption>A scene of the trade — warehouse crews keep the contracts moving.</figcaption>
+        </figure>
         <div className="net-links">
           <a className="net-link" href="https://solomonkinllc.com" target="_blank" rel="noreferrer">Solomon Kin LLC — corporate parent</a>
           <a className="net-link" href="https://solomonkinconstruction.com" target="_blank" rel="noreferrer">Solomon Kin Construction</a>
@@ -691,13 +727,19 @@ export function Advertise() {
     <main className="section page">
       <p className="band-kicker">For businesses</p>
       <h1 className="page-title">Be found where the legacy lives</h1>
-      <p className="page-lede">
-        A basic listing is free, forever. Paid placements put your business in front of the
-        directory's searchers — and every paid tier includes the path to RealAIID verification.
-        Ad space runs on both sides of this house: local businesses of every kind, and the
-        contracting partners and suppliers of the directory's heavy machinery &amp; government
-        contracting focus — in the Tri-State and worldwide.
-      </p>
+      <div className="advertise-intro">
+        <p className="page-lede">
+          A basic listing is free, forever. Paid placements put your business in front of the
+          directory's searchers — and every paid tier includes the path to RealAIID verification.
+          Ad space runs on both sides of this house: local businesses of every kind, and the
+          contracting partners and suppliers of the directory's heavy machinery &amp; government
+          contracting focus — in the Tri-State and worldwide.
+        </p>
+        <figure className="scene-figure side">
+          <img src={SCENE_CAFE_OWNER} alt="A café owner standing behind her counter, arms folded, espresso machine and shelves of cups behind her" loading="lazy" />
+          <figcaption>A scene of the trade — the owner behind the counter is who a listing stands for.</figcaption>
+        </figure>
+      </div>
       <div className="cards tiers">
         <article className="card">
           <h3 className="card-name">Listed</h3>
@@ -844,6 +886,174 @@ export function KinOSIntake() {
           <Link to="/kin-index" className="head-link">Back to the Kin Index →</Link>{" · "}
           <Link to="/tri-state" className="head-link">Read the Tri-State legacy →</Link>
         </p>
+      </div>
+    </main>
+  );
+}
+
+/* ============================= CATEGORIES =============================
+   The full category index — every category in the directory with its
+   gold-line icon and its real, computed count. This is the page the
+   mobile "Categories" tab has always promised. */
+export function Categories() {
+  return (
+    <main className="section page">
+      <p className="band-kicker">The Directory · A–Z of the trades</p>
+      <h1 className="page-title">Every category in the directory</h1>
+      <p className="page-lede">
+        {CATEGORIES.length} categories, {LISTINGS.length} listings — each tile opens the
+        directory filtered to that category. The directory's sharp focus — heavy machinery
+        and government contracting — has its own hub:{" "}
+        <Link to="/contracting">enter the focus hub</Link>.
+      </p>
+      <div className="tiles big">
+        {CATEGORIES.map((c) => (
+          <Link key={c.name} to={`/directory?cat=${encodeURIComponent(c.name)}`} className="tile">
+            <span className="tile-chip">{categoryIcon(c.name)}</span>
+            <span className="tile-name">{c.name}</span>
+            <span className="tile-count">{c.count} {c.count === 1 ? "listing" : "listings"}</span>
+          </Link>
+        ))}
+      </div>
+      <h2 className="sub-title">Browse by place</h2>
+      <div className="browse-cols">
+        <div>
+          <h3>United States</h3>
+          <ul className="plain-list">
+            {US_STATES.map((s) => (
+              <li key={s.name}><Link to={`/directory?w=${encodeURIComponent(s.name)}`}>{s.name}</Link> · {s.count}</li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h3>Worldwide</h3>
+          <ul className="plain-list">
+            {COUNTRIES.map((c) => (
+              <li key={c.name}><Link to={`/directory?w=${encodeURIComponent(c.name)}`}>{c.name}</Link> · {c.count}</li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </main>
+  );
+}
+
+/* ================================ FAQ ================================
+   Questions, answered — every answer drawn from the directory's own
+   published facts. Nothing here promises what the site does not do. */
+const FAQ_ITEMS: { icon: React.ReactNode; q: string; a: React.ReactNode }[] = [
+  {
+    icon: <Icon.book />,
+    q: "What is Kin Yellow?",
+    a: (
+      <p>Kin Yellow is the digital continuation of the <strong>Tri-State Minority Yellow
+        Pages</strong> — the business directory Bessie Woodbury “Bess” Ball founded in
+        Philadelphia in 1992 and published in ten print editions across Delaware, New Jersey
+        and Pennsylvania. Kin Yellow is its eleventh edition, and its first digital one.</p>
+    ),
+  },
+  {
+    icon: <Icon.check />,
+    q: "Is a listing really free?",
+    a: (
+      <p>Yes. A basic listing — directory listing with category and location, a claimable
+        profile, and eligibility for RealAIID verification — is <strong>$0, forever</strong>.
+        Paid tiers exist for placement: Featured at $49/mo and Kin Command at $499/mo, and
+        the proposed Contractor Spotlight for the contracting hub, priced at payment launch.
+        Checkout opens with the directory's payment launch; listings and claims are being
+        taken now, in order.</p>
+    ),
+  },
+  {
+    icon: <Icon.user />,
+    q: "How do I claim my business?",
+    a: (
+      <p>Start at the <Link to="/kinos-intake?type=claim">KinOS Intake claim route</Link>.
+        Claiming is how a listing's profile gets completed — phone, hours, photos and
+        services appear as the owner supplies them. Until a profile is completed, the listing
+        shows exactly what the directory holds: name, category and place.</p>
+    ),
+  },
+  {
+    icon: <Icon.shield />,
+    q: "What does “RealAIID — Not yet verified” mean?",
+    a: (
+      <p>It means the listing is real in the directory but its identity check has not
+        completed yet — and the directory says so plainly instead of implying otherwise.
+        Verification is rolling out now; a business carries the <strong>RealAIID
+        Verified</strong> badge only when its identity has been checked against real
+        records. The <strong>Integrity Index</strong> works the same way: a score publishes
+        only when the data supports it — never before, never invented.</p>
+    ),
+  },
+  {
+    icon: <Icon.award />,
+    q: "Can I buy the Verified badge?",
+    a: (
+      <p>No. The badge is measured against <strong>the Ball Standard</strong> — named for
+        founder Bess Ball — and it is earned, never bought, never assumed. Paid placement is
+        a different thing with a different name: a <strong>Featured</strong> ribbon, always
+        labelled as what it is. Money can buy position in this directory; it cannot buy
+        proof.</p>
+    ),
+  },
+  {
+    icon: <Icon.briefcase />,
+    q: "Why the focus on heavy machinery and government contracting?",
+    a: (
+      <p>Because that is where this house works. The directory's sharp focus gathers
+        equipment dealers, rental houses, contractors and suppliers — {NICHE_LISTINGS.length}{" "}
+        listings across {NICHE_COUNTRIES} countries — in one place where government buyers
+        and prime contractors find capacity. Local business of every kind stands right
+        beside it, exactly as it did in Bess Ball's print editions. See the{" "}
+        <Link to="/contracting">focus hub</Link>.</p>
+    ),
+  },
+  {
+    icon: <Icon.quote />,
+    q: "How does KinOS Intake work?",
+    a: (
+      <p>KinOS Intake is where requests enter the Kin network: describe what you need once,
+        and KinOS routes the request to listed businesses for quotes. Intake submission
+        opens with the Kin platform launch; in the meantime the directory itself is fully
+        open — searching and browsing need no account, today.</p>
+    ),
+  },
+  {
+    icon: <Icon.layers />,
+    q: "What is the Kin Index?",
+    a: (
+      <p>The hub above the directory — MyAIKin, YourRealAIID, the Integrity Index, Persona
+        Hub, Everward Tours and Graveyard™ under one roof, where identity, trust, community
+        and memory meet the directory. <Link to="/kin-index">Enter the Kin Index</Link>.</p>
+    ),
+  },
+];
+export function Faq() {
+  return (
+    <main className="section page">
+      <p className="band-kicker">Questions, Answered</p>
+      <h1 className="page-title">How Kin Yellow works</h1>
+      <p className="page-lede">
+        The short answers, in the directory's own words — how listing, claiming,
+        verification and advertising actually work here.
+      </p>
+      <div className="faq-list">
+        {FAQ_ITEMS.map((item) => (
+          <article className="faq-item" key={item.q}>
+            <h3><HeadIc>{item.icon}</HeadIc> {item.q}</h3>
+            {item.a}
+          </article>
+        ))}
+      </div>
+      <div className="intake-band">
+        <h2>Still deciding?</h2>
+        <p>Browse first — the directory is open with no account. When you are ready to be
+          listed, claimed or featured, the Advertise page lays out every tier in plain terms.</p>
+        <div className="band-actions">
+          <Link to="/directory" className="btn-gold">Browse the directory</Link>
+          <Link to="/advertise" className="btn-ghost btn-ghost-paper">See the tiers</Link>
+        </div>
       </div>
     </main>
   );
