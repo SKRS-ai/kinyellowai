@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim Your Profile — Kin Yellow</title>
+<meta name="description" content="Claim a Kin Yellow Certified Business profile: verify control by domain email, a site verification tag, or a DNS record, and take over your company&#x27;s page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../src/styles/main.css">
+<link rel="stylesheet" href="../assets/adband/adband.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+<a class="wordmark" href="../index.html"><span class="wm-name">KIN YELLOW</span><span class="wm-sub">11th Edition · First Digital · Tri-State Minority Yellow Pages</span></a>
+<nav class="main-nav">
+<a class="" href="../directory.html">Directory</a>
+<a class="active" href="../directory/claim.html">Claim a Profile</a>
+<a class="" href="../directory/advertise.html">Advertise</a>
+<a class="nav-cta" href="../directory/register.html">Register Your Business</a>
+</nav></div></header>
+
+<section class="block"><div class="wrap">
+  <div class="section-head"><span class="kicker">Claim a Profile</span><h2>This page is yours. Prove it, and it's yours.</h2>
+  <p>Every Kin Yellow profile moves through three states. <strong>Unclaimed</strong> — compiled from public business information, waiting. <strong>Pending Verification</strong> — a claim is in and control is being proven. <strong>Claimed &amp; Verified</strong> — the business controls its facts, links and advertising.</p></div>
+
+  <div class="notice">Claims are verified one of three ways: an email from your business's own domain, a verification file or meta tag placed on your official website, or a DNS TXT record on your domain. Kin Yellow never asks for passwords or payment details in a claim.</div>
+
+  <div class="wrap" style="padding:0 0 22px"><aside class="kyad kyad--leaderboard" aria-label="Advertisement — The Solomon Kin Network, powered by Kin Yellow">
+  <span class="kyad-adlabel">Advertisement</span>
+  <div class="kyad-stage">
+    <a class="kyad-lockup" href="#" aria-label="">
+      <span class="kyad-logo"><img src="" alt=""></span>
+      <span class="kyad-lockuptext">
+        <span class="kyad-group"></span>
+        <span class="kyad-name"></span>
+        <span class="kyad-tag"></span>
+      </span>
+    </a>
+    <div class="kyad-media"></div>
+  </div>
+  <div class="kyad-progress" aria-hidden="true"><i></i></div>
+  <div class="kyad-ky">
+    <a class="kyad-ky-brand" href="../index.html" aria-label="Kin Yellow">
+      <span class="kyad-ky-chip"><img src="" alt="Kin Yellow logo"></span>
+      <span class="kyad-ky-powered">Powered by <strong>Kin Yellow</strong></span>
+    </a>
+    <a class="kyad-ky-cta" href="../directory/advertise.html">Advertise with Kin Yellow</a>
+  </div>
+</aside>
+</div>
+
+  <form class="form-card" id="claimForm">
+    <div class="field"><label for="cf-profile">Your business profile</label>
+      <select id="cf-profile" name="profile" required><option value="">Select your profile…</option><option value="caterpillar">Caterpillar Inc. — Heavy Machinery &amp; Equipment</option>
+<option value="comcast">Comcast Corporation — Media &amp; Communications</option>
+<option value="cummins">Cummins Inc. — Engines &amp; Power Systems</option>
+<option value="deere-company">Deere &amp; Company — Heavy Machinery &amp; Equipment</option>
+<option value="herc-rentals">Herc Rentals Inc. — Equipment Rental &amp; Leasing</option>
+<option value="komatsu">Komatsu Ltd. — Heavy Machinery &amp; Equipment</option>
+<option value="leidos">Leidos, Inc. — Government Contracting &amp; Defense</option>
+<option value="lockheed-martin">Lockheed Martin Corporation — Government Contracting &amp; Defense</option>
+<option value="saic">SAIC — Science Applications International Corporation — Government Contracting &amp; Defense</option>
+<option value="sunbelt-rentals">Sunbelt Rentals — Equipment Rental &amp; Leasing</option>
+<option value="boeing">The Boeing Company — Government Contracting &amp; Defense</option>
+<option value="vanguard">The Vanguard Group, Inc. — Financial Services</option>
+<option value="united-rentals">United Rentals, Inc. — Equipment Rental &amp; Leasing</option>
+<option value="wawa">Wawa, Inc. — Food, Fuel &amp; Convenience</option></select></div>
+    <div class="field"><label for="cf-name">Your name</label><input id="cf-name" name="name" required autocomplete="name"></div>
+    <div class="field"><label for="cf-email">Business email <span class="hint">— on the business's own domain, if you choose domain verification</span></label><input id="cf-email" name="email" type="email" required autocomplete="email"></div>
+    <div class="field"><label for="cf-site">Official website</label><input id="cf-site" name="website" type="url" placeholder="https://" required></div>
+    <div class="field"><label>Verification method</label>
+      <div class="radio-row">
+        <label class="radio-card"><input type="radio" name="method" value="domain-email" checked> <strong>Domain Email</strong><span>We email a confirmation link to an address on your domain.</span></label>
+        <label class="radio-card"><input type="radio" name="method" value="site-tag"> <strong>Site Tag</strong><span>Place a verification file or meta tag on your official site.</span></label>
+        <label class="radio-card"><input type="radio" name="method" value="dns-txt"> <strong>DNS TXT</strong><span>Add a TXT record we give you to your domain's DNS.</span></label>
+      </div></div>
+    <button class="btn" type="submit">Submit Claim</button>
+    <p style="margin-top:12px;font-size:13.5px;color:var(--muted)">Prefer email? Write to <a href="mailto:infobus@solomonkinllc.com">infobus@solomonkinllc.com</a> from your business domain with your profile name.</p>
+  </form>
+  <div class="success-box" id="claimDone" hidden>
+    <h3>Claim received — Pending Verification</h3>
+    <p>Your claim is in. Kin Yellow will run the verification you selected; when it passes, this profile flips to <strong>Claimed &amp; Verified</strong> and control of its facts, links and advertising passes to your business.</p>
+    <p style="margin-top:10px"><a class="btn dark" href="../directory.html">Return to the Directory</a></p>
+  </div>
+</div></section>
+<div class="adwrap">
+<aside class="kyad" aria-label="Advertisement — The Solomon Kin Network, powered by Kin Yellow">
+  <span class="kyad-adlabel">Advertisement</span>
+  <div class="kyad-head"><span class="kyad-rule"></span><p class="kyad-signame">The Solomon Kin Network</p><span class="kyad-rule"></span></div>
+  <p class="kyad-sub">One family of brands — now showing</p>
+  <div class="kyad-stage">
+    <a class="kyad-lockup" href="#" aria-label="">
+      <span class="kyad-group"></span>
+      <span class="kyad-logo"><img src="" alt=""></span>
+      <span class="kyad-name"></span>
+    </a>
+    <div class="kyad-media"></div>
+  </div>
+  <p class="kyad-tag"></p>
+  <div class="kyad-progress" aria-hidden="true"><i></i></div>
+  <div class="kyad-ky">
+    <a class="kyad-ky-brand" href="../index.html" aria-label="Kin Yellow">
+      <span class="kyad-ky-chip"><img src="" alt="Kin Yellow logo"></span>
+      <span class="kyad-ky-powered">Powered by <strong>Kin Yellow</strong></span>
+    </a>
+    <a class="kyad-ky-cta" href="../directory/advertise.html">Advertise with Kin Yellow</a>
+    <a class="kyad-ky-cta" href="../directory/register.html">Register your business with Kin Yellow</a>
+  </div>
+</aside>
+</div>
+<footer class="site-foot"><div class="wrap">
+<div class="cols">
+  <div><h4>Kin Yellow</h4>
+    <a href="../directory.html">Business Directory</a>
+    <a href="../directory/register.html">Register Your Business</a>
+    <a href="../directory/claim.html">Claim a Profile</a>
+    <a href="../directory/advertise.html">Advertise</a>
+  </div>
+  <div><h4>Top Categories</h4>
+    <a href="../directory.html?cat=Heavy%20Machinery%20%26%20Equipment">Heavy Machinery &amp; Equipment</a>
+    <a href="../directory.html?cat=Equipment%20Rental%20%26%20Leasing">Equipment Rental &amp; Leasing</a>
+    <a href="../directory.html?cat=Government%20Contracting%20%26%20Defense">Government Contracting &amp; Defense</a>
+    <a href="../directory.html?cat=Engines%20%26%20Power%20Systems">Engines &amp; Power Systems</a>
+  </div>
+  <div><h4>The Agency</h4>
+    <a href="../index.html#legacy">The Tri-State Legacy</a>
+    <a href="../directory/advertise.html#network">The Kin Yellow Ad Network</a>
+    <a href="../directory/advertise.html#affiliates">Affiliate Placements</a>
+    <a href="mailto:infobus@solomonkinllc.com">Contact the Directory</a>
+  </div>
+</div>
+<p class="fine">Kin Yellow is the digital continuation of the Tri-State Minority Yellow Pages founded by Bess Ball — the 11th edition, and the first published for the screen. Directory profiles are compiled from public business information; a profile marked Unclaimed has not yet been verified or taken over by the business it describes. Claimed &amp; Verified profiles are controlled by their businesses. Advertising placements in the network rotation are labelled Advertisement and are shown one at a time.</p>
+</div></footer>
+<script>
+window.KYAD = {
+  assetBase: "https://solomonkinllc.com/assets/",
+  spotBase: null,
+  logoOverrides: {},
+  kyLogo: "kinyellow-logo.svg"
+};
+</script>
+<script src="../assets/adband/ads-playlist.js"></script>
+<script src="../assets/adband/adband.js"></script>
+
+<script src="../src/js/app.js"></script>
+</body>
+</html>

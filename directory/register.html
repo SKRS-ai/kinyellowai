@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register Your Business — Kin Yellow</title>
+<meta name="description" content="Register with Kin Yellow in three steps: create your account, claim an existing certified profile or create a new one, and choose your advertising tier.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../src/styles/main.css">
+<link rel="stylesheet" href="../assets/adband/adband.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+<a class="wordmark" href="../index.html"><span class="wm-name">KIN YELLOW</span><span class="wm-sub">11th Edition · First Digital · Tri-State Minority Yellow Pages</span></a>
+<nav class="main-nav">
+<a class="" href="../directory.html">Directory</a>
+<a class="" href="../directory/claim.html">Claim a Profile</a>
+<a class="" href="../directory/advertise.html">Advertise</a>
+<a class="nav-cta active" href="../directory/register.html">Register Your Business</a>
+</nav></div></header>
+
+<section class="block"><div class="wrap">
+  <div class="section-head"><span class="kicker">Registration</span><h2>Three steps into the book</h2>
+  <p>One pass: <strong>register</strong> your account, <strong>claim or create</strong> your profile, and choose the <strong>advertising tier</strong> your business stands on. The Certified Listing is free.</p></div>
+
+  <div class="notice"><strong>Staged intake notice:</strong> this registration flow is in staged preview. Submissions are recorded for the Kin Yellow back office; no payment is taken at registration — paid tiers are invoiced only after your profile is Claimed &amp; Verified.</div>
+
+  <div class="wrap" style="padding:0 0 22px"><aside class="kyad kyad--leaderboard" aria-label="Advertisement — The Solomon Kin Network, powered by Kin Yellow">
+  <span class="kyad-adlabel">Advertisement</span>
+  <div class="kyad-stage">
+    <a class="kyad-lockup" href="#" aria-label="">
+      <span class="kyad-logo"><img src="" alt=""></span>
+      <span class="kyad-lockuptext">
+        <span class="kyad-group"></span>
+        <span class="kyad-name"></span>
+        <span class="kyad-tag"></span>
+      </span>
+    </a>
+    <div class="kyad-media"></div>
+  </div>
+  <div class="kyad-progress" aria-hidden="true"><i></i></div>
+  <div class="kyad-ky">
+    <a class="kyad-ky-brand" href="../index.html" aria-label="Kin Yellow">
+      <span class="kyad-ky-chip"><img src="" alt="Kin Yellow logo"></span>
+      <span class="kyad-ky-powered">Powered by <strong>Kin Yellow</strong></span>
+    </a>
+    <a class="kyad-ky-cta" href="../directory/advertise.html">Advertise with Kin Yellow</a>
+  </div>
+</aside>
+</div>
+
+  <form class="form-card" id="regForm" novalidate>
+    <div class="steps"><span class="step on" data-step-ind="1">1 · Register</span><span class="step" data-step-ind="2">2 · Claim or Create</span><span class="step" data-step-ind="3">3 · Advertising Tier</span></div>
+
+    <fieldset data-step="1" style="border:0">
+      <div class="field"><label for="rg-biz">Business name</label><input id="rg-biz" required></div>
+      <div class="field"><label for="rg-name">Your name</label><input id="rg-name" required autocomplete="name"></div>
+      <div class="field"><label for="rg-email">Business email</label><input id="rg-email" type="email" required autocomplete="email"></div>
+      <div class="field"><label for="rg-pass">Create a password</label><input id="rg-pass" type="password" required autocomplete="new-password"></div>
+      <button class="btn" type="button" data-next="2">Continue — Claim or Create</button>
+    </fieldset>
+
+    <fieldset data-step="2" style="border:0" hidden>
+      <div class="field"><label>I want to…</label>
+        <div class="radio-row">
+          <label class="radio-card"><input type="radio" name="path" value="claim" checked> <strong>Claim an existing profile</strong><span>My business is already in the directory — I'll verify control and take it over.</span></label>
+          <label class="radio-card"><input type="radio" name="path" value="create"> <strong>Create a new profile</strong><span>My business isn't listed yet — I'll build its certified profile.</span></label>
+        </div></div>
+      <div class="field" data-path-claim><label for="rg-profile">Profile to claim</label>
+        <select id="rg-profile"><option value="">Select your profile…</option><option value="caterpillar">Caterpillar Inc. — Heavy Machinery &amp; Equipment</option>
+<option value="comcast">Comcast Corporation — Media &amp; Communications</option>
+<option value="cummins">Cummins Inc. — Engines &amp; Power Systems</option>
+<option value="deere-company">Deere &amp; Company — Heavy Machinery &amp; Equipment</option>
+<option value="herc-rentals">Herc Rentals Inc. — Equipment Rental &amp; Leasing</option>
+<option value="komatsu">Komatsu Ltd. — Heavy Machinery &amp; Equipment</option>
+<option value="leidos">Leidos, Inc. — Government Contracting &amp; Defense</option>
+<option value="lockheed-martin">Lockheed Martin Corporation — Government Contracting &amp; Defense</option>
+<option value="saic">SAIC — Science Applications International Corporation — Government Contracting &amp; Defense</option>
+<option value="sunbelt-rentals">Sunbelt Rentals — Equipment Rental &amp; Leasing</option>
+<option value="boeing">The Boeing Company — Government Contracting &amp; Defense</option>
+<option value="vanguard">The Vanguard Group, Inc. — Financial Services</option>
+<option value="united-rentals">United Rentals, Inc. — Equipment Rental &amp; Leasing</option>
+<option value="wawa">Wawa, Inc. — Food, Fuel &amp; Convenience</option></select></div>
+      <div data-path-create hidden>
+        <div class="field"><label for="rg-cat">Category</label><select id="rg-cat"><option value="Heavy Machinery &amp; Equipment">Heavy Machinery &amp; Equipment</option>
+<option value="Equipment Rental &amp; Leasing">Equipment Rental &amp; Leasing</option>
+<option value="Engines &amp; Power Systems">Engines &amp; Power Systems</option>
+<option value="Government Contracting &amp; Defense">Government Contracting &amp; Defense</option>
+<option value="Media &amp; Communications">Media &amp; Communications</option>
+<option value="Financial Services">Financial Services</option>
+<option value="Food, Fuel &amp; Convenience">Food, Fuel &amp; Convenience</option></select></div>
+        <div class="field"><label for="rg-city">City &amp; State / Headquarters</label><input id="rg-city" placeholder="Philadelphia, Pennsylvania"></div>
+        <div class="field"><label for="rg-web">Official website</label><input id="rg-web" type="url" placeholder="https://"></div>
+      </div>
+      <button class="btn ghost" type="button" data-next="1">Back</button>
+      <button class="btn" type="button" data-next="3">Continue — Advertising Tier</button>
+    </fieldset>
+
+    <fieldset data-step="3" style="border:0" hidden>
+      <div class="field"><label>Choose your advertising tier</label>
+        <div class="radio-row" style="flex-direction:column"><label class="radio-card"><input type="radio" name="tier" value="certified" checked> <strong>Certified Listing — Free</strong><span>Full Kin Yellow Certified Business profile — overview, history, products &amp; services, affiliations, locations; Kin Yellow Certified Business badge on the profile; Claim &amp; control — the business owns and edits its facts after verification…</span></label><label class="radio-card"><input type="radio" name="tier" value="featured"> <strong>Featured Business — $49/mo</strong><span>Everything in Certified Listing; Priority placement in category and search results; Featured ribbon on the profile and directory card…</span></label><label class="radio-card"><input type="radio" name="tier" value="command"> <strong>Kin Command — $499/mo</strong><span>Everything in Featured Business; Top-of-category placement, first position; Network rotation weight boost — the profile&#x27;s house advertisement rotates at double weight across the Kin Yellow network…</span></label></div></div>
+      <div class="field"><label>Registration summary</label>
+        <p class="mono" id="rgSummary" style="font-size:13.5px;background:#F8F1DE;border:1px solid var(--line);border-radius:10px;padding:12px 14px">—</p></div>
+      <button class="btn ghost" type="button" data-next="2">Back</button>
+      <button class="btn" type="submit">Complete Registration</button>
+    </fieldset>
+  </form>
+  <div class="success-box" id="regDone" hidden>
+    <h3>Registration received</h3>
+    <p>Your account is registered with Kin Yellow. Next: complete verification on your claimed profile (or review of your new one), and your business stands in the book — Certified, and ready to advertise.</p>
+    <p style="margin-top:10px"><a class="btn dark" href="../directory.html">Open the Directory</a></p>
+  </div>
+</div></section>
+<div class="adwrap">
+<aside class="kyad" aria-label="Advertisement — The Solomon Kin Network, powered by Kin Yellow">
+  <span class="kyad-adlabel">Advertisement</span>
+  <div class="kyad-head"><span class="kyad-rule"></span><p class="kyad-signame">The Solomon Kin Network</p><span class="kyad-rule"></span></div>
+  <p class="kyad-sub">One family of brands — now showing</p>
+  <div class="kyad-stage">
+    <a class="kyad-lockup" href="#" aria-label="">
+      <span class="kyad-group"></span>
+      <span class="kyad-logo"><img src="" alt=""></span>
+      <span class="kyad-name"></span>
+    </a>
+    <div class="kyad-media"></div>
+  </div>
+  <p class="kyad-tag"></p>
+  <div class="kyad-progress" aria-hidden="true"><i></i></div>
+  <div class="kyad-ky">
+    <a class="kyad-ky-brand" href="../index.html" aria-label="Kin Yellow">
+      <span class="kyad-ky-chip"><img src="" alt="Kin Yellow logo"></span>
+      <span class="kyad-ky-powered">Powered by <strong>Kin Yellow</strong></span>
+    </a>
+    <a class="kyad-ky-cta" href="../directory/advertise.html">Advertise with Kin Yellow</a>
+    <a class="kyad-ky-cta" href="../directory/register.html">Register your business with Kin Yellow</a>
+  </div>
+</aside>
+</div>
+<footer class="site-foot"><div class="wrap">
+<div class="cols">
+  <div><h4>Kin Yellow</h4>
+    <a href="../directory.html">Business Directory</a>
+    <a href="../directory/register.html">Register Your Business</a>
+    <a href="../directory/claim.html">Claim a Profile</a>
+    <a href="../directory/advertise.html">Advertise</a>
+  </div>
+  <div><h4>Top Categories</h4>
+    <a href="../directory.html?cat=Heavy%20Machinery%20%26%20Equipment">Heavy Machinery &amp; Equipment</a>
+    <a href="../directory.html?cat=Equipment%20Rental%20%26%20Leasing">Equipment Rental &amp; Leasing</a>
+    <a href="../directory.html?cat=Government%20Contracting%20%26%20Defense">Government Contracting &amp; Defense</a>
+    <a href="../directory.html?cat=Engines%20%26%20Power%20Systems">Engines &amp; Power Systems</a>
+  </div>
+  <div><h4>The Agency</h4>
+    <a href="../index.html#legacy">The Tri-State Legacy</a>
+    <a href="../directory/advertise.html#network">The Kin Yellow Ad Network</a>
+    <a href="../directory/advertise.html#affiliates">Affiliate Placements</a>
+    <a href="mailto:infobus@solomonkinllc.com">Contact the Directory</a>
+  </div>
+</div>
+<p class="fine">Kin Yellow is the digital continuation of the Tri-State Minority Yellow Pages founded by Bess Ball — the 11th edition, and the first published for the screen. Directory profiles are compiled from public business information; a profile marked Unclaimed has not yet been verified or taken over by the business it describes. Claimed &amp; Verified profiles are controlled by their businesses. Advertising placements in the network rotation are labelled Advertisement and are shown one at a time.</p>
+</div></footer>
+<script>
+window.KYAD = {
+  assetBase: "https://solomonkinllc.com/assets/",
+  spotBase: null,
+  logoOverrides: {},
+  kyLogo: "kinyellow-logo.svg"
+};
+</script>
+<script src="../assets/adband/ads-playlist.js"></script>
+<script src="../assets/adband/adband.js"></script>
+
+<script src="../src/js/app.js"></script>
+</body>
+</html>
