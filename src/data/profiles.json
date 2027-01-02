@@ -1,0 +1,656 @@
+{
+ "ad_tiers": [
+  {
+   "features": [
+    "Full Kin Yellow Certified Business profile \u2014 overview, history, products & services, affiliations, locations",
+    "Kin Yellow Certified Business badge on the profile",
+    "Claim & control \u2014 the business owns and edits its facts after verification",
+    "Placement in the directory, its category, and Kin Yellow search",
+    "Contact routes and official website links"
+   ],
+   "id": "certified",
+   "name": "Certified Listing",
+   "price_label": "Free",
+   "price_monthly": 0,
+   "rank": 1
+  },
+  {
+   "features": [
+    "Everything in Certified Listing",
+    "Priority placement in category and search results",
+    "Featured ribbon on the profile and directory card",
+    "Eligible for the homepage Featured rail rotation",
+    "Eligible for in-content advertising rotation across the directory"
+   ],
+   "id": "featured",
+   "name": "Featured Business",
+   "price_label": "$49/mo",
+   "price_monthly": 49,
+   "rank": 2
+  },
+  {
+   "features": [
+    "Everything in Featured Business",
+    "Top-of-category placement, first position",
+    "Network rotation weight boost \u2014 the profile's house advertisement rotates at double weight across the Kin Yellow network",
+    "Contractor Spotlight eligibility on the Contracting hub",
+    "Dedicated account contact at Kin Yellow"
+   ],
+   "id": "command",
+   "name": "Kin Command",
+   "price_label": "$499/mo",
+   "price_monthly": 499,
+   "rank": 3
+  }
+ ],
+ "affiliates": {
+  "ad_slots": [
+   {
+    "id": "site-footer",
+    "placement": "footer",
+    "program": "kin-yellow-house",
+    "status": "house",
+    "variant": "footer"
+   },
+   {
+    "id": "directory-leaderboard",
+    "placement": "in-content",
+    "program": "kin-yellow-house",
+    "status": "house",
+    "variant": "leaderboard"
+   },
+   {
+    "id": "profile-rail",
+    "placement": "profile-sidebar",
+    "program": "kin-yellow-house",
+    "status": "house",
+    "variant": "rail"
+   }
+  ],
+  "programs": [
+   {
+    "id": "kin-yellow-house",
+    "network": "Kin Yellow Ad Network (house)",
+    "notes": "The 21-property Solomon Kin network playlist (assets/adband/ads-playlist.js). Kin Yellow's own entry (id kin-yellow) carries weight 20 \u2014 Kin Yellow advertises on Kin Yellow.",
+    "status": "active",
+    "tracking_template": null,
+    "weight": 10
+   },
+   {
+    "id": "slot-affiliate-program-1",
+    "network": null,
+    "notes": "First paid affiliate program slot. On registration: set network, tracking_template (use {url} as the destination placeholder), status active; the placement joins the weighted rotation automatically.",
+    "status": "pending-registration",
+    "tracking_template": null,
+    "weight": 30
+   },
+   {
+    "id": "slot-affiliate-program-2",
+    "network": null,
+    "notes": "Second paid affiliate program slot \u2014 same wiring as slot-affiliate-program-1.",
+    "status": "pending-registration",
+    "tracking_template": null,
+    "weight": 30
+   },
+   {
+    "id": "slot-ad-network-1",
+    "network": null,
+    "notes": "Third-party ad-network slot for remnant/overflow paid placements; weighted below direct affiliate programs by contract multiplier when set.",
+    "status": "pending-registration",
+    "tracking_template": null,
+    "weight": 30
+   }
+  ],
+  "weighting_rule": "Rotation is weighted, never a wall \u2014 one advertiser at a time per unit, shuffled with no immediate repeats. Weights: house network property = 10; Kin Yellow's own house advertisement = 20 (the agency advertises itself at double weight); an ACTIVE paid affiliate placement = 30 x its contract multiplier (default 1.0), so paid money outranks house inventory. Slots at status pending-registration never render."
+ },
+ "categories": [
+  "Heavy Machinery & Equipment",
+  "Equipment Rental & Leasing",
+  "Engines & Power Systems",
+  "Government Contracting & Defense",
+  "Media & Communications",
+  "Financial Services",
+  "Food, Fuel & Convenience"
+ ],
+ "directory": {
+  "contact_email": "infobus@solomonkinllc.com",
+  "edition": "11th Edition \u2014 First Digital",
+  "name": "Kin Yellow Business Directory",
+  "publisher": "Kin Yellow \u2014 the digital continuation of the Tri-State Minority Yellow Pages"
+ },
+ "profiles": [
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Independent Cat dealer network \u2014 sales, rental, parts and service delivered by locally owned dealerships worldwide",
+    "Caterpillar Foundation \u2014 the company's philanthropic arm, established 1952",
+    "Listed on the New York Stock Exchange (CAT) and a Dow Jones Industrial Average component"
+   ],
+   "brands": [
+    "Cat",
+    "Perkins",
+    "FG Wilson",
+    "MWM",
+    "SEM",
+    "Solar Turbines",
+    "Progress Rail"
+   ],
+   "category": "Heavy Machinery & Equipment",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Contact routes, dealer locator and investor information are published on the official website.",
+   "founded": 1925,
+   "headquarters": "Irving, Texas, USA",
+   "history": "Caterpillar was formed in 1925 by the merger of the Holt Manufacturing Company and the C. L. Best Tractor Company, two California makers of track-type tractors. The company took its name from the way its machines crawled across the ground. Through the twentieth century it grew from farm and road machinery into the defining name in earthmoving, supplied equipment through both World Wars, and expanded into engines, power generation and rail. In 2017 it moved its global headquarters from Peoria, Illinois to the Chicago area, and in 2022 to Irving, Texas.",
+   "locations": "Global headquarters in Irving, Texas; manufacturing and operations on six continents; dealer locations in nearly every country.",
+   "name": "Caterpillar Inc.",
+   "overview": "Caterpillar is the world's leading manufacturer of construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines and diesel-electric locomotives. Its machines are sold and serviced through a worldwide network of independent Cat dealers \u2014 the channel through which most customers actually buy, rent, finance and maintain Cat equipment.",
+   "ownership": "Public company \u2014 NYSE: CAT",
+   "products_services": [
+    "Construction equipment \u2014 excavators, dozers, wheel loaders, motor graders, articulated trucks",
+    "Mining equipment \u2014 large mining trucks, shovels, draglines, underground mining systems",
+    "Diesel and natural gas engines for off-highway, marine, rail and industrial use",
+    "Industrial gas turbines (Solar Turbines) and power generation systems",
+    "Diesel-electric locomotives and rail services (Progress Rail)",
+    "Parts, remanufacturing, and dealer-delivered service, rental and financing support"
+   ],
+   "slug": "caterpillar",
+   "tagline": "The world's leading maker of construction and mining equipment \u2014 the Cat dealer network behind it.",
+   "website_url": "https://www.caterpillar.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Komatsu America Corp. \u2014 North American headquarters in Chicago, Illinois",
+    "Komatsu Mining Corp. \u2014 Milwaukee, Wisconsin; formed from the 2017 Joy Global acquisition",
+    "Independent distributor network across North America for sales, rental and service",
+    "Listed on the Tokyo Stock Exchange (6301)"
+   ],
+   "brands": [
+    "Komatsu",
+    "Joy",
+    "P&H",
+    "Montabert",
+    "Hensley"
+   ],
+   "category": "Heavy Machinery & Equipment",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Distributor locator, product lines and corporate information are published on the official website.",
+   "founded": 1921,
+   "headquarters": "Tokyo, Japan",
+   "history": "Komatsu began in 1921 in Komatsu City, Ishikawa Prefecture, Japan, as the mining and construction machinery works of Takeuchi Mining Industry. It produced Japan's first agricultural tractor prototype in the 1930s and grew into a global equipment group after the Second World War. Komatsu America was established in 1970. In 2017 Komatsu acquired Joy Global, the Milwaukee-based mining equipment maker, renaming it Komatsu Mining Corp. and adding the Joy and P&H mining brands to the group.",
+   "locations": "Global headquarters in Tokyo, Japan; major North American operations in Chicago, Illinois and Milwaukee, Wisconsin; manufacturing and distributors worldwide.",
+   "name": "Komatsu Ltd.",
+   "overview": "Komatsu is one of the world's largest manufacturers of construction and mining equipment, founded in the Japanese city that gave it its name. In the United States it operates through Komatsu America Corp. and Komatsu Mining Corp., selling excavators, dozers, loaders, haul trucks and surface and underground mining systems through a North American distributor network.",
+   "ownership": "Public company \u2014 Tokyo Stock Exchange: 6301",
+   "products_services": [
+    "Construction equipment \u2014 hydraulic excavators, dozers, wheel loaders, dump trucks, graders",
+    "Mining equipment \u2014 electric rope shovels, draglines, ultra-class haul trucks, wheel loaders",
+    "Underground mining systems \u2014 Joy longwall and room-and-pillar equipment, P&H drilling",
+    "Forestry and utility equipment",
+    "Industrial machinery \u2014 presses and sheet-metal machinery (Komatsu Industries)",
+    "Parts, attachments (Hensley), ground-engaging tools and distributor service"
+   ],
+   "slug": "komatsu",
+   "tagline": "Japanese heavy-equipment major \u2014 construction, mining and industrial machinery since 1921.",
+   "website_url": "https://www.komatsu.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Independent John Deere dealer network \u2014 sales, service, parts and financing delivered locally",
+    "Wirtgen Group \u2014 road construction machinery brands acquired in 2017",
+    "Listed on the New York Stock Exchange (DE)"
+   ],
+   "brands": [
+    "John Deere",
+    "Wirtgen",
+    "Hamm",
+    "V\u00f6gele",
+    "Kleemann",
+    "John Deere Financial"
+   ],
+   "category": "Heavy Machinery & Equipment",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Dealer locator, product information and corporate contacts are published on the official website.",
+   "founded": 1837,
+   "headquarters": "Moline, Illinois, USA",
+   "history": "In 1837, Vermont blacksmith John Deere built a self-scouring steel plow in Grand Detour, Illinois, that could cut through prairie soil where cast-iron plows failed. The business moved to Moline on the Mississippi River in 1848 and incorporated as Deere & Company in 1868. It became the world's largest agricultural machinery maker across the twentieth century, entered construction equipment in force after the Second World War, and in 2017 completed its acquisition of Germany's Wirtgen Group, the world leader in road-building machinery.",
+   "locations": "World headquarters in Moline, Illinois; factories and offices in more than 30 countries; dealers in more than 160 countries.",
+   "name": "Deere & Company",
+   "overview": "Deere & Company is the company behind the John Deere brand \u2014 the green-and-yellow machinery of farms, construction sites and forests worldwide. Its Construction & Forestry division builds excavators, dozers, loaders and forestry machines, and its 2017 acquisition of the Wirtgen Group added the leading road-construction brands Wirtgen, Hamm, V\u00f6gele and Kleemann.",
+   "ownership": "Public company \u2014 NYSE: DE",
+   "products_services": [
+    "Construction equipment \u2014 excavators, dozers, crawler loaders, skid steers, backhoes, graders",
+    "Forestry equipment \u2014 harvesters, forwarders, skidders, feller bunchers",
+    "Road construction machinery \u2014 Wirtgen milling machines, Hamm rollers, V\u00f6gele pavers, Kleemann crushers",
+    "Agricultural machinery \u2014 tractors, combines, planters, sprayers, precision-ag technology",
+    "Turf and utility equipment for commercial and residential care",
+    "John Deere Financial \u2014 equipment financing, leasing and insurance through dealers"
+   ],
+   "slug": "deere-company",
+   "tagline": "John Deere \u2014 agricultural, construction and forestry machinery from Moline since 1837.",
+   "website_url": "https://www.deere.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Global distributor and dealer network for parts and service in about 190 countries and territories",
+    "Joint ventures with equipment manufacturers and regional engine producers worldwide",
+    "Listed on the New York Stock Exchange (CMI)"
+   ],
+   "brands": [
+    "Cummins",
+    "Fleetguard",
+    "Accelera by Cummins",
+    "Cummins Turbo Technologies",
+    "Onan (power generation heritage brand)"
+   ],
+   "category": "Engines & Power Systems",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Distributor locator, engine support and corporate contacts are published on the official website.",
+   "founded": 1919,
+   "headquarters": "Columbus, Indiana, USA",
+   "history": "Cummins was founded in 1919 in Columbus, Indiana, by Clessie Cummins, a mechanic and chauffeur who licensed and refined Rudolf Diesel's engine designs, backed by banker William G. Irwin. The company proved its engines in endurance runs and trucking through the 1920s and 1930s and grew into the dominant independent engine maker for heavy trucks and off-highway equipment. It remains headquartered in Columbus, a small city its architecture patronage made famous.",
+   "locations": "Headquarters in Columbus, Indiana; manufacturing, technical centers and distribution across the Americas, Europe and Asia-Pacific.",
+   "name": "Cummins Inc.",
+   "overview": "Cummins designs, builds and distributes diesel and natural gas engines, power generation systems and the components around them \u2014 turbochargers, filtration, fuel systems and aftertreatment. Its engines power trucks, construction and agricultural equipment, mining machines, marine vessels and standby generators, and its Accelera segment develops electrified and zero-emissions power.",
+   "ownership": "Public company \u2014 NYSE: CMI",
+   "products_services": [
+    "Heavy-duty, midrange and light-duty diesel and natural gas engines",
+    "Power generation \u2014 standby and prime generators, gensets and power systems",
+    "Components \u2014 turbochargers (Cummins Turbo Technologies), filtration (Fleetguard), fuel systems, aftertreatment",
+    "Electrified power and zero-emissions products (Accelera by Cummins)",
+    "Distribution \u2014 parts, service and support through Cummins distributors and dealers",
+    "Engines for construction, mining, agriculture, marine, rail and defense applications"
+   ],
+   "slug": "cummins",
+   "tagline": "Engines and power generation from Columbus, Indiana \u2014 the diesel name behind the equipment world.",
+   "website_url": "https://www.cummins.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Branch network across the United States and Canada \u2014 the largest rental footprint in North America",
+    "Supplier relationships with the major equipment manufacturers whose fleets it rents",
+    "Listed on the New York Stock Exchange (URI)"
+   ],
+   "brands": [
+    "United Rentals",
+    "United Rentals Trench Safety",
+    "United Rentals Power & HVAC",
+    "United Rentals Fluid Solutions",
+    "United Rentals Tool Solutions"
+   ],
+   "category": "Equipment Rental & Leasing",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Branch locator, rental reservations and corporate contacts are published on the official website.",
+   "founded": 1997,
+   "headquarters": "Stamford, Connecticut, USA",
+   "history": "United Rentals was founded in 1997 and grew by consolidating a fragmented rental industry, going public the same year. It acquired RSC Holdings in 2012, then one of its largest rivals; Neff Corporation in 2017; BakerCorp in 2018; and Ahern Rentals in 2022, extending its lead as the continent's largest rental fleet. Its specialty businesses \u2014 trench safety, power and HVAC, fluid solutions and tool solutions \u2014 grew alongside the general rental fleet.",
+   "locations": "Headquarters in Stamford, Connecticut; more than a thousand rental locations across North America.",
+   "name": "United Rentals, Inc.",
+   "overview": "United Rentals is the largest equipment rental company in North America, renting construction and industrial equipment \u2014 aerial platforms, earthmoving machines, forklifts, power and HVAC, trench safety systems \u2014 to contractors, industrial plants and government customers through a branch network of more than a thousand locations.",
+   "ownership": "Public company \u2014 NYSE: URI",
+   "products_services": [
+    "General equipment rental \u2014 aerial work platforms, earthmoving, material handling, compaction",
+    "Trench Safety \u2014 shoring, shielding and engineered rental systems",
+    "Power & HVAC \u2014 generators, climate control and electrical distribution rental",
+    "Fluid Solutions \u2014 pumps, tanks and filtration rental",
+    "Tool Solutions \u2014 tool rental and managed tool trailers for industrial sites",
+    "Used equipment sales and fleet management services"
+   ],
+   "slug": "united-rentals",
+   "tagline": "North America's largest equipment rental company \u2014 general rentals and specialty solutions.",
+   "website_url": "https://www.unitedrentals.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Ashtead Group plc \u2014 London-listed parent company (LSE: AHT), founded 1947",
+    "Branch network across the United States and Canada",
+    "Specialty divisions serving industrial, municipal and entertainment customers"
+   ],
+   "brands": [
+    "Sunbelt Rentals",
+    "Sunbelt Rentals Climate Control",
+    "Sunbelt Rentals Scaffold Services"
+   ],
+   "category": "Equipment Rental & Leasing",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Location finder, rental booking and corporate contacts are published on the official website.",
+   "founded": 1983,
+   "headquarters": "Fort Mill, South Carolina, USA",
+   "history": "Sunbelt Rentals was founded in 1983 in Charlotte, North Carolina. In 1990 it was acquired by Ashtead Group, the London-listed rental company founded in 1947, and became Ashtead's North American platform. Decades of branch openings and acquisitions built it into one of the continent's largest rental fleets; its U.S. support headquarters sits in Fort Mill, South Carolina, just south of its Charlotte birthplace.",
+   "locations": "U.S. headquarters in Fort Mill, South Carolina; branches across the United States and Canada; parent company headquartered in London.",
+   "name": "Sunbelt Rentals",
+   "overview": "Sunbelt Rentals is one of the largest equipment rental companies in North America, renting general construction equipment and specialty lines \u2014 climate control, power generation, trench shoring, pumps and scaffolding \u2014 to commercial, industrial, municipal and entertainment customers.",
+   "ownership": "Subsidiary of Ashtead Group plc \u2014 LSE: AHT",
+   "products_services": [
+    "General equipment rental \u2014 aerial, earthmoving, forklifts, light towers, compaction",
+    "Climate control \u2014 temporary heating, cooling and dehumidification",
+    "Power generation \u2014 rental generators and distribution",
+    "Trench safety and shoring rental",
+    "Pump solutions and scaffolding services",
+    "Flooring, restoration and facility maintenance equipment rental"
+   ],
+   "slug": "sunbelt-rentals",
+   "tagline": "One of North America's largest rental fleets \u2014 backed by Ashtead Group, rooted in the Carolinas.",
+   "website_url": "https://www.sunbeltrentals.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Independent public company since the 2016 spin-off from Hertz Global Holdings",
+    "Branch network across the United States and Canada",
+    "Listed on the New York Stock Exchange (HRI)"
+   ],
+   "brands": [
+    "Herc Rentals",
+    "Herc Rentals ProSolutions"
+   ],
+   "category": "Equipment Rental & Leasing",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Location search, rental reservations and corporate contacts are published on the official website.",
+   "founded": 1965,
+   "headquarters": "Bonita Springs, Florida, USA",
+   "history": "Herc's equipment rental business began in 1965 as the equipment rental division of the Hertz organization. It operated for five decades as Hertz Equipment Rental Corporation before Hertz Global Holdings spun it off in 2016 as Herc Rentals Inc., an independent public company headquartered in Bonita Springs, Florida. Since the spin-off it has grown its fleet and specialty ProSolutions business through branch expansion and acquisitions.",
+   "locations": "Headquarters in Bonita Springs, Florida; rental locations across North America.",
+   "name": "Herc Rentals Inc.",
+   "overview": "Herc Rentals rents construction and industrial equipment across North America \u2014 aerial, earthmoving, material handling and a specialty ProSolutions line covering pumps, power generation, climate control and trench shoring for industrial and infrastructure work.",
+   "ownership": "Public company \u2014 NYSE: HRI",
+   "products_services": [
+    "General equipment rental \u2014 aerial work platforms, earthmoving, forklifts, telehandlers",
+    "ProSolutions \u2014 pump rental and fluid management",
+    "ProSolutions \u2014 temporary power generation and electrical distribution",
+    "ProSolutions \u2014 climate control, heating and drying",
+    "ProSolutions \u2014 trench shoring and safety systems",
+    "Used equipment sales and fleet services"
+   ],
+   "slug": "herc-rentals",
+   "tagline": "Equipment rental with Hertz roots \u2014 ProSolutions specialty rental for power, pumps and climate.",
+   "website_url": "https://www.hercrentals.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Principal contractor to the U.S. Department of Defense, NASA and allied governments",
+    "Sikorsky Aircraft \u2014 rotary-wing subsidiary acquired in 2015",
+    "Listed on the New York Stock Exchange (LMT)"
+   ],
+   "brands": [
+    "Lockheed Martin",
+    "Sikorsky",
+    "Skunk Works (Advanced Development Programs)"
+   ],
+   "category": "Government Contracting & Defense",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Supplier information, careers and corporate contacts are published on the official website.",
+   "founded": 1995,
+   "headquarters": "Bethesda, Maryland, USA",
+   "history": "Lockheed Martin was formed in 1995 by the merger of Lockheed Corporation and Martin Marietta, two of the oldest names in American aerospace \u2014 Lockheed founded in 1912 in California and Glenn L. Martin's company in 1912 in Ohio. The merger created the largest defense company of the post-Cold War consolidation. In 2015 it acquired Sikorsky Aircraft, maker of the Black Hawk helicopter, from United Technologies. The company is headquartered in Bethesda, Maryland, outside Washington, D.C.",
+   "locations": "Corporate headquarters in Bethesda, Maryland; major sites across the United States including Fort Worth, Texas; Marietta, Georgia; Orlando, Florida; and Sunnyvale, California.",
+   "name": "Lockheed Martin Corporation",
+   "overview": "Lockheed Martin is the largest defense contractor in the United States, organized in four business areas: Aeronautics, Missiles and Fire Control, Rotary and Mission Systems, and Space. Its programs include the F-35 Lightning II, the C-130 Hercules, Sikorsky helicopters, missile defense systems and national space programs, performed primarily for the U.S. Department of Defense and allied governments.",
+   "ownership": "Public company \u2014 NYSE: LMT",
+   "products_services": [
+    "Aeronautics \u2014 F-35 Lightning II, F-16, C-130J, C-5M combat and airlift aircraft",
+    "Missiles and Fire Control \u2014 precision fires, air and missile defense (THAAD, PAC-3), fire control systems",
+    "Rotary and Mission Systems \u2014 Sikorsky helicopters (Black Hawk), naval systems, radar, training and logistics",
+    "Space \u2014 satellites, missile warning and defense, human spaceflight systems (Orion)",
+    "Sustainment, training and logistics services for fielded systems",
+    "Advanced development \u2014 hypersonics, directed energy and autonomous systems"
+   ],
+   "slug": "lockheed-martin",
+   "tagline": "The largest U.S. defense contractor \u2014 aeronautics, missiles, rotary systems and space from Bethesda.",
+   "website_url": "https://www.lockheedmartin.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Major contractor to the U.S. Department of Defense and NASA; supplier to airlines in about 150 countries",
+    "Heritage companies include McDonnell Douglas, Rockwell and Hughes satellite businesses",
+    "Listed on the New York Stock Exchange (BA)"
+   ],
+   "brands": [
+    "Boeing",
+    "Boeing Commercial Airplanes",
+    "Boeing Defense, Space & Security",
+    "Boeing Global Services"
+   ],
+   "category": "Government Contracting & Defense",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Supplier portal, product information and corporate contacts are published on the official website.",
+   "founded": 1916,
+   "headquarters": "Arlington, Virginia, USA",
+   "history": "William E. Boeing founded the company in Seattle in 1916, building seaplanes in a converted boathouse on Lake Union. Boeing grew through mail planes, the first modern airliners, Second World War bombers (B-17, B-29) and the jet age it opened with the 707, followed by the 747 in 1969. It merged with McDonnell Douglas in 1997, moved its headquarters to Chicago in 2001, and in 2022 moved its global headquarters to Arlington, Virginia, across the river from Washington, D.C.",
+   "locations": "Global headquarters in Arlington, Virginia; major operations in Seattle and Everett, Washington; St. Louis, Missouri; North Charleston, South Carolina; and sites worldwide.",
+   "name": "The Boeing Company",
+   "overview": "Boeing is one of the world's largest aerospace companies and a leading U.S. exporter, in three businesses: Commercial Airplanes (the 737, 767, 777 and 787 families), Defense, Space & Security (military aircraft, rotorcraft, satellites, weapons and the KC-46 tanker), and Global Services supporting both fleets.",
+   "ownership": "Public company \u2014 NYSE: BA",
+   "products_services": [
+    "Commercial Airplanes \u2014 737, 767, 777/777X and 787 Dreamliner families",
+    "Defense aircraft \u2014 F/A-18, F-15, AH-64 Apache, CH-47 Chinook, KC-46 Pegasus tanker",
+    "Space systems \u2014 satellites, the CST-100 Starliner, Space Launch System core stage work",
+    "Missiles, weapons and unmanned systems",
+    "Global Services \u2014 maintenance, parts, training and digital aviation services",
+    "Boeing Capital \u2014 customer financing"
+   ],
+   "slug": "boeing",
+   "tagline": "Aerospace major since 1916 \u2014 commercial airplanes and defense, space & security from Arlington.",
+   "website_url": "https://www.boeing.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Major contractor to the U.S. Departments of Defense and Homeland Security, the intelligence community, and the FAA",
+    "Dynetics \u2014 Huntsville, Alabama engineering subsidiary acquired in 2020",
+    "Listed on the New York Stock Exchange (LDOS)"
+   ],
+   "brands": [
+    "Leidos",
+    "Dynetics (subsidiary)",
+    "Gibbs & Cox (subsidiary, naval engineering)"
+   ],
+   "category": "Government Contracting & Defense",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Supplier information, capabilities and corporate contacts are published on the official website.",
+   "founded": 1969,
+   "headquarters": "Reston, Virginia, USA",
+   "history": "Leidos traces to 1969, when physicist J. Robert Beyster founded Science Applications Incorporated in La Jolla, California, growing it into SAIC, one of the largest employee-owned research and engineering firms serving the federal government. In 2013 SAIC split into two companies; the larger took the new name Leidos. In 2016 Leidos combined with Lockheed Martin's Information Systems & Global Solutions business in the largest deal in its history, and in 2020 it acquired Dynetics, the Huntsville defense and space engineering firm.",
+   "locations": "Headquarters in Reston, Virginia; offices and program sites across the United States and internationally.",
+   "name": "Leidos, Inc.",
+   "overview": "Leidos is a science, engineering and information technology company serving defense, intelligence, civil government and health customers. Its work spans IT modernization and cybersecurity, mission software, C4ISR systems, logistics and training, and health services and research support.",
+   "ownership": "Public company \u2014 NYSE: LDOS",
+   "products_services": [
+    "IT modernization, cloud and cybersecurity for federal agencies",
+    "Mission software, data analytics and artificial intelligence services",
+    "C4ISR and airborne systems \u2014 including intelligence, surveillance and reconnaissance platforms",
+    "Engineering, logistics, training and mission support services",
+    "Health services \u2014 medical research support, health IT and benefits examinations",
+    "Civil solutions \u2014 air traffic management systems and infrastructure programs"
+   ],
+   "slug": "leidos",
+   "tagline": "Defense, intelligence, civil and health IT and engineering \u2014 Reston-based, founded 1969.",
+   "website_url": "https://www.leidos.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Contractor to the U.S. Departments of Defense, State and Homeland Security and the intelligence community",
+    "Engility \u2014 acquired 2019; Unisys Federal \u2014 acquired 2020",
+    "Listed on the New York Stock Exchange (SAIC)"
+   ],
+   "brands": [
+    "SAIC"
+   ],
+   "category": "Government Contracting & Defense",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Capabilities, supplier information and corporate contacts are published on the official website.",
+   "founded": 1969,
+   "headquarters": "Reston, Virginia, USA",
+   "history": "SAIC shares its 1969 founding with the original Science Applications International Corporation built by J. Robert Beyster. When that company split in 2013, the services business kept the SAIC name and became a standalone public company focused on government services. It expanded through the acquisitions of Engility in 2019 and Unisys Federal in 2020, and is headquartered in Reston, Virginia.",
+   "locations": "Headquarters in Reston, Virginia; customer and office locations across the United States, including a major presence in Huntsville, Alabama.",
+   "name": "SAIC \u2014 Science Applications International Corporation",
+   "overview": "SAIC delivers information technology, engineering and mission solutions to the U.S. Department of Defense, the intelligence community and federal civilian agencies \u2014 IT modernization, cloud and cybersecurity, digital engineering, training and simulation, and enterprise IT services.",
+   "ownership": "Public company \u2014 NYSE: SAIC",
+   "products_services": [
+    "IT modernization \u2014 cloud migration, enterprise IT and service management",
+    "Cybersecurity and digital engineering services",
+    "Mission solutions \u2014 intelligence analysis support, operations and sustainment",
+    "Training, simulation and modeling for military customers",
+    "Supply chain and logistics services",
+    "Systems engineering and integration for defense and space programs"
+   ],
+   "slug": "saic",
+   "tagline": "IT, engineering and mission solutions for defense and federal civilian agencies since 1969.",
+   "website_url": "https://www.saic.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Headquarters campus in Center City Philadelphia \u2014 Comcast Center and Comcast Technology Center",
+    "NBCUniversal and Sky \u2014 wholly owned media businesses",
+    "Listed on the NASDAQ (CMCSA)"
+   ],
+   "brands": [
+    "Xfinity",
+    "Comcast Business",
+    "NBCUniversal",
+    "Peacock",
+    "Sky",
+    "Effectv"
+   ],
+   "category": "Media & Communications",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Corporate information, investor relations and media contacts are published on the official website.",
+   "founded": 1963,
+   "headquarters": "Philadelphia, Pennsylvania, USA",
+   "history": "Comcast began in 1963 when Ralph J. Roberts bought a small cable system in Tupelo, Mississippi. The company moved to Philadelphia, grew through cable acquisitions across the decades, and transformed itself with the acquisition of NBCUniversal, completed in 2013, and of Britain's Sky in 2018. Its headquarters campus \u2014 Comcast Center and the Comcast Technology Center \u2014 anchors Philadelphia's skyline west of City Hall.",
+   "locations": "Headquarters in Philadelphia, Pennsylvania; operations across the United States and, through Sky, across Europe.",
+   "name": "Comcast Corporation",
+   "overview": "Comcast is a global media and technology company headquartered in Philadelphia. Through Xfinity it is one of the largest U.S. providers of broadband, video, wireless and home services; NBCUniversal runs television networks, Universal Pictures and Universal theme parks; and Sky is a leading European entertainment company.",
+   "ownership": "Public company \u2014 NASDAQ: CMCSA",
+   "products_services": [
+    "Xfinity \u2014 residential broadband internet, video, voice, mobile and home security",
+    "Comcast Business \u2014 connectivity and technology services for companies and institutions",
+    "NBCUniversal \u2014 NBC, cable networks, Peacock streaming, Universal Pictures",
+    "Universal Destinations & Experiences \u2014 theme parks",
+    "Sky \u2014 European pay television, streaming and broadband",
+    "Advertising \u2014 Effectv and NBCUniversal advertising sales"
+   ],
+   "slug": "comcast",
+   "tagline": "Philadelphia's own media and connectivity major \u2014 Xfinity, NBCUniversal and Sky.",
+   "website_url": "https://corporate.comcast.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Owned by its U.S. mutual funds and their shareholders \u2014 no outside shareholders",
+    "Headquarters campus in Malvern, Chester County, Pennsylvania",
+    "Offices across the United States and in Europe, Asia and Australia"
+   ],
+   "brands": [
+    "Vanguard",
+    "Vanguard ETFs",
+    "Vanguard Personal Advisor"
+   ],
+   "category": "Financial Services",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Investor services, plan sponsor information and corporate contacts are published on the official website.",
+   "founded": 1975,
+   "headquarters": "Malvern, Pennsylvania, USA",
+   "history": "Vanguard was founded in 1975 by John C. Bogle in Valley Forge, Pennsylvania, and named for Horatio Nelson's flagship at the Battle of the Nile. In 1976 it launched the first index mutual fund available to individual investors \u2014 initially mocked as 'Bogle's folly' \u2014 and index investing became the core of the firm. Vanguard grew from its Malvern, Pennsylvania campus into one of the largest asset managers in the world while keeping its investor-owned structure.",
+   "locations": "Headquarters in Malvern, Pennsylvania; U.S. offices including Charlotte, Dallas and Scottsdale; international offices in London, Hong Kong, Melbourne and other centers.",
+   "name": "The Vanguard Group, Inc.",
+   "overview": "Vanguard is one of the world's largest investment management companies, known for low-cost index mutual funds and exchange-traded funds. Unusually, Vanguard is owned by its U.S. funds, which are owned by their shareholders \u2014 a structure it credits for its low costs. It serves individual investors, employers' retirement plans, institutions and financial advisors.",
+   "ownership": "Investor-owned \u2014 owned by its U.S. mutual funds, and therefore by their shareholders",
+   "products_services": [
+    "Index and actively managed mutual funds",
+    "Exchange-traded funds (ETFs)",
+    "Brokerage services \u2014 stocks, bonds, ETFs and funds",
+    "Retirement services \u2014 401(k) and IRA plans for employers and individuals",
+    "Financial advice \u2014 Personal Advisor and digital advice services",
+    "Institutional investment management and cash management"
+   ],
+   "slug": "vanguard",
+   "tagline": "Investor-owned fund giant from Malvern \u2014 the house that index funds built.",
+   "website_url": "https://www.vanguard.com"
+  },
+  {
+   "ad_tier": "certified",
+   "affiliate_link": null,
+   "affiliate_program": null,
+   "affiliations": [
+    "Headquartered in Wawa, Delaware County, Pennsylvania \u2014 a Tri-State home company",
+    "Wawa Dairy heritage \u2014 the company's founding business, est. 1902",
+    "Privately held, with an employee stock ownership plan among its associates"
+   ],
+   "brands": [
+    "Wawa",
+    "Sizzli",
+    "Shorti (hoagie line)"
+   ],
+   "category": "Food, Fuel & Convenience",
+   "certified": true,
+   "claim_status": "unclaimed",
+   "contact_note": "Store locator, menus and company information are published on the official website.",
+   "founded": 1964,
+   "headquarters": "Wawa, Pennsylvania, USA",
+   "history": "Wawa's roots reach to a New Jersey iron foundry of 1803 and to the Wawa Dairy, founded in 1902 in Wawa, Pennsylvania, which delivered milk door to door. As supermarkets replaced home delivery, the company opened its first Wawa Food Market on April 16, 1964, in Folsom, Pennsylvania. The chain grew across the Delaware Valley and the Mid-Atlantic on fresh food and coffee, added fuel in the 1990s, and expanded into Florida in 2012. The company takes its name from the town of Wawa \u2014 from the Ojibwe word for the Canada goose that remains its symbol.",
+   "locations": "Headquarters in Wawa, Pennsylvania; stores across Pennsylvania, New Jersey, Delaware, Maryland, Virginia, Washington, D.C. and Florida, with continued expansion.",
+   "name": "Wawa, Inc.",
+   "overview": "Wawa is the convenience-store and fuel chain woven into daily life across the Philadelphia region and the Mid-Atlantic \u2014 known for made-to-order hoagies, coffee, Sizzli breakfast sandwiches and fuel, with stores open around the clock. It is one of the most recognizable regional brands in the Tri-State area Kin Yellow was founded to serve.",
+   "ownership": "Privately held",
+   "products_services": [
+    "Made-to-order food \u2014 hoagies, sandwiches and fresh food at the deli counter",
+    "Coffee and beverages \u2014 Wawa coffee, teas and specialty drinks",
+    "Fuel \u2014 gasoline and diesel at most locations, with EV charging at select stores",
+    "Convenience retail \u2014 snacks, packaged goods and everyday essentials",
+    "Sizzli and bakery \u2014 breakfast sandwiches and fresh-baked goods",
+    "Wawa gift cards and the Wawa Rewards program"
+   ],
+   "slug": "wawa",
+   "tagline": "The Tri-State's own convenience institution \u2014 hoagies, coffee and fuel since 1964.",
+   "website_url": "https://www.wawa.com"
+  }
+ ]
+}
