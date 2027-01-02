@@ -1,0 +1,122 @@
+/* ============================================================
+   KIN YELLOW OSCILLATING AD UNIT — styles (kyad-*)
+   Visual identity inherits the V9 network band: gold rules
+   (#c9a227 / #f2c230), Georgia serif names, .30em uppercase
+   eyebrows, neutral panel ground that reads on light AND dark
+   host footers (same rgba greys as .sknb). No host layout is
+   touched outside the unit's own box.
+   ============================================================ */
+.kyad{position:relative;margin:30px auto 38px;width:calc(100% - 32px);max-width:1180px;border:1px solid rgba(140,140,140,.45);border-radius:14px;background:rgba(127,127,127,.055);padding:26px 18px 20px;text-align:center;font-family:inherit;box-sizing:border-box;color:inherit}
+.kyad *{box-sizing:border-box}
+.kyad-adlabel{position:absolute;top:-9px;left:20px;background:#111;color:#f2c230;font-size:9.5px;letter-spacing:.30em;text-transform:uppercase;padding:3px 10px;border-radius:9px;font-family:Arial,Helvetica,sans-serif;font-weight:700}
+.kyad-head{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 4px}
+.kyad-rule{display:block;width:52px;height:2px;background:linear-gradient(90deg,transparent,#c9a227);border-radius:2px}
+.kyad-rule:last-child{background:linear-gradient(90deg,#c9a227,transparent)}
+.kyad-signame{font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:700;letter-spacing:.05em;margin:0;line-height:1.25}
+.kyad-sub{font-size:12px;letter-spacing:.30em;text-transform:uppercase;font-weight:600;opacity:.72;margin:0 0 16px}
+
+/* stage: lockup left, media main */
+.kyad-stage{display:flex;gap:22px;align-items:stretch;max-width:1020px;margin:0 auto;text-align:left}
+.kyad-lockup{flex:0 0 196px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:inherit;padding:10px 6px}
+.kyad-group{font-size:10px;letter-spacing:.30em;text-transform:uppercase;font-weight:600;opacity:.72;margin:0 0 10px}
+.kyad-logo{display:flex;align-items:center;justify-content:center;width:160px;height:100px}
+.kyad-logo img{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+.kyad-name{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:16.5px;line-height:1.3;margin:10px 0 0}
+.kyad-media{flex:1 1 auto;min-width:0;position:relative;border-radius:12px;overflow:hidden;background:rgba(127,127,127,.08);border:1px solid rgba(140,140,140,.30);aspect-ratio:16/7;min-height:190px}
+.kyad-slot{position:absolute;inset:0;opacity:1;transition:opacity .45s ease}
+.kyad-slot.kyad-out{opacity:0}
+.kyad-slot video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.kyad-media a.kyad-hit{position:absolute;inset:0;display:block;text-decoration:none;color:inherit}
+
+/* fallback animated logo-card (properties without a spot yet) */
+.kyad-card{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:18px;text-align:center;text-decoration:none;color:inherit;background:radial-gradient(ellipse at 50% 38%,rgba(201,162,39,.14),rgba(127,127,127,.05) 68%)}
+.kyad-card-logo{width:190px;height:104px;display:flex;align-items:center;justify-content:center;animation:kyad-drift 8s ease-in-out infinite}
+.kyad-card-logo img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 6px 18px rgba(0,0,0,.25))}
+.kyad-card-name{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:21px;line-height:1.25;margin:0}
+.kyad-card-line{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:15.5px;opacity:.85;margin:0;max-width:560px;animation:kyad-rise 8s ease-out infinite}
+@keyframes kyad-drift{0%{transform:scale(1) translateY(0)}50%{transform:scale(1.045) translateY(-4px)}100%{transform:scale(1) translateY(0)}}
+@keyframes kyad-rise{0%{opacity:0;transform:translateY(8px)}12%{opacity:.85;transform:translateY(0)}88%{opacity:.85}100%{opacity:.85}}
+
+/* tagline under the stage + slim progress */
+.kyad-tag{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:15px;opacity:.85;margin:14px auto 0;max-width:760px;min-height:1.4em}
+.kyad-progress{height:2px;max-width:1020px;margin:10px auto 0;background:rgba(140,140,140,.25);border-radius:2px;overflow:hidden}
+.kyad-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#c9a227,#f2c230)}
+
+/* Kin Yellow footer row — the agency panel, slimmed */
+.kyad-ky{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 18px;max-width:1020px;margin:16px auto 0;padding-top:14px;border-top:1px solid rgba(201,162,39,.45)}
+.kyad-ky-brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:inherit}
+.kyad-ky-chip{display:flex;align-items:center;justify-content:center;width:34px;height:34px;background:#000;border:1px solid rgba(201,162,39,.7);border-radius:8px;padding:4px}
+.kyad-ky-chip img{width:100%;height:100%;object-fit:contain;display:block}
+.kyad-ky-powered{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.kyad-ky-powered strong{font-family:Georgia,'Times New Roman',serif;font-size:15px;letter-spacing:.02em;text-transform:none;opacity:1}
+.kyad-ky-cta{font-size:13.5px;font-weight:700;color:inherit;text-decoration:none;border-bottom:2px solid #c9a227;padding-bottom:1px}
+.kyad-ky-cta:hover,.kyad-ky-cta:focus{color:#c9a227}
+
+@media (max-width:680px){
+  .kyad-stage{flex-direction:column;gap:8px}
+  .kyad-lockup{flex:none;padding-bottom:0}
+  .kyad-media{aspect-ratio:16/9;min-height:0}
+  .kyad-signame{font-size:17px}
+  .kyad-rule{width:30px}
+  .kyad-card-logo{width:150px;height:84px}
+  .kyad-card-name{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  .kyad-card-logo,.kyad-card-line{animation:none}
+  .kyad-slot{transition:none}
+}
+
+/* ============================================================
+   SIZE VARIANTS (Jan 2, 2027 rollout) — same engine, same
+   playlist; the variant class on the .kyad root restyles the
+   shared hooks (.kyad-lockup/.kyad-media/.kyad-tag/.kyad-ky)
+   to the placement's proportions.
+   ============================================================ */
+
+/* ---- LEADERBOARD: compact strip for under-header / in-content breaks ---- */
+.kyad--leaderboard{margin:16px auto 22px;padding:12px 16px 10px;max-width:1180px}
+.kyad--leaderboard .kyad-stage{display:flex;gap:18px;align-items:center;max-width:none;margin:0;text-align:left}
+.kyad--leaderboard .kyad-lockup{flex:0 0 218px;display:flex;flex-direction:row;align-items:center;gap:12px;text-align:left;padding:2px 0}
+.kyad--leaderboard .kyad-logo{width:104px;height:56px;flex:0 0 104px}
+.kyad--leaderboard .kyad-lockuptext{display:flex;flex-direction:column;min-width:0}
+.kyad--leaderboard .kyad-group{margin:0 0 3px;font-size:9px}
+.kyad--leaderboard .kyad-name{margin:0;font-size:14.5px;line-height:1.25}
+.kyad--leaderboard .kyad-tag{margin:3px 0 0;font-size:12px;font-style:italic;min-height:0;max-width:210px}
+.kyad--leaderboard .kyad-media{flex:1 1 auto;aspect-ratio:auto;height:104px;min-height:0}
+.kyad--leaderboard .kyad-card{flex-direction:row;justify-content:flex-start;gap:16px;padding:10px 18px;text-align:left}
+.kyad--leaderboard .kyad-card-logo{width:132px;height:64px;flex:0 0 132px}
+.kyad--leaderboard .kyad-card-name{font-size:17px}
+.kyad--leaderboard .kyad-card-line{font-size:13.5px;max-width:520px}
+.kyad--leaderboard .kyad-progress{max-width:none;margin-top:8px}
+.kyad--leaderboard .kyad-ky{max-width:none;margin:8px 0 0;padding-top:8px;justify-content:flex-end;gap:6px 14px}
+.kyad--leaderboard .kyad-ky-chip{width:26px;height:26px;border-radius:6px;padding:3px}
+.kyad--leaderboard .kyad-ky-powered{font-size:10.5px}
+.kyad--leaderboard .kyad-ky-powered strong{font-size:13px}
+.kyad--leaderboard .kyad-ky-cta{font-size:12.5px}
+@media (max-width:680px){
+  .kyad--leaderboard .kyad-stage{flex-direction:column;align-items:stretch;gap:8px}
+  .kyad--leaderboard .kyad-lockup{flex:none}
+  .kyad--leaderboard .kyad-tag{max-width:none}
+  .kyad--leaderboard .kyad-media{height:120px}
+  .kyad--leaderboard .kyad-ky{justify-content:center}
+}
+
+/* ---- RAIL / CARD: sidebar & in-grid placement ---- */
+.kyad--rail{margin:0 auto 24px;width:100%;max-width:360px;padding:20px 14px 14px}
+.kyad--rail .kyad-head{margin:0 0 2px}
+.kyad--rail .kyad-signame{font-size:15.5px}
+.kyad--rail .kyad-rule{width:26px}
+.kyad--rail .kyad-sub{font-size:10px;margin:0 0 12px}
+.kyad--rail .kyad-stage{flex-direction:column;gap:6px;max-width:none}
+.kyad--rail .kyad-lockup{flex:none;padding:4px 0 0}
+.kyad--rail .kyad-logo{width:150px;height:84px}
+.kyad--rail .kyad-name{font-size:15px;margin-top:7px}
+.kyad--rail .kyad-media{aspect-ratio:16/9;min-height:0;width:100%}
+.kyad--rail .kyad-card{gap:9px;padding:12px}
+.kyad--rail .kyad-card-logo{width:138px;height:74px}
+.kyad--rail .kyad-card-name{font-size:16.5px}
+.kyad--rail .kyad-card-line{font-size:13px}
+.kyad--rail .kyad-tag{font-size:13px;margin-top:10px}
+.kyad--rail .kyad-progress{margin-top:8px}
+.kyad--rail .kyad-ky{flex-direction:column;gap:8px;margin-top:12px;padding-top:11px}
+.kyad--rail .kyad-ky-cta{font-size:12.5px;text-align:center}
